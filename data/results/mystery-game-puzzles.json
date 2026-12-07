@@ -1,12 +1,51 @@
 {
   "benchmark": "mystery-game-puzzles",
-  "fetched_at": "2026-11-30T19:24:42+00:00",
+  "fetched_at": "2026-12-07T19:47:22+00:00",
   "meta": {
     "url": "https://epoch.ai/benchmarks/mystery-game-puzzles",
     "via": "https://epoch.ai/benchmarks",
     "credit": "Epoch AI, 'Capabilities & benchmarking', https://epoch.ai/benchmarks (CC BY 4.0)"
   },
   "results": [
+    {
+      "benchmark": "mystery-game-puzzles",
+      "model": "glm-5-4",
+      "model_raw": "glm-5.4_max",
+      "score": 43.0,
+      "ci": 9.75,
+      "effort": "max",
+      "org": "Z.ai (Zhipu AI)",
+      "release_date": "2026-11-23",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "mystery-game-puzzles",
+      "model": "ergo",
+      "model_raw": "Ergo",
+      "score": 41.0,
+      "ci": 9.69,
+      "effort": null,
+      "org": "Amazon",
+      "release_date": "2026-12-01",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "mystery-game-puzzles",
+      "model": "qwen3-8-27b",
+      "model_raw": "qwen3.8-27b_xhigh",
+      "score": 17.0,
+      "ci": 7.4,
+      "effort": "xhigh",
+      "org": "Alibaba",
+      "release_date": "2026-08-14",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
     {
       "benchmark": "mystery-game-puzzles",
       "model": "gpt-6-2-sol",

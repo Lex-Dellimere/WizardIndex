@@ -1,798 +1,850 @@
 {
   "benchmark": "design-arena-gamedev",
-  "fetched_at": "2026-11-30T19:24:43+00:00",
+  "fetched_at": "2026-12-07T19:47:22+00:00",
   "meta": {
     "url": "https://www.designarena.ai/leaderboard/gamedev",
     "category": "gamedev",
-    "updated": "2026-11-30T18:15:51.499698+00:00",
-    "total_votes": 315356
+    "updated": "2026-12-07T18:10:40.546735+00:00",
+    "total_votes": 317000
   },
   "results": [
     {
       "benchmark": "design-arena-gamedev",
       "model": "fable-5-2",
       "model_raw": "claude-fable-5-2",
-      "score": 1528.0,
+      "score": 1517.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "606 blind votes, 78.5% win rate"
+        "785 blind votes, 76.9% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-6-2-astra",
       "model_raw": "gpt-6.2-astra",
-      "score": 1501.0,
+      "score": 1494.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "863 blind votes, 75.5% win rate"
+        "1092 blind votes, 74.1% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-6-astra",
       "model_raw": "gpt-6-astra-max",
-      "score": 1464.0,
+      "score": 1461.0,
       "ci": null,
       "effort": "max",
       "org": null,
       "release_date": null,
       "notes": [
-        "1447 blind votes, 72% win rate"
+        "1638 blind votes, 71.3% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-6-astra",
       "model_raw": "gpt-6-astra",
-      "score": 1450.0,
+      "score": 1449.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "4113 blind votes, 70.5% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "opus-5-5",
-      "model_raw": "claude-opus-5-5",
-      "score": 1439.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "2655 blind votes, 66.9% win rate"
+        "4231 blind votes, 70.4% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-6-2-sol",
       "model_raw": "gpt-6.2-sol",
-      "score": 1439.0,
+      "score": 1440.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "851 blind votes, 70% win rate"
+        "1036 blind votes, 68.8% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "opus-5-5",
+      "model_raw": "claude-opus-5-5",
+      "score": 1435.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "2797 blind votes, 66.6% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "sonnet-5-5",
       "model_raw": "claude-sonnet-5-5",
-      "score": 1428.0,
+      "score": 1424.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "2741 blind votes, 65% win rate"
+        "2855 blind votes, 64.8% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "california",
-      "model_raw": "california",
-      "score": 1412.0,
+      "model": "ohio",
+      "model_raw": "ohio",
+      "score": 1423.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "2335 blind votes, 65.3% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "gemini-4-carbon",
-      "model_raw": "gemini-4-carbon",
-      "score": 1406.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "835 blind votes, 67% win rate"
+        "1666 blind votes, 67.7% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gemini-4-neon",
       "model_raw": "gemini-4-neon",
-      "score": 1396.0,
+      "score": 1406.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "889 blind votes, 65.2% win rate"
+        "1660 blind votes, 65.8% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "california",
+      "model_raw": "california",
+      "score": 1406.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "2438 blind votes, 64.5% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "gemini-4-carbon",
+      "model_raw": "gemini-4-carbon",
+      "score": 1404.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "966 blind votes, 66% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "muse-wonder-1-0",
       "model_raw": "muse-wonder-1.0",
-      "score": 1395.0,
+      "score": 1394.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "2808 blind votes, 61.6% win rate"
+        "2913 blind votes, 61.8% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "washington",
       "model_raw": "washington",
-      "score": 1387.0,
+      "score": 1392.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "499 blind votes, 60.7% win rate"
+        "745 blind votes, 60% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-6-1-sol",
       "model_raw": "gpt-6.1-sol",
-      "score": 1386.0,
+      "score": 1387.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "3993 blind votes, 58.5% win rate"
+        "4238 blind votes, 58.8% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "kimi-k3-1-pro",
       "model_raw": "kimi-k3.1-pro",
-      "score": 1380.0,
+      "score": 1378.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "2735 blind votes, 62.1% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "gemini-4-argon",
-      "model_raw": "gemini-4-argon",
-      "score": 1349.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "4497 blind votes, 53.6% win rate"
+        "2899 blind votes, 61.8% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-5-6-sol",
       "model_raw": "gpt-5.6-sol-xhigh",
-      "score": 1349.0,
+      "score": 1348.0,
       "ci": null,
       "effort": "xhigh",
       "org": null,
       "release_date": null,
       "notes": [
-        "2892 blind votes, 61.4% win rate"
+        "3042 blind votes, 61.2% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "fable-5-1",
       "model_raw": "claude-fable-5-1",
-      "score": 1348.0,
+      "score": 1346.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1787 blind votes, 59.5% win rate"
+        "1785 blind votes, 59.6% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "gemini-4-argon",
+      "model_raw": "gemini-4-argon",
+      "score": 1345.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "4675 blind votes, 53.4% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "kimi-k3",
       "model_raw": "kimi-k3",
-      "score": 1342.0,
+      "score": 1339.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1953 blind votes, 55.8% win rate"
+        "2127 blind votes, 55.2% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gemini-4-hydrogen",
       "model_raw": "gemini-4-hydrogen",
-      "score": 1334.0,
+      "score": 1331.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "2010 blind votes, 52.3% win rate"
+        "2273 blind votes, 52% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "muse-spark-1-3",
       "model_raw": "muse-spark-1.3-max",
-      "score": 1328.0,
+      "score": 1323.0,
       "ci": null,
       "effort": "max",
       "org": null,
       "release_date": null,
       "notes": [
-        "8850 blind votes, 56.1% win rate"
+        "8991 blind votes, 55.8% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "opus-5",
       "model_raw": "claude-opus-5",
-      "score": 1316.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "3530 blind votes, 57.9% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "idaho",
-      "model_raw": "idaho",
       "score": 1314.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1168 blind votes, 59.3% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "muse-spark-1-3",
-      "model_raw": "muse-spark-1.3",
-      "score": 1314.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "12669 blind votes, 54.2% win rate"
+        "3631 blind votes, 57.8% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-6-1-terra",
       "model_raw": "gpt-6.1-terra",
+      "score": 1314.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "4367 blind votes, 51.6% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "ergo-1-0",
+      "model_raw": "ergo-1.0",
       "score": 1313.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "4072 blind votes, 51.4% win rate"
+        "685 blind votes, 51.4% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "idaho",
+      "model_raw": "idaho",
+      "score": 1311.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1207 blind votes, 58.8% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "arbela",
+      "model_raw": "arbela",
+      "score": 1310.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "535 blind votes, 51.4% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "muse-spark-1-3",
+      "model_raw": "muse-spark-1.3",
+      "score": 1310.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "12733 blind votes, 54.1% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "haiku-5-5",
       "model_raw": "claude-haiku-5-5",
-      "score": 1312.0,
+      "score": 1308.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "4081 blind votes, 52.9% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "fable-5",
-      "model_raw": "claude-fable-5",
-      "score": 1307.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "3193 blind votes, 60.7% win rate"
+        "4223 blind votes, 52.7% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "deepseek-v4-1-flash",
       "model_raw": "deepseek-v4-1-flash",
-      "score": 1307.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "10214 blind votes, 54.7% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "large-4-oss",
-      "model_raw": "mistral-large-4-oss",
       "score": 1304.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "546 blind votes, 53.1% win rate"
+        "10198 blind votes, 54.7% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "fable-5",
+      "model_raw": "claude-fable-5",
+      "score": 1303.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "3175 blind votes, 60.7% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "glm-5-4",
+      "model_raw": "glm-5.4",
+      "score": 1301.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "554 blind votes, 51.6% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-5-6-sol",
       "model_raw": "gpt-5.6-sol",
-      "score": 1296.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "5931 blind votes, 57.6% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "hampshire",
-      "model_raw": "hampshire",
-      "score": 1295.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "9026 blind votes, 53.4% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "qwen3-8-max-preview",
-      "model_raw": "qwen3.8-max-preview",
-      "score": 1295.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "3430 blind votes, 52.4% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "snowhare",
-      "model_raw": "snowhare",
-      "score": 1295.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "2961 blind votes, 53% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "gemini-3-7-flash",
-      "model_raw": "gemini-3.7-flash",
-      "score": 1294.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "14063 blind votes, 53.2% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "colorado",
-      "model_raw": "colorado",
       "score": 1292.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "3229 blind votes, 52.6% win rate"
+        "6028 blind votes, 57.3% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "inkling-2-mini",
-      "model_raw": "inkling-2-mini",
+      "model": "hampshire",
+      "model_raw": "hampshire",
+      "score": 1292.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "9148 blind votes, 53.4% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "qwen3-8-max-preview",
+      "model_raw": "qwen3.8-max-preview",
+      "score": 1292.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "3447 blind votes, 52.4% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "gemini-3-7-flash",
+      "model_raw": "gemini-3.7-flash",
       "score": 1291.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "696 blind votes, 52% win rate"
+        "14234 blind votes, 53% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "grok-4-7",
-      "model_raw": "grok-4.7",
-      "score": 1290.0,
+      "model": "snowhare",
+      "model_raw": "snowhare",
+      "score": 1291.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1611 blind votes, 50.5% win rate"
+        "3065 blind votes, 52.7% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-6-sol",
       "model_raw": "gpt-6-sol",
-      "score": 1286.0,
+      "score": 1289.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "2732 blind votes, 52.5% win rate"
+        "2969 blind votes, 52.8% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "colorado",
+      "model_raw": "colorado",
+      "score": 1289.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "3225 blind votes, 52.6% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "large-4-oss",
+      "model_raw": "mistral-large-4-oss",
+      "score": 1288.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "876 blind votes, 46.7% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "grok-4-7",
+      "model_raw": "grok-4.7",
+      "score": 1288.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1634 blind votes, 50.5% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "inkling-2-mini",
+      "model_raw": "inkling-2-mini",
+      "score": 1277.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "805 blind votes, 48.8% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gemini-3-8-flash",
       "model_raw": "gemini-3.8-flash",
-      "score": 1279.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "11912 blind votes, 50.9% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "muse-spark-1-2",
-      "model_raw": "muse-spark-1.2",
       "score": 1275.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "11904 blind votes, 50.3% win rate"
+        "11988 blind votes, 50.9% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "muse-spark-1-2",
+      "model_raw": "muse-spark-1.2",
+      "score": 1272.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "11944 blind votes, 50.3% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "cortado",
       "model_raw": "cortado",
-      "score": 1271.0,
+      "score": 1268.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "5480 blind votes, 50.5% win rate"
+        "5459 blind votes, 50.4% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-5-5",
       "model_raw": "gpt-5.5",
-      "score": 1266.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "7815 blind votes, 56.1% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "grogu",
-      "model_raw": "grogu",
       "score": 1262.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "8534 blind votes, 52.5% win rate"
+        "7951 blind votes, 55.9% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "grogu",
+      "model_raw": "grogu",
+      "score": 1259.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "8559 blind votes, 52.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "sonnet-5",
       "model_raw": "claude-sonnet-5",
-      "score": 1256.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "4030 blind votes, 51.4% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "hy4-direct",
-      "model_raw": "hy4-direct",
-      "score": 1255.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "405 blind votes, 46.2% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "notebook",
-      "model_raw": "notebook",
       "score": 1253.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "5381 blind votes, 46.8% win rate"
+        "4040 blind votes, 51.2% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "opus-4-6",
-      "model_raw": "claude-opus-4-6-thinking",
-      "score": 1249.0,
-      "ci": null,
-      "effort": "thinking",
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "2742 blind votes, 61% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "mimo-v2-5-pro",
-      "model_raw": "mimo-v2.5-pro",
-      "score": 1249.0,
+      "model": "notebook",
+      "model_raw": "notebook",
+      "score": 1251.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "5160 blind votes, 54.1% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "deepseek-v4-1-flash-1017",
-      "model_raw": "deepseek-v4-1-flash-1017",
-      "score": 1246.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "2614 blind votes, 44.5% win rate"
+        "5400 blind votes, 46.8% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "hy4",
       "model_raw": "hy4",
+      "score": 1249.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1040 blind votes, 47.6% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "opus-4-6",
+      "model_raw": "claude-opus-4-6-thinking",
+      "score": 1247.0,
+      "ci": null,
+      "effort": "thinking",
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "2687 blind votes, 61.2% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "mimo-v2-5-pro",
+      "model_raw": "mimo-v2.5-pro",
+      "score": 1246.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "5123 blind votes, 54.2% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "hy4-direct",
+      "model_raw": "hy4-direct",
       "score": 1244.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "950 blind votes, 47% win rate"
+        "517 blind votes, 43.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "opus-4-6",
-      "model_raw": "claude-opus-4-6",
+      "model": "deepseek-v4-1-flash-1017",
+      "model_raw": "deepseek-v4-1-flash-1017",
       "score": 1243.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "4240 blind votes, 60.5% win rate"
+        "2708 blind votes, 44.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "coconut",
-      "model_raw": "coconut",
+      "model": "qwen4-35b-a3b",
+      "model_raw": "qwen4-35b-a3b",
+      "score": 1242.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "519 blind votes, 46.8% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "opus-4-6",
+      "model_raw": "claude-opus-4-6",
       "score": 1240.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "5486 blind votes, 54.6% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "evergreen",
-      "model_raw": "evergreen",
-      "score": 1240.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "6147 blind votes, 47.4% win rate"
+        "4157 blind votes, 60.6% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "muse-spark-open",
       "model_raw": "muse-spark-open",
-      "score": 1240.0,
+      "score": 1238.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1230 blind votes, 47% win rate"
+        "1364 blind votes, 46.3% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "coconut",
+      "model_raw": "coconut",
+      "score": 1236.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "5462 blind votes, 54.6% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "evergreen",
+      "model_raw": "evergreen",
+      "score": 1236.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "6130 blind votes, 47.4% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "glm-5-2",
       "model_raw": "glm-5.2",
-      "score": 1239.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "8153 blind votes, 49% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "gemini-3-5-flash",
-      "model_raw": "gemini-3.5-flash",
       "score": 1234.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "6772 blind votes, 51.8% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "qwen3-7",
-      "model_raw": "qwen3.7-max",
-      "score": 1234.0,
-      "ci": null,
-      "effort": "max",
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "7250 blind votes, 51.7% win rate"
+        "8151 blind votes, 48.8% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gemini-3-6-flash",
       "model_raw": "gemini-3.6-flash",
-      "score": 1234.0,
+      "score": 1233.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "6324 blind votes, 50.1% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "deca-2-6-ultra",
-      "model_raw": "deca-2.6-ultra",
-      "score": 1234.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "340 blind votes, 47.9% win rate"
+        "6392 blind votes, 50.3% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "opus-4-8",
       "model_raw": "claude-opus-4-8",
-      "score": 1233.0,
+      "score": 1231.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "5433 blind votes, 51.4% win rate"
+        "5485 blind votes, 51.3% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "gemini-3-5-flash",
+      "model_raw": "gemini-3.5-flash",
+      "score": 1230.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "6843 blind votes, 51.6% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "qwen3-7",
+      "model_raw": "qwen3.7-max",
+      "score": 1230.0,
+      "ci": null,
+      "effort": "max",
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "7294 blind votes, 51.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "yoda",
       "model_raw": "yoda",
-      "score": 1233.0,
+      "score": 1230.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "6330 blind votes, 48.2% win rate"
+        "6414 blind votes, 48.1% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "deca-2-5-ultra-2",
       "model_raw": "deca-2.5-ultra-2",
-      "score": 1233.0,
+      "score": 1229.0,
       "ci": null,
       "effort": null,
       "org": null,
@@ -803,48 +855,61 @@
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "qwen3-7-plus",
-      "model_raw": "qwen3.7-plus",
-      "score": 1231.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "4080 blind votes, 48% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "sonnet-4-6",
-      "model_raw": "claude-sonnet-4-6",
-      "score": 1230.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "4471 blind votes, 58.7% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "gpt-6-luna",
-      "model_raw": "gpt-6-luna",
+      "model": "deca-2-6-ultra",
+      "model_raw": "deca-2.6-ultra",
       "score": 1228.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "2482 blind votes, 46% win rate"
+        "338 blind votes, 47.6% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "sonnet-4-6",
+      "model_raw": "claude-sonnet-4-6",
+      "score": 1227.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "4389 blind votes, 58.8% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "qwen3-7-plus",
+      "model_raw": "qwen3.7-plus",
+      "score": 1227.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "4163 blind votes, 47.7% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "gpt-6-luna",
+      "model_raw": "gpt-6-luna",
+      "score": 1223.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "2612 blind votes, 45.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "deca-2-5-mini",
       "model_raw": "deca-2.5-mini",
-      "score": 1226.0,
+      "score": 1223.0,
       "ci": null,
       "effort": null,
       "org": null,
@@ -857,137 +922,124 @@
       "benchmark": "design-arena-gamedev",
       "model": "mimo-v2-5",
       "model_raw": "mimo-v2.5",
-      "score": 1225.0,
+      "score": 1222.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "5872 blind votes, 52.5% win rate"
+        "5844 blind votes, 52.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "kimi-k2-6",
       "model_raw": "kimi-k2.6",
-      "score": 1221.0,
+      "score": 1217.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "4955 blind votes, 54.8% win rate"
+        "4951 blind votes, 54.8% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "glm-5-turbo",
       "model_raw": "glm-5-turbo",
-      "score": 1220.0,
+      "score": 1215.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "5799 blind votes, 51.9% win rate"
+        "5838 blind votes, 51.6% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "galapagos",
       "model_raw": "galapagos",
-      "score": 1210.0,
+      "score": 1207.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "2384 blind votes, 57.6% win rate"
+        "2338 blind votes, 57.7% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "glm-5",
       "model_raw": "glm-5",
-      "score": 1206.0,
+      "score": 1204.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "5683 blind votes, 57.4% win rate"
+        "5577 blind votes, 57.7% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "deepseek-v4-pro",
       "model_raw": "deepseek-v4-pro",
-      "score": 1203.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "4188 blind votes, 53% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "opus-4-5",
-      "model_raw": "claude-opus-4-5",
-      "score": 1201.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "5027 blind votes, 59.3% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "gpt-5-6-terra",
-      "model_raw": "gpt-5.6-terra",
-      "score": 1200.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "13878 blind votes, 47.6% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "nex-n2-pro",
-      "model_raw": "nex-n2-pro",
       "score": 1199.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1991 blind votes, 49.6% win rate"
+        "4183 blind votes, 53% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "hy4-flash",
-      "model_raw": "hy4-flash",
+      "model": "gpt-5-6-terra",
+      "model_raw": "gpt-5.6-terra",
+      "score": 1197.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "14010 blind votes, 47.6% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "opus-4-5",
+      "model_raw": "claude-opus-4-5",
       "score": 1196.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1143 blind votes, 41.7% win rate"
+        "4893 blind votes, 59.3% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "nex-n2-pro",
+      "model_raw": "nex-n2-pro",
+      "score": 1195.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1990 blind votes, 49.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "radon",
       "model_raw": "radon",
-      "score": 1195.0,
+      "score": 1191.0,
       "ci": null,
       "effort": null,
       "org": null,
@@ -1000,20 +1052,33 @@
       "benchmark": "design-arena-gamedev",
       "model": "kimi-k2-7-code",
       "model_raw": "kimi-k2.7-code",
-      "score": 1193.0,
+      "score": 1190.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "4183 blind votes, 46.2% win rate"
+        "4246 blind votes, 46.1% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "hy4-flash",
+      "model_raw": "hy4-flash",
+      "score": 1190.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1198 blind votes, 40.6% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "large-4-0",
       "model_raw": "mistral-large-4-0",
-      "score": 1189.0,
+      "score": 1186.0,
       "ci": null,
       "effort": null,
       "org": null,
@@ -1026,254 +1091,267 @@
       "benchmark": "design-arena-gamedev",
       "model": "glm-5v-turbo",
       "model_raw": "glm-5v-turbo",
-      "score": 1187.0,
+      "score": 1183.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "8414 blind votes, 48.8% win rate"
+        "8372 blind votes, 48.6% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "mercury-3",
       "model_raw": "mercury-3",
-      "score": 1187.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "912 blind votes, 43.3% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "qwen3-6-plus",
-      "model_raw": "qwen3.6-plus",
-      "score": 1184.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "8684 blind votes, 47.9% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "minimax-m3",
-      "model_raw": "minimax-m3",
       "score": 1181.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "5086 blind votes, 44.8% win rate"
+        "908 blind votes, 43.2% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "qwen3-6-plus",
+      "model_raw": "qwen3.6-plus",
+      "score": 1179.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "8694 blind votes, 47.4% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "deepocto",
       "model_raw": "deepocto",
-      "score": 1180.0,
+      "score": 1177.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "7099 blind votes, 48.8% win rate"
+        "7027 blind votes, 48.6% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "deepseek-v4-flash-0731",
       "model_raw": "deepseek-v4-flash-0731",
-      "score": 1180.0,
+      "score": 1176.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1576 blind votes, 44.9% win rate"
+        "1578 blind votes, 44.8% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "ernie-5-5-flash-preview",
+      "model_raw": "ernie-5-5-flash-preview",
+      "score": 1175.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "204 blind votes, 38.7% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "kimi-k2-5",
       "model_raw": "kimi-k2.5",
-      "score": 1178.0,
+      "score": 1174.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "4998 blind votes, 53.4% win rate"
+        "4921 blind votes, 53.4% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "minimax-m3",
+      "model_raw": "minimax-m3",
+      "score": 1174.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "5127 blind votes, 44.2% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "hy3-direct",
       "model_raw": "hy3-direct",
-      "score": 1178.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "3739 blind votes, 41.1% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "gemini-3-1-pro-preview",
-      "model_raw": "gemini-3.1-pro-preview",
       "score": 1173.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "6857 blind votes, 52.4% win rate"
+        "3797 blind votes, 40.7% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "hy4-flash-direct",
-      "model_raw": "hy4-flash-direct",
-      "score": 1172.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "505 blind votes, 37% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "beam-1-0",
-      "model_raw": "beam-1.0",
-      "score": 1171.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "1309 blind votes, 39.6% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "gpt-5-6-luna",
-      "model_raw": "gpt-5.6-luna",
+      "model": "gemini-3-1-pro-preview",
+      "model_raw": "gemini-3.1-pro-preview",
       "score": 1169.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "4700 blind votes, 41.1% win rate"
+        "6734 blind votes, 52.4% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "hy4-flash-direct",
+      "model_raw": "hy4-flash-direct",
+      "score": 1166.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "633 blind votes, 35.4% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "deepseek-v4-flash",
       "model_raw": "deepseek-v4-flash",
-      "score": 1168.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "4371 blind votes, 50.2% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "riftrunner",
-      "model_raw": "riftrunner",
-      "score": 1168.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "2607 blind votes, 60.9% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "gpt-5-4",
-      "model_raw": "gpt-5.4-none",
-      "score": 1166.0,
-      "ci": null,
-      "effort": "none",
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "3993 blind votes, 53.6% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "macaroni",
-      "model_raw": "macaroni",
-      "score": 1166.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "3319 blind votes, 56% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "grok-4-20-beta",
-      "model_raw": "grok-4-20-beta-reasoning",
       "score": 1164.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "6009 blind votes, 50.3% win rate"
+        "4357 blind votes, 50.2% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "riftrunner",
+      "model_raw": "riftrunner",
+      "score": 1163.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "2503 blind votes, 61.1% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "gpt-5-6-luna",
+      "model_raw": "gpt-5.6-luna",
+      "score": 1163.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "4808 blind votes, 40.5% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "gpt-5-4",
+      "model_raw": "gpt-5.4-none",
+      "score": 1162.0,
+      "ci": null,
+      "effort": "none",
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "3887 blind votes, 53.7% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "grok-4-20-beta",
+      "model_raw": "grok-4-20-beta-reasoning",
+      "score": 1162.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "5893 blind votes, 50.5% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "macaroni",
+      "model_raw": "macaroni",
+      "score": 1162.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "3225 blind votes, 56.2% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "beam-1-0",
+      "model_raw": "beam-1.0",
+      "score": 1162.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1379 blind votes, 38.2% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-5-4",
       "model_raw": "gpt-5.4-low",
-      "score": 1162.0,
+      "score": 1160.0,
       "ci": null,
       "effort": "low",
       "org": null,
       "release_date": null,
       "notes": [
-        "3768 blind votes, 52.8% win rate"
+        "3658 blind votes, 53% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "glm-4-7",
       "model_raw": "glm-4.7",
-      "score": 1160.0,
+      "score": 1156.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "5100 blind votes, 55.2% win rate"
+        "4956 blind votes, 55.3% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "honeycomb",
       "model_raw": "honeycomb",
-      "score": 1158.0,
+      "score": 1152.0,
       "ci": null,
       "effort": null,
       "org": null,
@@ -1286,176 +1364,176 @@
       "benchmark": "design-arena-gamedev",
       "model": "gpt-5",
       "model_raw": "gpt-5-high",
-      "score": 1157.0,
+      "score": 1151.0,
       "ci": null,
       "effort": "high",
       "org": null,
       "release_date": null,
       "notes": [
-        "1283 blind votes, 59.3% win rate"
+        "1262 blind votes, 59.4% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "rockhopper",
       "model_raw": "rockhopper",
-      "score": 1155.0,
+      "score": 1150.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "3760 blind votes, 52.8% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "solar-pro4-direct",
-      "model_raw": "solar-pro4-direct",
-      "score": 1151.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "769 blind votes, 41% win rate"
+        "3670 blind votes, 52.8% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-5-1",
       "model_raw": "gpt-5.1-high",
-      "score": 1150.0,
+      "score": 1149.0,
       "ci": null,
       "effort": "high",
       "org": null,
       "release_date": null,
       "notes": [
-        "1810 blind votes, 55.8% win rate"
+        "1705 blind votes, 56.4% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "agi-01-swift",
-      "model_raw": "agi-01-swift",
-      "score": 1149.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "211 blind votes, 46% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "deepmolt",
-      "model_raw": "deepmolt",
+      "model": "solar-pro4-direct",
+      "model_raw": "solar-pro4-direct",
       "score": 1148.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1570 blind votes, 55.5% win rate"
+        "766 blind votes, 41.1% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "mumble",
-      "model_raw": "mumble",
-      "score": 1147.0,
+      "model": "deepmolt",
+      "model_raw": "deepmolt",
+      "score": 1143.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "4108 blind votes, 51.9% win rate"
+        "1441 blind votes, 55.7% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "grok-4-20-beta",
       "model_raw": "grok-4-20-beta-non-reasoning",
-      "score": 1146.0,
+      "score": 1143.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "7041 blind votes, 47.4% win rate"
+        "6922 blind votes, 47.4% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "opus-4",
-      "model_raw": "claude-opus-4",
+      "model": "mumble",
+      "model_raw": "mumble",
       "score": 1142.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1654 blind votes, 59.9% win rate"
+        "4001 blind votes, 51.9% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "opus-4-1",
-      "model_raw": "claude-opus-4-1-20250805-thinking",
-      "score": 1142.0,
-      "ci": null,
-      "effort": "thinking",
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "1522 blind votes, 58.3% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "grok-4-3",
-      "model_raw": "grok-4.3",
-      "score": 1142.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "7948 blind votes, 42.1% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "deca-2-6-mini",
-      "model_raw": "deca-2.6-mini",
+      "model": "agi-01-swift",
+      "model_raw": "agi-01-swift",
       "score": 1141.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "489 blind votes, 33.1% win rate"
+        "211 blind votes, 45.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "sonnet-4-5",
-      "model_raw": "claude-sonnet-4-5",
+      "model": "grok-4-3",
+      "model_raw": "grok-4.3",
+      "score": 1138.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "8005 blind votes, 42.1% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "opus-4",
+      "model_raw": "claude-opus-4",
       "score": 1137.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "6017 blind votes, 51.1% win rate"
+        "1613 blind votes, 60.2% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "opus-4-1",
+      "model_raw": "claude-opus-4-1-20250805-thinking",
+      "score": 1137.0,
+      "ci": null,
+      "effort": "thinking",
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1506 blind votes, 58.6% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "sonnet-4-5",
+      "model_raw": "claude-sonnet-4-5",
+      "score": 1132.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "5900 blind votes, 51% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "opus-4-1",
+      "model_raw": "claude-opus-4-1-20250805",
+      "score": 1131.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "5282 blind votes, 51.6% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gemini-3-flash-preview",
       "model_raw": "gemini-3-flash-preview",
-      "score": 1137.0,
+      "score": 1131.0,
       "ci": null,
       "effort": null,
       "org": null,
@@ -1468,241 +1546,202 @@
       "benchmark": "design-arena-gamedev",
       "model": "sonnet-4-5",
       "model_raw": "claude-sonnet-4-5-thinking",
-      "score": 1135.0,
+      "score": 1130.0,
       "ci": null,
       "effort": "thinking",
       "org": null,
       "release_date": null,
       "notes": [
-        "5894 blind votes, 50.5% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "opus-4-1",
-      "model_raw": "claude-opus-4-1-20250805",
-      "score": 1134.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "5412 blind votes, 51.3% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "gpt-5-3-codex",
-      "model_raw": "gpt-5.3-codex",
-      "score": 1133.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "2961 blind votes, 51.3% win rate"
+        "5767 blind votes, 50.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "inkling",
       "model_raw": "inkling",
-      "score": 1133.0,
+      "score": 1129.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "3895 blind votes, 37% win rate"
+        "3958 blind votes, 36.8% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "gpt-5-3-codex",
+      "model_raw": "gpt-5.3-codex",
+      "score": 1128.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "2806 blind votes, 51.3% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-5-1",
       "model_raw": "gpt-5.1-medium",
-      "score": 1131.0,
+      "score": 1123.0,
       "ci": null,
       "effort": "medium",
       "org": null,
       "release_date": null,
       "notes": [
-        "2475 blind votes, 54.2% win rate"
+        "2373 blind votes, 54.1% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-5",
       "model_raw": "gpt-5",
-      "score": 1126.0,
+      "score": 1121.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "4167 blind votes, 52.2% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "solar-mini4-5-preview",
-      "model_raw": "solar-mini4-5-preview",
-      "score": 1126.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "561 blind votes, 33.7% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "step-3-7-flash",
-      "model_raw": "step-3.7-flash",
-      "score": 1124.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "5113 blind votes, 36.6% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "glm-4-6",
-      "model_raw": "glm-4.6",
-      "score": 1122.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "1927 blind votes, 54.8% win rate"
+        "4045 blind votes, 52.2% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-5-1",
       "model_raw": "gpt-5.1-low",
-      "score": 1122.0,
+      "score": 1120.0,
       "ci": null,
       "effort": "low",
       "org": null,
       "release_date": null,
       "notes": [
-        "2690 blind votes, 53.3% win rate"
+        "2554 blind votes, 53.8% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "deepseek-v3-2-exp",
-      "model_raw": "deepseek-v3p2-exp",
-      "score": 1116.0,
+      "model": "deca-2-6-mini",
+      "model_raw": "deca-2.6-mini",
+      "score": 1120.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "2057 blind votes, 53% win rate"
+        "485 blind votes, 30.5% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "glm-4-6",
+      "model_raw": "glm-4.6",
+      "score": 1117.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1874 blind votes, 54.9% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "step-3-7-flash",
+      "model_raw": "step-3.7-flash",
+      "score": 1117.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "5151 blind votes, 36.1% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "glm-4-5",
       "model_raw": "glm-4.5",
-      "score": 1116.0,
+      "score": 1111.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1994 blind votes, 54.4% win rate"
+        "1959 blind votes, 54.6% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "qwen3-5-397b-a17b",
-      "model_raw": "qwen3.5-397b-a17b",
-      "score": 1112.0,
+      "model": "solar-mini4-5-preview",
+      "model_raw": "solar-mini4-5-preview",
+      "score": 1106.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1162 blind votes, 50.2% win rate"
+        "592 blind votes, 29.9% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "deepseek-v3-2-exp",
+      "model_raw": "deepseek-v3p2-exp",
+      "score": 1105.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1947 blind votes, 52.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "sonnet-3-7",
       "model_raw": "claude-3.7-sonnet",
-      "score": 1110.0,
+      "score": 1104.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1368 blind votes, 54.4% win rate"
+        "1333 blind votes, 54.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "sonnet-4",
       "model_raw": "claude-sonnet-4-thinking",
-      "score": 1110.0,
+      "score": 1103.0,
       "ci": null,
       "effort": "thinking",
       "org": null,
       "release_date": null,
       "notes": [
-        "1583 blind votes, 54.9% win rate"
+        "1528 blind votes, 54.7% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "nemotron-3-ultra-550b-a55b",
-      "model_raw": "nemotron-3-ultra-550b-a55b",
-      "score": 1109.0,
+      "model": "qwen3-5-397b-a17b",
+      "model_raw": "qwen3.5-397b-a17b",
+      "score": 1103.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "5523 blind votes, 35.3% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "glm-4-7-flash",
-      "model_raw": "glm-4.7-flash",
-      "score": 1106.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "1556 blind votes, 49.7% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "minimax-m2-1",
-      "model_raw": "minimax-m2.1",
-      "score": 1106.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "2300 blind votes, 50.4% win rate"
+        "1028 blind votes, 49.7% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "hy3",
       "model_raw": "hy3",
-      "score": 1106.0,
+      "score": 1102.0,
       "ci": null,
       "effort": null,
       "org": null,
@@ -1713,334 +1752,360 @@
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "sonnet-4",
-      "model_raw": "claude-sonnet-4",
-      "score": 1105.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "1686 blind votes, 55.4% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "deepseek-v3-2",
-      "model_raw": "deepseek-v3p2",
-      "score": 1103.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "4503 blind votes, 46.6% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
       "model": "gpt-5-1",
       "model_raw": "gpt-5.1-none",
-      "score": 1103.0,
+      "score": 1099.0,
       "ci": null,
       "effort": "none",
       "org": null,
       "release_date": null,
       "notes": [
-        "2635 blind votes, 50.5% win rate"
+        "2491 blind votes, 50.8% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "deepseek-v3-1",
-      "model_raw": "deepseek-v3p1-thinking",
-      "score": 1102.0,
+      "model": "sonnet-4",
+      "model_raw": "claude-sonnet-4",
+      "score": 1098.0,
       "ci": null,
-      "effort": "thinking",
+      "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1456 blind votes, 52.5% win rate"
+        "1650 blind votes, 55.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "mimo-v2-flash",
       "model_raw": "mimo-v2-flash",
-      "score": 1102.0,
+      "score": 1098.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "4840 blind votes, 48.5% win rate"
+        "4688 blind votes, 48.7% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "minimax-m2-1",
+      "model_raw": "minimax-m2.1",
+      "score": 1098.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "2176 blind votes, 50.2% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "nemotron-3-ultra-550b-a55b",
+      "model_raw": "nemotron-3-ultra-550b-a55b",
+      "score": 1098.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "5489 blind votes, 34.3% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "glm-4-7-flash",
+      "model_raw": "glm-4.7-flash",
+      "score": 1096.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1433 blind votes, 49.1% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "deepseek-v3-2",
+      "model_raw": "deepseek-v3p2",
+      "score": 1094.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "4323 blind votes, 45.9% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-5-mini",
       "model_raw": "gpt-5-mini",
-      "score": 1101.0,
+      "score": 1094.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "5237 blind votes, 46.4% win rate"
+        "5068 blind votes, 46.1% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "deepseek-v3-1",
+      "model_raw": "deepseek-v3p1-thinking",
+      "score": 1093.0,
+      "ci": null,
+      "effort": "thinking",
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1411 blind votes, 52.2% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "minimax-m2-stable",
       "model_raw": "minimax-m2-stable",
-      "score": 1089.0,
+      "score": 1079.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1188 blind votes, 48.1% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "muse-glimmer",
-      "model_raw": "muse-glimmer-30b",
-      "score": 1083.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "1230 blind votes, 28.5% win rate"
+        "1107 blind votes, 47.4% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gemini-2-5-pro",
       "model_raw": "gemini-2.5-pro",
-      "score": 1083.0,
+      "score": 1075.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "633 blind votes, 54.2% win rate"
+        "597 blind votes, 54.1% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "qwen3-5-plus-02-15",
       "model_raw": "qwen3.5-plus-02-15",
-      "score": 1077.0,
+      "score": 1071.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "2800 blind votes, 42.6% win rate"
+        "2654 blind votes, 42.3% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "deepseek-reasoner-r1",
-      "model_raw": "deepseek-reasoner-r1",
-      "score": 1069.0,
+      "model": "muse-glimmer",
+      "model_raw": "muse-glimmer-30b",
+      "score": 1070.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1636 blind votes, 49.3% win rate"
+        "1313 blind votes, 26.8% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "haiku-4-5",
       "model_raw": "claude-haiku-4-5",
-      "score": 1068.0,
+      "score": 1062.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "4495 blind votes, 44.7% win rate"
+        "4303 blind votes, 44.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "nemotron-3-5-super-vl",
-      "model_raw": "nemotron-3.5-super-vl",
-      "score": 1068.0,
+      "model": "deepseek-reasoner-r1",
+      "model_raw": "deepseek-reasoner-r1",
+      "score": 1060.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1619 blind votes, 27.1% win rate"
+        "1577 blind votes, 49.2% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "qwen3",
       "model_raw": "qwen3-max",
-      "score": 1066.0,
+      "score": 1060.0,
       "ci": null,
       "effort": "max",
       "org": null,
       "release_date": null,
       "notes": [
-        "4155 blind votes, 43.9% win rate"
+        "4016 blind votes, 43.8% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "solar-mini4",
-      "model_raw": "solar-mini4",
-      "score": 1066.0,
+      "model": "nemotron-3-5-super-vl",
+      "model_raw": "nemotron-3.5-super-vl",
+      "score": 1060.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1276 blind votes, 26.3% win rate"
+        "1653 blind votes, 26.3% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "glm-4-5-air",
       "model_raw": "glm-4.5-air",
-      "score": 1065.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "1656 blind votes, 48.4% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "gpt-5-1-codex-mini",
-      "model_raw": "gpt-5.1-codex-mini",
-      "score": 1063.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "4176 blind votes, 43.4% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "flint",
-      "model_raw": "flint",
       "score": 1059.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "550 blind votes, 28.2% win rate"
+        "1612 blind votes, 48.5% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "gpt-5-1-codex-mini",
+      "model_raw": "gpt-5.1-codex-mini",
+      "score": 1057.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "4068 blind votes, 43.3% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "flint",
+      "model_raw": "flint",
+      "score": 1052.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "547 blind votes, 28% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "deepseek-v3-1",
       "model_raw": "deepseek-v3p1",
-      "score": 1055.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "1932 blind votes, 47% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "aescoder-4b",
-      "model_raw": "aescoder-4b",
-      "score": 1053.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "5124 blind votes, 42.2% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "large-2512",
-      "model_raw": "mistral-large-2512",
-      "score": 1051.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "4116 blind votes, 41.5% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "trinity-large",
-      "model_raw": "trinity-large-thinking",
-      "score": 1051.0,
-      "ci": null,
-      "effort": "thinking",
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "2062 blind votes, 38.5% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "medium-3-5",
-      "model_raw": "mistral-medium-3.5",
       "score": 1050.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1519 blind votes, 38.5% win rate"
+        "1871 blind votes, 47.3% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "intellect-3",
-      "model_raw": "intellect-3",
-      "score": 1048.0,
+      "model": "large-2512",
+      "model_raw": "mistral-large-2512",
+      "score": 1047.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "4323 blind votes, 41.1% win rate"
+        "3933 blind votes, 41.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "medium-2508",
-      "model_raw": "mistral-medium-2508",
+      "model": "aescoder-4b",
+      "model_raw": "aescoder-4b",
       "score": 1046.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "3814 blind votes, 40.8% win rate"
+        "4884 blind votes, 41.9% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "trinity-large",
+      "model_raw": "trinity-large-thinking",
+      "score": 1045.0,
+      "ci": null,
+      "effort": "thinking",
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "2033 blind votes, 38.4% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "medium-3-5",
+      "model_raw": "mistral-medium-3.5",
+      "score": 1044.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1513 blind votes, 38.3% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "intellect-3",
+      "model_raw": "intellect-3",
+      "score": 1040.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "4130 blind votes, 40.7% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "solar-mini4",
+      "model_raw": "solar-mini4",
+      "score": 1036.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1231 blind votes, 23.2% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-4-1-mini",
       "model_raw": "gpt-4.1-mini",
-      "score": 1042.0,
+      "score": 1034.0,
       "ci": null,
       "effort": null,
       "org": null,
@@ -2051,178 +2116,178 @@
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "grok-4-1-fast",
-      "model_raw": "grok-4-1-fast-non-reasoning",
-      "score": 1039.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "4571 blind votes, 40.6% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "gemini-2-5-flash-preview-09-2025",
-      "model_raw": "gemini-2.5-flash-preview-09-2025",
-      "score": 1037.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "1981 blind votes, 44.3% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "grok-4-fast",
-      "model_raw": "grok-4-fast-non-reasoning",
-      "score": 1037.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "4745 blind votes, 40.6% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "grok-4-1-fast",
-      "model_raw": "grok-4-1-fast-reasoning",
+      "model": "medium-2508",
+      "model_raw": "mistral-medium-2508",
       "score": 1032.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "4255 blind votes, 39.5% win rate"
+        "3569 blind votes, 39.6% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "grok-4-1-fast",
+      "model_raw": "grok-4-1-fast-non-reasoning",
+      "score": 1031.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "4324 blind votes, 40.2% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "gemini-2-5-flash-preview-09-2025",
+      "model_raw": "gemini-2.5-flash-preview-09-2025",
+      "score": 1030.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1917 blind votes, 44.2% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "grok-4-fast",
+      "model_raw": "grok-4-fast-non-reasoning",
+      "score": 1028.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "4503 blind votes, 40% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "grok-4-1-fast",
+      "model_raw": "grok-4-1-fast-reasoning",
+      "score": 1021.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "4014 blind votes, 38.7% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "deepseek-chat",
       "model_raw": "deepseek-chat",
-      "score": 1025.0,
+      "score": 1013.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1888 blind votes, 43.8% win rate"
+        "1816 blind votes, 43.2% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gemini-2-5-flash-lite-preview-09-2025",
       "model_raw": "gemini-2.5-flash-lite-preview-09-2025",
-      "score": 1018.0,
+      "score": 1008.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "584 blind votes, 45.9% win rate"
+        "576 blind votes, 45.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-5-nano",
       "model_raw": "gpt-5-nano",
-      "score": 1016.0,
+      "score": 1003.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "533 blind votes, 46.5% win rate"
+        "511 blind votes, 45.6% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gemini-3-1-flash-lite-preview",
       "model_raw": "gemini-3.1-flash-lite-preview",
-      "score": 1000.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "3707 blind votes, 33.7% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "grok-3",
-      "model_raw": "grok-3",
-      "score": 997.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "2929 blind votes, 38.9% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "v0-1-5-md",
-      "model_raw": "v0-1.5-md",
       "score": 995.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1087 blind votes, 38.1% win rate"
+        "3539 blind votes, 33.6% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "grok-3",
+      "model_raw": "grok-3",
+      "score": 991.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "2756 blind votes, 38.9% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "grok-4-fast",
       "model_raw": "grok-4-fast-reasoning",
-      "score": 993.0,
+      "score": 986.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "4733 blind votes, 35.1% win rate"
+        "4547 blind votes, 34.8% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "medium-2505",
       "model_raw": "mistral-medium-2505",
-      "score": 989.0,
+      "score": 986.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "599 blind votes, 45.2% win rate"
+        "583 blind votes, 46% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "gemini-2-5-flash",
-      "model_raw": "gemini-2.5-flash",
-      "score": 976.0,
+      "model": "v0-1-5-md",
+      "model_raw": "v0-1.5-md",
+      "score": 980.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "514 blind votes, 43.6% win rate"
+        "1004 blind votes, 37% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-o4-mini",
       "model_raw": "gpt-o4-mini",
-      "score": 974.0,
+      "score": 966.0,
       "ci": null,
       "effort": null,
       "org": null,
@@ -2233,87 +2298,113 @@
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "grok-4",
-      "model_raw": "grok-4",
-      "score": 973.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "2530 blind votes, 35.6% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
       "model": "magistral-medium-2509",
       "model_raw": "magistral-medium-2509",
-      "score": 967.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "484 blind votes, 39% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "gpt-oss-120b",
-      "model_raw": "gpt-oss-120b",
       "score": 963.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "445 blind votes, 40.5% win rate"
+        "471 blind votes, 39.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "grok-code-fast-1",
-      "model_raw": "grok-code-fast-1",
-      "score": 959.0,
+      "model": "grok-4",
+      "model_raw": "grok-4",
+      "score": 962.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "339 blind votes, 39.5% win rate"
+        "2355 blind votes, 35.2% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "devstral-medium-2507",
-      "model_raw": "devstral-medium-2507",
+      "model": "gemini-2-5-flash",
+      "model_raw": "gemini-2.5-flash",
+      "score": 958.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "489 blind votes, 42.3% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "gpt-oss-120b",
+      "model_raw": "gpt-oss-120b",
       "score": 957.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "594 blind votes, 41.4% win rate"
+        "434 blind votes, 40.5% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "devstral-medium-2507",
+      "model_raw": "devstral-medium-2507",
+      "score": 949.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "589 blind votes, 41.4% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "grok-code-fast-1",
+      "model_raw": "grok-code-fast-1",
+      "score": 949.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "322 blind votes, 39.1% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "mercury-2",
       "model_raw": "mercury-2",
-      "score": 944.0,
+      "score": 935.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "4797 blind votes, 17.8% win rate"
+        "4744 blind votes, 17.4% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "codestral-2508",
+      "model_raw": "codestral-2508",
+      "score": 933.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "553 blind votes, 36.4% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-4-1-nano",
       "model_raw": "gpt-4.1-nano",
-      "score": 942.0,
+      "score": 933.0,
       "ci": null,
       "effort": null,
       "org": null,
@@ -2324,74 +2415,22 @@
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "codestral-2508",
-      "model_raw": "codestral-2508",
-      "score": 939.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "576 blind votes, 36.3% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
       "model": "olmo-3-1-32b-think",
       "model_raw": "olmo-3.1-32b-think",
-      "score": 938.0,
+      "score": 915.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1967 blind votes, 28.5% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "qwen3-235b-a22b-thinking-2507",
-      "model_raw": "qwen3-235B-a22B-thinking-2507",
-      "score": 928.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "514 blind votes, 34.2% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "qwen3-235b-a22b-instruct-2507",
-      "model_raw": "qwen3-235b-a22b-instruct-2507",
-      "score": 923.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "558 blind votes, 35% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-gamedev",
-      "model": "grok-3-mini",
-      "model_raw": "grok-3-mini",
-      "score": 921.0,
-      "ci": null,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "686 blind votes, 39.5% win rate"
+        "1805 blind votes, 26.7% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "ministral-3b-2512",
       "model_raw": "ministral-3b-2512",
-      "score": 920.0,
+      "score": 912.0,
       "ci": null,
       "effort": null,
       "org": null,
@@ -2402,35 +2441,74 @@
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "magistral-small-2509",
-      "model_raw": "magistral-small-2509",
-      "score": 913.0,
+      "model": "qwen3-235b-a22b-thinking-2507",
+      "model_raw": "qwen3-235B-a22B-thinking-2507",
+      "score": 912.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "525 blind votes, 33% win rate"
+        "494 blind votes, 33.2% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
-      "model": "qwen3-235b-a22b",
-      "model_raw": "qwen3-235b-a22b",
+      "model": "grok-3-mini",
+      "model_raw": "grok-3-mini",
+      "score": 911.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "676 blind votes, 39.5% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "magistral-small-2509",
+      "model_raw": "magistral-small-2509",
+      "score": 901.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "506 blind votes, 32.2% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "qwen3-235b-a22b-instruct-2507",
+      "model_raw": "qwen3-235b-a22b-instruct-2507",
       "score": 899.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "557 blind votes, 32.9% win rate"
+        "508 blind votes, 33.1% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-gamedev",
+      "model": "qwen3-235b-a22b",
+      "model_raw": "qwen3-235b-a22b",
+      "score": 889.0,
+      "ci": null,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "537 blind votes, 32.6% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "gpt-4o",
       "model_raw": "gpt-4o",
-      "score": 878.0,
+      "score": 869.0,
       "ci": null,
       "effort": null,
       "org": null,
@@ -2443,20 +2521,20 @@
       "benchmark": "design-arena-gamedev",
       "model": "qwen3-30b-a3b",
       "model_raw": "qwen3-30b-a3b",
-      "score": 870.0,
+      "score": 855.0,
       "ci": null,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "224 blind votes, 33.9% win rate"
+        "218 blind votes, 33.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-gamedev",
       "model": "llama-3-1-nemotron-ultra-253b",
       "model_raw": "llama-3.1-nemotron-ultra-253b",
-      "score": 841.0,
+      "score": 833.0,
       "ci": null,
       "effort": null,
       "org": null,
@@ -2469,7 +2547,7 @@
       "benchmark": "design-arena-gamedev",
       "model": "llama-4-maverick",
       "model_raw": "llama-4-maverick",
-      "score": 809.0,
+      "score": 799.0,
       "ci": null,
       "effort": null,
       "org": null,
@@ -2482,7 +2560,7 @@
       "benchmark": "design-arena-gamedev",
       "model": "codestral-2-2501",
       "model_raw": "codestral-2-2501",
-      "score": 783.0,
+      "score": 774.0,
       "ci": null,
       "effort": null,
       "org": null,

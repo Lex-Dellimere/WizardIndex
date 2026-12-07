@@ -1,12 +1,25 @@
 {
   "benchmark": "ebr-bench",
-  "fetched_at": "2026-11-30T19:24:42+00:00",
+  "fetched_at": "2026-12-07T19:47:22+00:00",
   "meta": {
     "url": "https://epoch.ai/benchmarks/ebr-bench",
     "via": "https://epoch.ai/benchmarks",
     "credit": "Epoch AI, 'Capabilities & benchmarking', https://epoch.ai/benchmarks (CC BY 4.0)"
   },
   "results": [
+    {
+      "benchmark": "ebr-bench",
+      "model": "gpt-6-2-sol",
+      "model_raw": "gpt-6.2-sol_max",
+      "score": 67.619,
+      "ci": 5.44,
+      "effort": "max",
+      "org": "OpenAI",
+      "release_date": "2026-11-17",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
     {
       "benchmark": "ebr-bench",
       "model": "qwen4",

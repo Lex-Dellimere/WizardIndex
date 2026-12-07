@@ -1,11 +1,22 @@
 {
   "benchmark": "arc-agi-3",
-  "fetched_at": "2026-11-30T19:24:42+00:00",
+  "fetched_at": "2026-12-07T19:47:22+00:00",
   "meta": {
     "url": "https://arcprize.org/leaderboard",
     "dataset": "v3_Semi_Private"
   },
   "results": [
+    {
+      "benchmark": "arc-agi-3",
+      "model": "tufa-labs",
+      "model_raw": "Tufa Labs",
+      "score": 72.56,
+      "ci": null,
+      "effort": null,
+      "org": "ARC Prize 2026",
+      "release_date": "2026-12-04",
+      "notes": []
+    },
     {
       "benchmark": "arc-agi-3",
       "model": "opus-4-6",

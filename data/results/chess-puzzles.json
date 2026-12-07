@@ -1,12 +1,51 @@
 {
   "benchmark": "chess-puzzles",
-  "fetched_at": "2026-11-30T19:24:41+00:00",
+  "fetched_at": "2026-12-07T19:47:21+00:00",
   "meta": {
     "url": "https://epoch.ai/benchmarks/chess-puzzles",
     "via": "https://epoch.ai/benchmarks",
     "credit": "Epoch AI, 'Capabilities & benchmarking', https://epoch.ai/benchmarks (CC BY 4.0)"
   },
   "results": [
+    {
+      "benchmark": "chess-puzzles",
+      "model": "glm-5-4",
+      "model_raw": "glm-5.4_max",
+      "score": 39.0,
+      "ci": 9.61,
+      "effort": "max",
+      "org": "Z.ai (Zhipu AI)",
+      "release_date": "2026-11-23",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "chess-puzzles",
+      "model": "ergo",
+      "model_raw": "Ergo",
+      "score": 40.0,
+      "ci": 9.65,
+      "effort": null,
+      "org": "Amazon",
+      "release_date": "2026-12-01",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "chess-puzzles",
+      "model": "qwen3-8-27b",
+      "model_raw": "qwen3.8-27b_xhigh",
+      "score": 18.0,
+      "ci": 7.57,
+      "effort": "xhigh",
+      "org": "Alibaba",
+      "release_date": "2026-08-14",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
     {
       "benchmark": "chess-puzzles",
       "model": "gpt-6-2-sol",
@@ -81,6 +120,19 @@
       "effort": "xhigh",
       "org": "Google DeepMind",
       "release_date": "2026-11-12",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "chess-puzzles",
+      "model": "seed-1-8",
+      "model_raw": "seed-1.8_high",
+      "score": 21.0,
+      "ci": 8.02,
+      "effort": "high",
+      "org": "ByteDance",
+      "release_date": "2025-12-18",
       "notes": [
         "via Epoch AI; source: Epoch AI evaluation"
       ]

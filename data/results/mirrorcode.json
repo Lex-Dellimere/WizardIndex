@@ -1,6 +1,6 @@
 {
   "benchmark": "mirrorcode",
-  "fetched_at": "2026-11-30T19:24:24+00:00",
+  "fetched_at": "2026-12-07T19:47:06+00:00",
   "meta": {
     "url": "https://epoch.ai/benchmarks",
     "via": "https://epoch.ai/benchmarks",
@@ -133,6 +133,19 @@
       "effort": "max",
       "org": "OpenAI",
       "release_date": "2026-10-26",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "mirrorcode",
+      "model": "qwen3-7",
+      "model_raw": "qwen3.7-max",
+      "score": 11.111,
+      "ci": 14.14,
+      "effort": "max",
+      "org": "Alibaba",
+      "release_date": "2026-05-19",
       "notes": [
         "via Epoch AI; source: Epoch AI evaluation"
       ]
@@ -562,19 +575,6 @@
       "effort": "max",
       "org": "Anthropic",
       "release_date": "2026-09-01",
-      "notes": [
-        "via Epoch AI; source: Epoch AI evaluation"
-      ]
-    },
-    {
-      "benchmark": "mirrorcode",
-      "model": "kimi-k3",
-      "model_raw": "kimi-k3_max",
-      "score": 54.444,
-      "ci": 22.42,
-      "effort": "max",
-      "org": "Moonshot",
-      "release_date": "2026-07-16",
       "notes": [
         "via Epoch AI; source: Epoch AI evaluation"
       ]
