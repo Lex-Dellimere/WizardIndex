@@ -1,12 +1,38 @@
 {
   "benchmark": "ebr-bench",
-  "fetched_at": "2026-12-07T19:47:22+00:00",
+  "fetched_at": "2026-12-15T01:59:06+00:00",
   "meta": {
     "url": "https://epoch.ai/benchmarks/ebr-bench",
     "via": "https://epoch.ai/benchmarks",
     "credit": "Epoch AI, 'Capabilities & benchmarking', https://epoch.ai/benchmarks (CC BY 4.0)"
   },
   "results": [
+    {
+      "benchmark": "ebr-bench",
+      "model": "gpt-6-3-astra",
+      "model_raw": "gpt-6.3-astra_max",
+      "score": 100.0,
+      "ci": null,
+      "effort": "max",
+      "org": "OpenAI",
+      "release_date": "2026-12-11",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "ebr-bench",
+      "model": "hy4-fp8-modal",
+      "model_raw": "hy4-fp8-modal_high",
+      "score": 42.857,
+      "ci": 5.11,
+      "effort": "high",
+      "org": "Tencent",
+      "release_date": "2026-11-04",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
     {
       "benchmark": "ebr-bench",
       "model": "gpt-6-2-sol",
@@ -439,7 +465,7 @@
     {
       "benchmark": "ebr-bench",
       "model": "opus-4-5",
-      "model_raw": "claude-opus-4-5-20251101_128K",
+      "model_raw": "claude-opus-4-5-20251101_48K",
       "score": 14.286,
       "ci": null,
       "effort": null,
@@ -465,7 +491,7 @@
     {
       "benchmark": "ebr-bench",
       "model": "sonnet-4-5",
-      "model_raw": "claude-sonnet-4-5-20250929",
+      "model_raw": "claude-sonnet-4-5-20250929_48K",
       "score": 2.381,
       "ci": null,
       "effort": null,
@@ -478,7 +504,7 @@
     {
       "benchmark": "ebr-bench",
       "model": "opus-4-1",
-      "model_raw": "claude-opus-4-1-20250805",
+      "model_raw": "claude-opus-4-1-20250805_24K",
       "score": 7.937,
       "ci": null,
       "effort": null,

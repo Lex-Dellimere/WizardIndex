@@ -1,6 +1,6 @@
 {
   "benchmark": "arc-agi-3",
-  "fetched_at": "2026-12-07T19:47:22+00:00",
+  "fetched_at": "2026-12-15T01:59:06+00:00",
   "meta": {
     "url": "https://arcprize.org/leaderboard",
     "dataset": "v3_Semi_Private"
@@ -20,12 +20,12 @@
     {
       "benchmark": "arc-agi-3",
       "model": "opus-4-6",
-      "model_raw": "Anthropic Opus 4.6 (Max)",
+      "model_raw": "Claude Opus 4.6 (Max)",
       "score": 0.51,
       "ci": null,
       "effort": "max",
       "org": "Anthropic",
-      "release_date": "2025-12-17",
+      "release_date": "2026-02-05",
       "notes": []
     },
     {
@@ -75,7 +75,7 @@
     {
       "benchmark": "arc-agi-3",
       "model": "opus-4-7",
-      "model_raw": "Opus 4.7 (High)",
+      "model_raw": "Claude Opus 4.7 (High)",
       "score": 0.18,
       "ci": null,
       "effort": "high",
@@ -315,7 +315,7 @@
       "ci": null,
       "effort": "xhigh",
       "org": "xAI",
-      "release_date": "2026-08-11",
+      "release_date": "2026-08-12",
       "notes": [
         "Evaluation conducted with 'xhigh' reasoning effort."
       ]
@@ -1954,6 +1954,58 @@
       "effort": "low",
       "org": "OpenAI",
       "release_date": "2026-11-17",
+      "notes": [
+        "Evaluation conducted with 'low' reasoning effort using the provider adapter harness. Partial dataset coverage: scores use full catalog denominators; costs include recorded usage only, excluding unrecorded attempts."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-3",
+      "model": "gemini-4-neon",
+      "model_raw": "Gemini 4 Neon - Provider Adapter (XHigh)",
+      "score": 98.327,
+      "ci": null,
+      "effort": "xhigh",
+      "org": "Google",
+      "release_date": "2026-11-18",
+      "notes": [
+        "Evaluation conducted with 'xhigh' reasoning effort using the provider adapter harness. Partial dataset coverage: scores use full catalog denominators; costs include recorded usage only, excluding unrecorded attempts."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-3",
+      "model": "gemini-4-neon",
+      "model_raw": "Gemini 4 Neon - Provider Adapter (High)",
+      "score": 97.407,
+      "ci": null,
+      "effort": "high",
+      "org": "Google",
+      "release_date": "2026-11-18",
+      "notes": [
+        "Evaluation conducted with 'high' reasoning effort using the provider adapter harness."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-3",
+      "model": "gemini-4-neon",
+      "model_raw": "Gemini 4 Neon - Provider Adapter (Medium)",
+      "score": 94.314,
+      "ci": null,
+      "effort": "medium",
+      "org": "Google",
+      "release_date": "2026-11-18",
+      "notes": [
+        "Evaluation conducted with 'medium' reasoning effort using the provider adapter harness."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-3",
+      "model": "gemini-4-neon",
+      "model_raw": "Gemini 4 Neon - Provider Adapter (Low)",
+      "score": 90.063,
+      "ci": null,
+      "effort": "low",
+      "org": "Google",
+      "release_date": "2026-11-18",
       "notes": [
         "Evaluation conducted with 'low' reasoning effort using the provider adapter harness. Partial dataset coverage: scores use full catalog denominators; costs include recorded usage only, excluding unrecorded attempts."
       ]

@@ -1,6 +1,6 @@
 {
   "benchmark": "terminal-bench",
-  "fetched_at": "2026-12-07T19:47:19+00:00",
+  "fetched_at": "2026-12-15T01:59:03+00:00",
   "meta": {
     "url": "https://www.tbench.ai",
     "version": "Terminal-Bench 4.0",
@@ -1096,6 +1096,34 @@
       "release_date": null,
       "notes": [
         "agent: Claude Code",
+        "trials: 330"
+      ]
+    },
+    {
+      "benchmark": "terminal-bench",
+      "model": "muse-ember-1-1",
+      "model_raw": "meta/muse-ember-1.1",
+      "score": 47.27,
+      "ci": 3.64,
+      "effort": "xhigh",
+      "org": "Meta",
+      "release_date": null,
+      "notes": [
+        "agent: Muse Code",
+        "trials: 330"
+      ]
+    },
+    {
+      "benchmark": "terminal-bench",
+      "model": "gpt-6-3-astra",
+      "model_raw": "openai/gpt-6.3-astra",
+      "score": 68.18,
+      "ci": 2.1,
+      "effort": "max",
+      "org": "OpenAI",
+      "release_date": null,
+      "notes": [
+        "agent: Codex",
         "trials: 330"
       ]
     }

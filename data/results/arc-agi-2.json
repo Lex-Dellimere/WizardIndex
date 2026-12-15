@@ -1,6 +1,6 @@
 {
   "benchmark": "arc-agi-2",
-  "fetched_at": "2026-12-07T19:47:20+00:00",
+  "fetched_at": "2026-12-15T01:59:04+00:00",
   "meta": {
     "url": "https://arcprize.org/leaderboard",
     "dataset": "v2_Semi_Private"
@@ -41,8 +41,8 @@
     },
     {
       "benchmark": "arc-agi-2",
-      "model": "3-7",
-      "model_raw": "Claude 3.7",
+      "model": "sonnet-3-7",
+      "model_raw": "Claude Sonnet 3.7",
       "score": 0,
       "ci": null,
       "effort": null,
@@ -52,8 +52,8 @@
     },
     {
       "benchmark": "arc-agi-2",
-      "model": "3-7",
-      "model_raw": "Claude 3.7 (16K)",
+      "model": "sonnet-3-7",
+      "model_raw": "Claude Sonnet 3.7 (16K)",
       "score": 0.7,
       "ci": null,
       "effort": null,
@@ -63,8 +63,8 @@
     },
     {
       "benchmark": "arc-agi-2",
-      "model": "3-7",
-      "model_raw": "Claude 3.7 (1K)",
+      "model": "sonnet-3-7",
+      "model_raw": "Claude Sonnet 3.7 (1K)",
       "score": 0.4,
       "ci": null,
       "effort": null,
@@ -74,8 +74,8 @@
     },
     {
       "benchmark": "arc-agi-2",
-      "model": "3-7",
-      "model_raw": "Claude 3.7 (8K)",
+      "model": "sonnet-3-7",
+      "model_raw": "Claude Sonnet 3.7 (8K)",
       "score": 0.9,
       "ci": null,
       "effort": null,
@@ -130,7 +130,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "gpt-4o-mini",
-      "model_raw": "GPT-4o-mini",
+      "model_raw": "GPT-4o Mini",
       "score": 0,
       "ci": null,
       "effort": null,
@@ -152,12 +152,12 @@
     {
       "benchmark": "arc-agi-2",
       "model": "deepseek-r1",
-      "model_raw": "Deepseek R1",
+      "model_raw": "DeepSeek R1",
       "score": 1.3,
       "ci": null,
       "effort": null,
       "org": "DeepSeek",
-      "release_date": "2025-01-22",
+      "release_date": "2025-01-20",
       "notes": []
     },
     {
@@ -185,7 +185,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "gpt-4-1-nano",
-      "model_raw": "GPT-4.1-Nano",
+      "model_raw": "GPT-4.1 Nano",
       "score": 0,
       "ci": null,
       "effort": null,
@@ -196,7 +196,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "gpt-4-1-mini",
-      "model_raw": "GPT-4.1-Mini",
+      "model_raw": "GPT-4.1 Mini",
       "score": 0,
       "ci": null,
       "effort": null,
@@ -220,6 +220,17 @@
       "model": "o1-mini",
       "model_raw": "o1-mini",
       "score": 0.83,
+      "ci": null,
+      "effort": null,
+      "org": "OpenAI",
+      "release_date": "2024-09-12",
+      "notes": []
+    },
+    {
+      "benchmark": "arc-agi-2",
+      "model": "o1-preview",
+      "model_raw": "o1-preview",
+      "score": 1.25,
       "ci": null,
       "effort": null,
       "org": "OpenAI",
@@ -328,7 +339,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "gemini-2-5-flash",
-      "model_raw": "Gemini 2.5 Flash (Preview) (Thinking 1K)",
+      "model_raw": "Gemini 2.5 Flash (Preview, Thinking 1K)",
       "score": 2.083,
       "ci": null,
       "effort": null,
@@ -339,7 +350,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "gemini-2-5-flash",
-      "model_raw": "Gemini 2.5 Flash (Preview) (Thinking 8K)",
+      "model_raw": "Gemini 2.5 Flash (Preview, Thinking 8K)",
       "score": 2.083,
       "ci": null,
       "effort": null,
@@ -350,7 +361,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "gemini-2-5-flash",
-      "model_raw": "Gemini 2.5 Flash (Preview) (Thinking 16K)",
+      "model_raw": "Gemini 2.5 Flash (Preview, Thinking 16K)",
       "score": 1.944,
       "ci": null,
       "effort": null,
@@ -361,7 +372,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "gemini-2-5-flash",
-      "model_raw": "Gemini 2.5 Flash (Preview) (Thinking 24K)",
+      "model_raw": "Gemini 2.5 Flash (Preview, Thinking 24K)",
       "score": 2.5,
       "ci": null,
       "effort": null,
@@ -388,7 +399,7 @@
       "ci": null,
       "effort": null,
       "org": "Anthropic",
-      "release_date": "2025-05-14",
+      "release_date": "2025-05-22",
       "notes": []
     },
     {
@@ -399,7 +410,7 @@
       "ci": null,
       "effort": null,
       "org": "Anthropic",
-      "release_date": "2025-05-14",
+      "release_date": "2025-05-22",
       "notes": []
     },
     {
@@ -410,7 +421,7 @@
       "ci": null,
       "effort": null,
       "org": "Anthropic",
-      "release_date": "2025-05-14",
+      "release_date": "2025-05-22",
       "notes": []
     },
     {
@@ -421,7 +432,7 @@
       "ci": null,
       "effort": null,
       "org": "Anthropic",
-      "release_date": "2025-05-14",
+      "release_date": "2025-05-22",
       "notes": []
     },
     {
@@ -432,7 +443,7 @@
       "ci": null,
       "effort": null,
       "org": "Anthropic",
-      "release_date": "2025-05-14",
+      "release_date": "2025-05-22",
       "notes": []
     },
     {
@@ -443,7 +454,7 @@
       "ci": null,
       "effort": null,
       "org": "Anthropic",
-      "release_date": "2025-05-14",
+      "release_date": "2025-05-22",
       "notes": []
     },
     {
@@ -454,7 +465,7 @@
       "ci": null,
       "effort": null,
       "org": "Anthropic",
-      "release_date": "2025-05-14",
+      "release_date": "2025-05-22",
       "notes": []
     },
     {
@@ -465,13 +476,13 @@
       "ci": null,
       "effort": null,
       "org": "Anthropic",
-      "release_date": "2025-05-14",
+      "release_date": "2025-05-22",
       "notes": []
     },
     {
       "benchmark": "arc-agi-2",
       "model": "28",
-      "model_raw": "Deepseek R1 (05/28)",
+      "model_raw": "DeepSeek R1 (05/28)",
       "score": 1.111,
       "ci": null,
       "effort": null,
@@ -504,7 +515,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "o3-pro",
-      "model_raw": "o3-Pro (Low)",
+      "model_raw": "o3-pro (Low)",
       "score": 2.05,
       "ci": null,
       "effort": "low",
@@ -515,7 +526,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "o3-pro",
-      "model_raw": "o3-Pro (Medium)",
+      "model_raw": "o3-pro (Medium)",
       "score": 1.94,
       "ci": null,
       "effort": "medium",
@@ -526,7 +537,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "o3-pro",
-      "model_raw": "o3-Pro (High)",
+      "model_raw": "o3-pro (High)",
       "score": 4.86,
       "ci": null,
       "effort": "high",
@@ -625,7 +636,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "07",
-      "model_raw": "Qwen3-235b-a22b Instruct (25/07)",
+      "model_raw": "Qwen3-235B-A22B Instruct (25/07)",
       "score": 1.25,
       "ci": null,
       "effort": null,
@@ -861,7 +872,7 @@
       "ci": null,
       "effort": null,
       "org": "Anthropic",
-      "release_date": "2025-10-01",
+      "release_date": "2025-10-15",
       "notes": []
     },
     {
@@ -872,7 +883,7 @@
       "ci": null,
       "effort": null,
       "org": "Anthropic",
-      "release_date": "2025-10-01",
+      "release_date": "2025-10-15",
       "notes": []
     },
     {
@@ -883,7 +894,7 @@
       "ci": null,
       "effort": null,
       "org": "Anthropic",
-      "release_date": "2025-10-01",
+      "release_date": "2025-10-15",
       "notes": []
     },
     {
@@ -894,7 +905,7 @@
       "ci": null,
       "effort": null,
       "org": "Anthropic",
-      "release_date": "2025-10-01",
+      "release_date": "2025-10-15",
       "notes": []
     },
     {
@@ -905,7 +916,7 @@
       "ci": null,
       "effort": null,
       "org": "Anthropic",
-      "release_date": "2025-10-01",
+      "release_date": "2025-10-15",
       "notes": []
     },
     {
@@ -916,7 +927,7 @@
       "ci": null,
       "effort": null,
       "org": "xAI",
-      "release_date": "2025-10-21",
+      "release_date": "2025-09-19",
       "notes": []
     },
     {
@@ -988,7 +999,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "opus-4-5",
-      "model_raw": "Opus 4.5 (Thinking, None)",
+      "model_raw": "Claude Opus 4.5 (Thinking, None)",
       "score": 7.78,
       "ci": null,
       "effort": null,
@@ -999,7 +1010,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "opus-4-5",
-      "model_raw": "Opus 4.5 (Thinking, 8K)",
+      "model_raw": "Claude Opus 4.5 (Thinking, 8K)",
       "score": 13.89,
       "ci": null,
       "effort": null,
@@ -1010,7 +1021,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "opus-4-5",
-      "model_raw": "Opus 4.5 (Thinking, 16K)",
+      "model_raw": "Claude Opus 4.5 (Thinking, 16K)",
       "score": 22.78,
       "ci": null,
       "effort": null,
@@ -1021,7 +1032,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "opus-4-5",
-      "model_raw": "Opus 4.5 (Thinking, 64K)",
+      "model_raw": "Claude Opus 4.5 (Thinking, 64K)",
       "score": 37.64,
       "ci": null,
       "effort": null,
@@ -1119,44 +1130,44 @@
     },
     {
       "benchmark": "arc-agi-2",
-      "model": "gemini-3-flash-preview",
-      "model_raw": "Gemini 3 Flash Preview (Minimal)",
+      "model": "gemini-3-flash",
+      "model_raw": "Gemini 3 Flash (Preview, Minimal)",
       "score": 3.33,
       "ci": null,
-      "effort": "minimal",
+      "effort": null,
       "org": "Google",
       "release_date": "2025-12-17",
       "notes": []
     },
     {
       "benchmark": "arc-agi-2",
-      "model": "gemini-3-flash-preview",
-      "model_raw": "Gemini 3 Flash Preview (Low)",
+      "model": "gemini-3-flash",
+      "model_raw": "Gemini 3 Flash (Preview, Low)",
       "score": 1.25,
       "ci": null,
-      "effort": "low",
+      "effort": null,
       "org": "Google",
       "release_date": "2025-12-17",
       "notes": []
     },
     {
       "benchmark": "arc-agi-2",
-      "model": "gemini-3-flash-preview",
-      "model_raw": "Gemini 3 Flash Preview (Medium)",
+      "model": "gemini-3-flash",
+      "model_raw": "Gemini 3 Flash (Preview, Medium)",
       "score": 12.78,
       "ci": null,
-      "effort": "medium",
+      "effort": null,
       "org": "Google",
       "release_date": "2025-12-17",
       "notes": []
     },
     {
       "benchmark": "arc-agi-2",
-      "model": "gemini-3-flash-preview",
-      "model_raw": "Gemini 3 Flash Preview (High)",
+      "model": "gemini-3-flash",
+      "model_raw": "Gemini 3 Flash (Preview, High)",
       "score": 33.61,
       "ci": null,
-      "effort": "high",
+      "effort": null,
       "org": "Google",
       "release_date": "2025-12-17",
       "notes": []
@@ -1336,7 +1347,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "minimax-m2-5",
-      "model_raw": "Minimax M2.5",
+      "model_raw": "MiniMax M2.5",
       "score": 4.86,
       "ci": null,
       "effort": null,
@@ -1347,7 +1358,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "deepseek-v3-2",
-      "model_raw": "Deepseek V3.2",
+      "model_raw": "DeepSeek V3.2",
       "score": 4.03,
       "ci": null,
       "effort": null,
@@ -1512,7 +1523,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "opus-4-7",
-      "model_raw": "Claude 4.7 (Low)",
+      "model_raw": "Claude Opus 4.7 (Low)",
       "score": 62.08,
       "ci": null,
       "effort": "low",
@@ -1523,7 +1534,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "opus-4-7",
-      "model_raw": "Claude 4.7 (Medium)",
+      "model_raw": "Claude Opus 4.7 (Medium)",
       "score": 67.5,
       "ci": null,
       "effort": "medium",
@@ -1534,7 +1545,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "opus-4-7",
-      "model_raw": "Claude 4.7 (High)",
+      "model_raw": "Claude Opus 4.7 (High)",
       "score": 68.33,
       "ci": null,
       "effort": "high",
@@ -1545,7 +1556,7 @@
     {
       "benchmark": "arc-agi-2",
       "model": "opus-4-7",
-      "model_raw": "Claude 4.7 (Max)",
+      "model_raw": "Claude Opus 4.7 (Max)",
       "score": 75.83,
       "ci": null,
       "effort": "max",
@@ -2311,7 +2322,7 @@
       "ci": null,
       "effort": "xhigh",
       "org": "xAI",
-      "release_date": "2026-08-11",
+      "release_date": "2026-08-12",
       "notes": [
         "Evaluation conducted with 'xhigh' reasoning effort."
       ]
@@ -2324,7 +2335,7 @@
       "ci": null,
       "effort": "high",
       "org": "xAI",
-      "release_date": "2026-08-11",
+      "release_date": "2026-08-12",
       "notes": [
         "Evaluation conducted with 'high' reasoning effort."
       ]
@@ -2337,7 +2348,7 @@
       "ci": null,
       "effort": "medium",
       "org": "xAI",
-      "release_date": "2026-08-11",
+      "release_date": "2026-08-12",
       "notes": [
         "Evaluation conducted with 'medium' reasoning effort."
       ]
@@ -2350,7 +2361,7 @@
       "ci": null,
       "effort": "low",
       "org": "xAI",
-      "release_date": "2026-08-11",
+      "release_date": "2026-08-12",
       "notes": [
         "Evaluation conducted with 'low' reasoning effort."
       ]
@@ -3827,8 +3838,21 @@
     {
       "benchmark": "arc-agi-2",
       "model": "gemini-4-neon",
+      "model_raw": "Gemini 4 Neon (XHigh)",
+      "score": 93.75,
+      "ci": null,
+      "effort": "xhigh",
+      "org": "Google",
+      "release_date": "2026-11-18",
+      "notes": [
+        "Evaluation conducted with 'xhigh' reasoning effort using the standard harness."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-2",
+      "model": "gemini-4-neon",
       "model_raw": "Gemini 4 Neon (High)",
-      "score": 90.833,
+      "score": 93.333,
       "ci": null,
       "effort": "high",
       "org": "Google",
@@ -3847,7 +3871,7 @@
       "org": "Google",
       "release_date": "2026-11-18",
       "notes": [
-        "Evaluation conducted with 'medium' reasoning effort using the standard harness. Partial dataset coverage: scores use full catalog denominators; costs include recorded usage only, excluding unrecorded attempts."
+        "Evaluation conducted with 'medium' reasoning effort using the standard harness."
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "benchmark": "mirrorcode",
-  "fetched_at": "2026-12-07T19:47:06+00:00",
+  "fetched_at": "2026-12-15T01:58:52+00:00",
   "meta": {
     "url": "https://epoch.ai/benchmarks",
     "via": "https://epoch.ai/benchmarks",
@@ -68,6 +68,19 @@
       "effort": "max",
       "org": "Moonshot",
       "release_date": "2026-10-23",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "mirrorcode",
+      "model": "fable-5-2",
+      "model_raw": "claude-fable-5-2_max",
+      "score": 98.889,
+      "ci": 2.18,
+      "effort": "max",
+      "org": "Anthropic",
+      "release_date": "2026-11-09",
       "notes": [
         "via Epoch AI; source: Epoch AI evaluation"
       ]
@@ -159,6 +172,19 @@
       "effort": "max",
       "org": "OpenAI",
       "release_date": "2026-09-22",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "mirrorcode",
+      "model": "gpt-5-6-sol",
+      "model_raw": "gpt-5.6-sol_max",
+      "score": 55.556,
+      "ci": 21.54,
+      "effort": "max",
+      "org": "OpenAI",
+      "release_date": "2026-07-09",
       "notes": [
         "via Epoch AI; source: Epoch AI evaluation"
       ]
