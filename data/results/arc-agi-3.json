@@ -1,22 +1,11 @@
 {
   "benchmark": "arc-agi-3",
-  "fetched_at": "2026-12-15T01:59:06+00:00",
+  "fetched_at": "2026-12-21T15:37:59+00:00",
   "meta": {
     "url": "https://arcprize.org/leaderboard",
     "dataset": "v3_Semi_Private"
   },
   "results": [
-    {
-      "benchmark": "arc-agi-3",
-      "model": "tufa-labs",
-      "model_raw": "Tufa Labs",
-      "score": 72.56,
-      "ci": null,
-      "effort": null,
-      "org": "ARC Prize 2026",
-      "release_date": "2026-12-04",
-      "notes": []
-    },
     {
       "benchmark": "arc-agi-3",
       "model": "opus-4-6",
@@ -32,7 +21,7 @@
       "benchmark": "arc-agi-3",
       "model": "grok-4-20",
       "model_raw": "Grok 4.20 (Beta Reasoning)",
-      "score": 0.09,
+      "score": 0.087,
       "ci": null,
       "effort": null,
       "org": "xAI",
@@ -65,7 +54,7 @@
       "benchmark": "arc-agi-3",
       "model": "gpt-5-5",
       "model_raw": "GPT-5.5 (High)",
-      "score": 0.43,
+      "score": 0.432,
       "ci": null,
       "effort": "high",
       "org": "OpenAI",
@@ -100,7 +89,7 @@
       "benchmark": "arc-agi-3",
       "model": "gpt-5-6-sol",
       "model_raw": "GPT-5.6 Sol (Low)",
-      "score": 0.33,
+      "score": 0.328,
       "ci": null,
       "effort": "low",
       "org": "OpenAI",
@@ -111,7 +100,7 @@
       "benchmark": "arc-agi-3",
       "model": "gpt-5-6-sol",
       "model_raw": "GPT-5.6 Sol (Medium)",
-      "score": 1.07,
+      "score": 1.066,
       "ci": null,
       "effort": "medium",
       "org": "OpenAI",
@@ -122,7 +111,7 @@
       "benchmark": "arc-agi-3",
       "model": "gpt-5-6-sol",
       "model_raw": "GPT-5.6 Sol (High)",
-      "score": 2.15,
+      "score": 2.146,
       "ci": null,
       "effort": "high",
       "org": "OpenAI",
@@ -144,7 +133,7 @@
       "benchmark": "arc-agi-3",
       "model": "gpt-5-6-sol",
       "model_raw": "GPT-5.6 Sol (Max)",
-      "score": 7.78,
+      "score": 7.777,
       "ci": null,
       "effort": "max",
       "org": "OpenAI",
@@ -155,7 +144,7 @@
       "benchmark": "arc-agi-3",
       "model": "gpt-5-6-terra",
       "model_raw": "GPT-5.6 Terra (Low)",
-      "score": 0.01,
+      "score": 0.014,
       "ci": null,
       "effort": "low",
       "org": "OpenAI",
@@ -166,7 +155,7 @@
       "benchmark": "arc-agi-3",
       "model": "gpt-5-6-terra",
       "model_raw": "GPT-5.6 Terra (Medium)",
-      "score": 0.08,
+      "score": 0.082,
       "ci": null,
       "effort": "medium",
       "org": "OpenAI",
@@ -177,7 +166,7 @@
       "benchmark": "arc-agi-3",
       "model": "gpt-5-6-terra",
       "model_raw": "GPT-5.6 Terra (High)",
-      "score": 0.49,
+      "score": 0.486,
       "ci": null,
       "effort": "high",
       "org": "OpenAI",
@@ -210,7 +199,7 @@
       "benchmark": "arc-agi-3",
       "model": "gpt-5-6-luna",
       "model_raw": "GPT-5.6 Luna (Low)",
-      "score": 0.17,
+      "score": 0.171,
       "ci": null,
       "effort": "low",
       "org": "OpenAI",
@@ -221,7 +210,7 @@
       "benchmark": "arc-agi-3",
       "model": "gpt-5-6-luna",
       "model_raw": "GPT-5.6 Luna (Medium)",
-      "score": 0.17,
+      "score": 0.173,
       "ci": null,
       "effort": "medium",
       "org": "OpenAI",
@@ -232,7 +221,7 @@
       "benchmark": "arc-agi-3",
       "model": "gpt-5-6-luna",
       "model_raw": "GPT-5.6 Luna (High)",
-      "score": 0.1,
+      "score": 0.101,
       "ci": null,
       "effort": "high",
       "org": "OpenAI",
@@ -243,7 +232,7 @@
       "benchmark": "arc-agi-3",
       "model": "gpt-5-6-luna",
       "model_raw": "GPT-5.6 Luna (XHigh)",
-      "score": 0.02,
+      "score": 0.022,
       "ci": null,
       "effort": "xhigh",
       "org": "OpenAI",
@@ -254,7 +243,7 @@
       "benchmark": "arc-agi-3",
       "model": "gpt-5-6-luna",
       "model_raw": "GPT-5.6 Luna (Max)",
-      "score": 0.18,
+      "score": 0.181,
       "ci": null,
       "effort": "max",
       "org": "OpenAI",
@@ -276,7 +265,7 @@
       "benchmark": "arc-agi-3",
       "model": "grok-4-5",
       "model_raw": "Grok 4.5 (Medium)",
-      "score": 0.32,
+      "score": 0.322,
       "ci": null,
       "effort": "medium",
       "org": "xAI",
@@ -287,7 +276,7 @@
       "benchmark": "arc-agi-3",
       "model": "grok-4-5",
       "model_raw": "Grok 4.5 (Low)",
-      "score": 0.26,
+      "score": 0.262,
       "ci": null,
       "effort": "low",
       "org": "xAI",
@@ -298,7 +287,7 @@
       "benchmark": "arc-agi-3",
       "model": "opus-5",
       "model_raw": "Claude Opus 5 (High)",
-      "score": 30.16,
+      "score": 30.157,
       "ci": null,
       "effort": "high",
       "org": "Anthropic",
@@ -311,7 +300,7 @@
       "benchmark": "arc-agi-3",
       "model": "grok-4-6",
       "model_raw": "Grok 4.6 (XHigh)",
-      "score": 2.11,
+      "score": 2.112,
       "ci": null,
       "effort": "xhigh",
       "org": "xAI",
@@ -324,7 +313,7 @@
       "benchmark": "arc-agi-3",
       "model": "gpt-6-astra",
       "model_raw": "GPT-6 Astra (Max)",
-      "score": 62.713,
+      "score": 62.748,
       "ci": null,
       "effort": "max",
       "org": "OpenAI",
@@ -2008,6 +1997,162 @@
       "release_date": "2026-11-18",
       "notes": [
         "Evaluation conducted with 'low' reasoning effort using the provider adapter harness. Partial dataset coverage: scores use full catalog denominators; costs include recorded usage only, excluding unrecorded attempts."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-3",
+      "model": "gpt-6-3-astra",
+      "model_raw": "GPT-6.3 Astra (Max)",
+      "score": 82.958,
+      "ci": null,
+      "effort": "max",
+      "org": "OpenAI",
+      "release_date": "2026-12-11",
+      "notes": [
+        "Evaluation conducted with 'max' reasoning effort using the standard harness. Partial dataset coverage: scores use full catalog denominators; costs include recorded usage only, excluding unrecorded attempts. Costs are benchmark token-rate estimates with all input charged at the listed input rate; cache discounts and context-tier billing are not modeled."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-3",
+      "model": "gpt-6-3-astra",
+      "model_raw": "GPT-6.3 Astra (XHigh)",
+      "score": 73.404,
+      "ci": null,
+      "effort": "xhigh",
+      "org": "OpenAI",
+      "release_date": "2026-12-11",
+      "notes": [
+        "Evaluation conducted with 'xhigh' reasoning effort using the standard harness. Costs are benchmark token-rate estimates with all input charged at the listed input rate; cache discounts and context-tier billing are not modeled."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-3",
+      "model": "gpt-6-3-astra",
+      "model_raw": "GPT-6.3 Astra (High)",
+      "score": 70.676,
+      "ci": null,
+      "effort": "high",
+      "org": "OpenAI",
+      "release_date": "2026-12-11",
+      "notes": [
+        "Evaluation conducted with 'high' reasoning effort using the standard harness. Partial dataset coverage: scores use full catalog denominators; costs include recorded usage only, excluding unrecorded attempts. Costs are benchmark token-rate estimates with all input charged at the listed input rate; cache discounts and context-tier billing are not modeled."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-3",
+      "model": "gpt-6-3-astra",
+      "model_raw": "GPT-6.3 Astra (Medium)",
+      "score": 61.378,
+      "ci": null,
+      "effort": "medium",
+      "org": "OpenAI",
+      "release_date": "2026-12-11",
+      "notes": [
+        "Evaluation conducted with 'medium' reasoning effort using the standard harness. Partial dataset coverage: scores use full catalog denominators; costs include recorded usage only, excluding unrecorded attempts. Costs are benchmark token-rate estimates with all input charged at the listed input rate; cache discounts and context-tier billing are not modeled."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-3",
+      "model": "gpt-6-3-astra",
+      "model_raw": "GPT-6.3 Astra (Low)",
+      "score": 46.42,
+      "ci": null,
+      "effort": "low",
+      "org": "OpenAI",
+      "release_date": "2026-12-11",
+      "notes": [
+        "Evaluation conducted with 'low' reasoning effort using the standard harness. Costs are benchmark token-rate estimates with all input charged at the listed input rate; cache discounts and context-tier billing are not modeled."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-3",
+      "model": "gpt-6-3-astra",
+      "model_raw": "GPT-6.3 Astra - Provider Adapter (Max)",
+      "score": 100.0,
+      "ci": null,
+      "effort": "max",
+      "org": "OpenAI",
+      "release_date": "2026-12-11",
+      "notes": [
+        "Evaluation conducted with 'max' reasoning effort using the provider adapter harness. Costs are benchmark token-rate estimates with all input charged at the listed input rate; cache discounts and context-tier billing are not modeled."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-3",
+      "model": "gpt-6-3-astra",
+      "model_raw": "GPT-6.3 Astra - Provider Adapter (XHigh)",
+      "score": 100.0,
+      "ci": null,
+      "effort": "xhigh",
+      "org": "OpenAI",
+      "release_date": "2026-12-11",
+      "notes": [
+        "Evaluation conducted with 'xhigh' reasoning effort using the provider adapter harness. Costs are benchmark token-rate estimates with all input charged at the listed input rate; cache discounts and context-tier billing are not modeled."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-3",
+      "model": "gpt-6-3-astra",
+      "model_raw": "GPT-6.3 Astra - Provider Adapter (High)",
+      "score": 100.0,
+      "ci": null,
+      "effort": "high",
+      "org": "OpenAI",
+      "release_date": "2026-12-11",
+      "notes": [
+        "Evaluation conducted with 'high' reasoning effort using the provider adapter harness. Costs are benchmark token-rate estimates with all input charged at the listed input rate; cache discounts and context-tier billing are not modeled."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-3",
+      "model": "gpt-6-3-astra",
+      "model_raw": "GPT-6.3 Astra - Provider Adapter (Medium)",
+      "score": 98.752,
+      "ci": null,
+      "effort": "medium",
+      "org": "OpenAI",
+      "release_date": "2026-12-11",
+      "notes": [
+        "Evaluation conducted with 'medium' reasoning effort using the provider adapter harness. Costs are benchmark token-rate estimates with all input charged at the listed input rate; cache discounts and context-tier billing are not modeled."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-3",
+      "model": "gpt-6-3-astra",
+      "model_raw": "GPT-6.3 Astra - Provider Adapter (Low)",
+      "score": 85.15,
+      "ci": null,
+      "effort": "low",
+      "org": "OpenAI",
+      "release_date": "2026-12-11",
+      "notes": [
+        "Evaluation conducted with 'low' reasoning effort using the provider adapter harness. Partial dataset coverage: scores use full catalog denominators; costs include recorded usage only, excluding unrecorded attempts. Costs are benchmark token-rate estimates with all input charged at the listed input rate; cache discounts and context-tier billing are not modeled."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-3",
+      "model": "deepseek-v4-1-flash-1214",
+      "model_raw": "DeepSeek V4.1 Flash 1214 (Max)",
+      "score": 1.227,
+      "ci": null,
+      "effort": "max",
+      "org": "DeepSeek",
+      "release_date": "2026-12-14",
+      "notes": [
+        "Evaluation conducted with 'max' reasoning effort using the standard harness."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-3",
+      "model": "deepseek-v4-1-flash-1214",
+      "model_raw": "DeepSeek V4.1 Flash 1214 - Provider Adapter (Max)",
+      "score": 16.115,
+      "ci": null,
+      "effort": "max",
+      "org": "DeepSeek",
+      "release_date": "2026-12-14",
+      "notes": [
+        "Evaluation conducted with 'max' reasoning effort using the provider adapter harness."
       ]
     }
   ]

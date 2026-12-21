@@ -1,12 +1,38 @@
 {
   "benchmark": "furniture-assembly",
-  "fetched_at": "2026-12-15T01:59:07+00:00",
+  "fetched_at": "2026-12-21T15:37:59+00:00",
   "meta": {
     "url": "https://epoch.ai/benchmarks",
     "via": "https://epoch.ai/benchmarks",
     "credit": "Epoch AI, 'Capabilities & benchmarking', https://epoch.ai/benchmarks (CC BY 4.0)"
   },
   "results": [
+    {
+      "benchmark": "furniture-assembly",
+      "model": "muse-glimmer-1-5-30b-gguf",
+      "model_raw": "Muse-Glimmer-1.5-30B-GGUF_xhigh",
+      "score": 32.5,
+      "ci": 11.84,
+      "effort": "xhigh",
+      "org": "Meta AI",
+      "release_date": "2026-12-18",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "furniture-assembly",
+      "model": "deepseek-v4-1-flash-1017",
+      "model_raw": "deepseek-v4.1-flash-1017_max",
+      "score": 36.667,
+      "ci": 12.07,
+      "effort": "max",
+      "org": "DeepSeek",
+      "release_date": "2026-10-17",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
     {
       "benchmark": "furniture-assembly",
       "model": "gpt-6-3-astra",

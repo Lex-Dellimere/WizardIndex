@@ -1,6 +1,6 @@
 {
   "benchmark": "blueprint-bench",
-  "fetched_at": "2026-12-15T01:59:07+00:00",
+  "fetched_at": "2026-12-21T15:37:59+00:00",
   "meta": {
     "url": "https://andonlabs.com/evals/blueprint-bench-2",
     "via": "https://epoch.ai/benchmarks",
@@ -523,6 +523,19 @@
       "effort": "unknown",
       "org": "OpenAI",
       "release_date": "2026-11-17",
+      "notes": [
+        "via Epoch AI; source: https://andonlabs.com/evals/blueprint-bench-2"
+      ]
+    },
+    {
+      "benchmark": "blueprint-bench",
+      "model": "gpt-6-3-astra",
+      "model_raw": "GPT-6.3 Astra",
+      "score": 61.171,
+      "ci": null,
+      "effort": "unknown",
+      "org": "OpenAI",
+      "release_date": "2026-12-11",
       "notes": [
         "via Epoch AI; source: https://andonlabs.com/evals/blueprint-bench-2"
       ]

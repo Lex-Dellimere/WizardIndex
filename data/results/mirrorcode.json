@@ -1,12 +1,38 @@
 {
   "benchmark": "mirrorcode",
-  "fetched_at": "2026-12-15T01:58:52+00:00",
+  "fetched_at": "2026-12-21T15:37:38+00:00",
   "meta": {
     "url": "https://epoch.ai/benchmarks",
     "via": "https://epoch.ai/benchmarks",
     "credit": "Epoch AI, 'Capabilities & benchmarking', https://epoch.ai/benchmarks (CC BY 4.0)"
   },
   "results": [
+    {
+      "benchmark": "mirrorcode",
+      "model": "gemini-4-hydrogen",
+      "model_raw": "gemini-4-hydrogen_xhigh",
+      "score": 58.889,
+      "ci": 22.51,
+      "effort": "xhigh",
+      "org": "Google DeepMind",
+      "release_date": "2026-11-12",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "mirrorcode",
+      "model": "hy4-fp8-modal",
+      "model_raw": "hy4-fp8-modal_high",
+      "score": 46.667,
+      "ci": 20.46,
+      "effort": "high",
+      "org": "Tencent",
+      "release_date": "2026-11-04",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
     {
       "benchmark": "mirrorcode",
       "model": "gpt-6-2-sol",

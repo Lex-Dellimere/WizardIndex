@@ -1,6 +1,6 @@
 {
   "benchmark": "cursorbench",
-  "fetched_at": "2026-12-15T01:58:52+00:00",
+  "fetched_at": "2026-12-21T15:37:38+00:00",
   "meta": {
     "url": "https://cursor.com/cursorbench",
     "via": "https://epoch.ai/benchmarks",
@@ -692,6 +692,71 @@
       "effort": "minimal",
       "org": "Meta AI",
       "release_date": "2026-09-02",
+      "notes": [
+        "via Epoch AI; source: https://cursor.com/cursorbench"
+      ]
+    },
+    {
+      "benchmark": "cursorbench",
+      "model": "gpt-6-3-astra",
+      "model_raw": "GPT-6.3 Astra Max",
+      "score": 67.7,
+      "ci": null,
+      "effort": "max",
+      "org": "OpenAI",
+      "release_date": "2026-12-11",
+      "notes": [
+        "via Epoch AI; source: https://cursor.com/cursorbench"
+      ]
+    },
+    {
+      "benchmark": "cursorbench",
+      "model": "gpt-6-3-astra",
+      "model_raw": "GPT-6.3 Astra Extra High",
+      "score": 64.4,
+      "ci": null,
+      "effort": "xhigh",
+      "org": "OpenAI",
+      "release_date": "2026-12-11",
+      "notes": [
+        "via Epoch AI; source: https://cursor.com/cursorbench"
+      ]
+    },
+    {
+      "benchmark": "cursorbench",
+      "model": "gpt-6-3-astra",
+      "model_raw": "GPT-6.3 Astra High",
+      "score": 62.1,
+      "ci": null,
+      "effort": "high",
+      "org": "OpenAI",
+      "release_date": "2026-12-11",
+      "notes": [
+        "via Epoch AI; source: https://cursor.com/cursorbench"
+      ]
+    },
+    {
+      "benchmark": "cursorbench",
+      "model": "gpt-6-3-astra",
+      "model_raw": "GPT-6.3 Astra Medium",
+      "score": 56.5,
+      "ci": null,
+      "effort": "medium",
+      "org": "OpenAI",
+      "release_date": "2026-12-11",
+      "notes": [
+        "via Epoch AI; source: https://cursor.com/cursorbench"
+      ]
+    },
+    {
+      "benchmark": "cursorbench",
+      "model": "gpt-6-3-astra",
+      "model_raw": "GPT-6.3 Astra Low",
+      "score": 44.5,
+      "ci": null,
+      "effort": "low",
+      "org": "OpenAI",
+      "release_date": "2026-12-11",
       "notes": [
         "via Epoch AI; source: https://cursor.com/cursorbench"
       ]

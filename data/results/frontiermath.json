@@ -1,12 +1,51 @@
 {
   "benchmark": "frontiermath",
-  "fetched_at": "2026-12-15T01:59:04+00:00",
+  "fetched_at": "2026-12-21T15:37:57+00:00",
   "meta": {
     "url": "https://epoch.ai/frontiermath",
     "via": "https://epoch.ai/benchmarks",
     "credit": "Epoch AI, 'Capabilities & benchmarking', https://epoch.ai/benchmarks (CC BY 4.0)"
   },
   "results": [
+    {
+      "benchmark": "frontiermath",
+      "model": "muse-glimmer-1-5-30b-gguf",
+      "model_raw": "Muse-Glimmer-1.5-30B-GGUF_xhigh",
+      "score": 68.772,
+      "ci": 5.39,
+      "effort": "xhigh",
+      "org": "Meta AI",
+      "release_date": "2026-12-18",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "frontiermath",
+      "model": "muse-glimmer-1-5-30b",
+      "model_raw": "Muse-Glimmer-1.5-30B_xhigh",
+      "score": 74.737,
+      "ci": 5.05,
+      "effort": "xhigh",
+      "org": "Meta AI",
+      "release_date": "2026-12-18",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "frontiermath",
+      "model": "5-0-flash",
+      "model_raw": "mistral-5-0-flash_max",
+      "score": 82.105,
+      "ci": 4.46,
+      "effort": "max",
+      "org": "Mistral AI,Nvidia",
+      "release_date": "2026-12-17",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
     {
       "benchmark": "frontiermath",
       "model": "gpt-6-3-astra",
@@ -16,6 +55,32 @@
       "effort": "max",
       "org": "OpenAI",
       "release_date": "2026-12-11",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "frontiermath",
+      "model": "gemma-4-31b-it-qat-w4a16-ct",
+      "model_raw": "gemma-4-31B-it-qat-w4a16-ct",
+      "score": 30.877,
+      "ci": 5.37,
+      "effort": null,
+      "org": "Google DeepMind",
+      "release_date": "2026-06-05",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "frontiermath",
+      "model": "gemma-4-31b-it-self-hosted",
+      "model_raw": "gemma-4-31B-it-self-hosted",
+      "score": 40.0,
+      "ci": 5.7,
+      "effort": null,
+      "org": "Google DeepMind",
+      "release_date": "2026-04-02",
       "notes": [
         "via Epoch AI; source: Epoch AI evaluation"
       ]
@@ -42,6 +107,19 @@
       "effort": "xhigh",
       "org": "Alibaba",
       "release_date": "2026-12-04",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "frontiermath",
+      "model": "hy4-fp8-modal",
+      "model_raw": "hy4-fp8-modal_high",
+      "score": 83.158,
+      "ci": 4.35,
+      "effort": "high",
+      "org": "Tencent",
+      "release_date": "2026-11-04",
       "notes": [
         "via Epoch AI; source: Epoch AI evaluation"
       ]

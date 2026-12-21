@@ -1,11 +1,11 @@
 {
   "benchmark": "design-arena-dataviz",
-  "fetched_at": "2026-12-15T01:58:56+00:00",
+  "fetched_at": "2026-12-21T15:37:39+00:00",
   "meta": {
     "url": "https://www.designarena.ai/leaderboard/dataviz",
     "category": "dataviz",
-    "updated": "2026-12-15T00:16:59.560947+00:00",
-    "total_votes": 90156
+    "updated": "2026-12-21T14:09:37.60752+00:00",
+    "total_votes": 90170
   },
   "results": [
     {
@@ -83,7 +83,7 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "1568 blind votes, 58.9% win rate"
+        "1569 blind votes, 59% win rate"
       ]
     },
     {
@@ -376,7 +376,7 @@
       "benchmark": "design-arena-dataviz",
       "model": "qwen3-7-plus",
       "model_raw": "qwen3.7-plus",
-      "score": 1270.0,
+      "score": 1269.0,
       "ci": 19.2,
       "effort": null,
       "org": null,
@@ -439,19 +439,6 @@
     },
     {
       "benchmark": "design-arena-dataviz",
-      "model": "opus-4-6",
-      "model_raw": "claude-opus-4-6-thinking",
-      "score": 1262.0,
-      "ci": 17.3,
-      "effort": "thinking",
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "1830 blind votes, 57.4% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-dataviz",
       "model": "gpt-6-sol",
       "model_raw": "gpt-6-sol",
       "score": 1262.0,
@@ -461,6 +448,19 @@
       "release_date": null,
       "notes": [
         "474 blind votes, 51.3% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-dataviz",
+      "model": "opus-4-6",
+      "model_raw": "claude-opus-4-6-thinking",
+      "score": 1261.0,
+      "ci": 17.3,
+      "effort": "thinking",
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1830 blind votes, 57.4% win rate"
       ]
     },
     {
@@ -493,13 +493,13 @@
       "benchmark": "design-arena-dataviz",
       "model": "glm-5-turbo",
       "model_raw": "glm-5-turbo",
-      "score": 1255.0,
+      "score": 1254.0,
       "ci": 14.6,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "2681 blind votes, 55% win rate"
+        "2684 blind votes, 55% win rate"
       ]
     },
     {
@@ -558,13 +558,13 @@
       "benchmark": "design-arena-dataviz",
       "model": "cortado",
       "model_raw": "cortado",
-      "score": 1246.0,
+      "score": 1247.0,
       "ci": 30.9,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "518 blind votes, 50.4% win rate"
+        "520 blind votes, 50.6% win rate"
       ]
     },
     {
@@ -577,7 +577,7 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "3037 blind votes, 53.9% win rate"
+        "3039 blind votes, 53.9% win rate"
       ]
     },
     {
@@ -655,7 +655,7 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "4788 blind votes, 49.4% win rate"
+        "4790 blind votes, 49.4% win rate"
       ]
     },
     {
@@ -725,6 +725,19 @@
     },
     {
       "benchmark": "design-arena-dataviz",
+      "model": "glm-5",
+      "model_raw": "glm-5",
+      "score": 1220.0,
+      "ci": 14.4,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "2805 blind votes, 53% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-dataviz",
       "model": "minimax-m3",
       "model_raw": "minimax-m3",
       "score": 1220.0,
@@ -734,19 +747,6 @@
       "release_date": null,
       "notes": [
         "1448 blind votes, 50.4% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-dataviz",
-      "model": "glm-5",
-      "model_raw": "glm-5",
-      "score": 1219.0,
-      "ci": 14.4,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "2803 blind votes, 53% win rate"
       ]
     },
     {
@@ -850,7 +850,7 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "2399 blind votes, 52.2% win rate"
+        "2401 blind votes, 52.3% win rate"
       ]
     },
     {
@@ -1091,13 +1091,13 @@
       "benchmark": "design-arena-dataviz",
       "model": "solar-pro4-direct",
       "model_raw": "solar-pro4-direct",
-      "score": 1169.0,
-      "ci": 30.3,
+      "score": 1170.0,
+      "ci": 30.2,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "559 blind votes, 41.3% win rate"
+        "562 blind votes, 41.5% win rate"
       ]
     },
     {
@@ -1292,7 +1292,7 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "1289 blind votes, 46.3% win rate"
+        "1292 blind votes, 46.3% win rate"
       ]
     },
     {
@@ -1396,7 +1396,7 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "1151 blind votes, 46.2% win rate"
+        "1153 blind votes, 46.1% win rate"
       ]
     },
     {
@@ -1630,7 +1630,7 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "1120 blind votes, 36.6% win rate"
+        "1123 blind votes, 36.7% win rate"
       ]
     },
     {

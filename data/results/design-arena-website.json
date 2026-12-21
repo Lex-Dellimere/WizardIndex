@@ -1,24 +1,24 @@
 {
   "benchmark": "design-arena-website",
-  "fetched_at": "2026-12-15T01:58:55+00:00",
+  "fetched_at": "2026-12-21T15:37:39+00:00",
   "meta": {
     "url": "https://www.designarena.ai/leaderboard/website",
     "category": "website",
-    "updated": "2026-12-15T00:14:22.407204+00:00",
-    "total_votes": 1239678
+    "updated": "2026-12-21T14:07:47.183221+00:00",
+    "total_votes": 1252283
   },
   "results": [
     {
       "benchmark": "design-arena-website",
       "model": "gpt-6-3-astra",
       "model_raw": "gpt-6.3-astra-max",
-      "score": 1469.0,
-      "ci": 33.5,
+      "score": 1434.0,
+      "ci": 14.3,
       "effort": "max",
       "org": null,
       "release_date": null,
       "notes": [
-        "517 blind votes, 72% win rate"
+        "2506 blind votes, 60% win rate"
       ]
     },
     {
@@ -38,111 +38,98 @@
       "benchmark": "design-arena-website",
       "model": "muse-wonder-1-0",
       "model_raw": "muse-wonder-1.0",
-      "score": 1427.0,
-      "ci": 9.7,
+      "score": 1425.0,
+      "ci": 9.6,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "5705 blind votes, 63.6% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "fable-5-2",
-      "model_raw": "claude-fable-5-2",
-      "score": 1413.0,
-      "ci": 13.3,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "2827 blind votes, 60.3% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "muse-spark-1-3",
-      "model_raw": "muse-spark-1.3",
-      "score": 1408.0,
-      "ci": 4.9,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "26338 blind votes, 59.2% win rate"
+        "5803 blind votes, 63.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "muse-ember-1-1",
       "model_raw": "muse-ember-1.1",
-      "score": 1404.0,
-      "ci": 19.4,
+      "score": 1422.0,
+      "ci": 16.3,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1371 blind votes, 64.5% win rate"
+        "1959 blind votes, 64% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
-      "model": "gpt-6-2-sol",
-      "model_raw": "gpt-6.2-sol",
-      "score": 1403.0,
-      "ci": 20.3,
+      "model": "fable-5-2",
+      "model_raw": "claude-fable-5-2",
+      "score": 1412.0,
+      "ci": 12.3,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1214 blind votes, 60.4% win rate"
+        "3341 blind votes, 59.3% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "muse-spark-1-3",
+      "model_raw": "muse-spark-1.3",
+      "score": 1407.0,
+      "ci": 4.9,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "26403 blind votes, 59.1% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "muse-spark-1-3",
       "model_raw": "muse-spark-1.3-max",
-      "score": 1401.0,
+      "score": 1400.0,
       "ci": 5.2,
       "effort": "max",
       "org": null,
       "release_date": null,
       "notes": [
-        "22659 blind votes, 57.7% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "kimi-k3",
-      "model_raw": "kimi-k3",
-      "score": 1397.0,
-      "ci": 8.8,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "6641 blind votes, 60.2% win rate"
+        "22694 blind votes, 57.7% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "arbela",
       "model_raw": "arbela",
-      "score": 1396.0,
-      "ci": 12.7,
+      "score": 1398.0,
+      "ci": 11.8,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "3020 blind votes, 55.1% win rate"
+        "3520 blind votes, 55.1% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "kimi-k3",
+      "model_raw": "kimi-k3",
+      "score": 1395.0,
+      "ci": 8.5,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "7145 blind votes, 59.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "idaho",
       "model_raw": "idaho",
-      "score": 1393.0,
+      "score": 1392.0,
       "ci": 14.3,
       "effort": null,
       "org": null,
@@ -155,33 +142,33 @@
       "benchmark": "design-arena-website",
       "model": "gpt-6-astra",
       "model_raw": "gpt-6-astra-max",
-      "score": 1392.0,
-      "ci": 11.0,
+      "score": 1390.0,
+      "ci": 10.4,
       "effort": "max",
       "org": null,
       "release_date": null,
       "notes": [
-        "4123 blind votes, 58.2% win rate"
+        "4653 blind votes, 57.3% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
-      "model": "washington",
-      "model_raw": "washington",
-      "score": 1390.0,
-      "ci": 21.9,
+      "model": "gpt-6-astra",
+      "model_raw": "gpt-6-astra",
+      "score": 1389.0,
+      "ci": 8.6,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1017 blind votes, 57.9% win rate"
+        "6907 blind votes, 58.6% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "california",
       "model_raw": "california",
-      "score": 1389.0,
+      "score": 1388.0,
       "ci": 12.6,
       "effort": null,
       "org": null,
@@ -192,93 +179,119 @@
     },
     {
       "benchmark": "design-arena-website",
-      "model": "gpt-6-astra",
-      "model_raw": "gpt-6-astra",
-      "score": 1389.0,
-      "ci": 8.7,
+      "model": "gemini-4-neon",
+      "model_raw": "gemini-4-neon",
+      "score": 1386.0,
+      "ci": 12.4,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "6762 blind votes, 58.6% win rate"
+        "3214 blind votes, 56% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "gpt-6-2-sol",
+      "model_raw": "gpt-6.2-sol",
+      "score": 1385.0,
+      "ci": 17.0,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1709 blind votes, 55.6% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "gemini-4-carbon",
       "model_raw": "gemini-4-carbon",
-      "score": 1387.0,
-      "ci": 14.4,
+      "score": 1384.0,
+      "ci": 13.2,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "2388 blind votes, 57.8% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "gemini-4-neon",
-      "model_raw": "gemini-4-neon",
-      "score": 1385.0,
-      "ci": 13.6,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "2685 blind votes, 56.8% win rate"
+        "2805 blind votes, 56.4% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "opus-5-5",
       "model_raw": "claude-opus-5-5",
-      "score": 1382.0,
-      "ci": 9.2,
+      "score": 1380.0,
+      "ci": 8.8,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "5998 blind votes, 55.9% win rate"
+        "6476 blind votes, 55.2% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
-      "model": "gpt-6-2-astra",
-      "model_raw": "gpt-6.2-astra",
-      "score": 1375.0,
-      "ci": 14.5,
+      "model": "washington",
+      "model_raw": "washington",
+      "score": 1379.0,
+      "ci": 17.7,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "2323 blind votes, 54.7% win rate"
+        "1553 blind votes, 54% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "kimi-k3-1-pro",
       "model_raw": "kimi-k3.1-pro",
-      "score": 1375.0,
-      "ci": 9.9,
+      "score": 1377.0,
+      "ci": 9.5,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "5145 blind votes, 57.1% win rate"
+        "5620 blind votes, 56.8% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "gpt-6-2-astra",
+      "model_raw": "gpt-6.2-astra",
+      "score": 1376.0,
+      "ci": 13.2,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "2815 blind votes, 54% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "minimax-m4-highspeed",
+      "model_raw": "minimax-m4-highspeed",
+      "score": 1374.0,
+      "ci": 22.4,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "968 blind votes, 58.1% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "gpt-5-6-sol",
       "model_raw": "gpt-5.6-sol-xhigh",
-      "score": 1369.0,
+      "score": 1368.0,
       "ci": 7.6,
       "effort": "xhigh",
       "org": null,
       "release_date": null,
       "notes": [
-        "8813 blind votes, 56.5% win rate"
+        "8905 blind votes, 56.5% win rate"
       ]
     },
     {
@@ -286,12 +299,12 @@
       "model": "gemini-4-argon",
       "model_raw": "gemini-4-argon",
       "score": 1367.0,
-      "ci": 7.1,
+      "ci": 7.0,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "10360 blind votes, 55.3% win rate"
+        "10806 blind votes, 55.1% win rate"
       ]
     },
     {
@@ -299,84 +312,110 @@
       "model": "sonnet-5-5",
       "model_raw": "claude-sonnet-5-5",
       "score": 1363.0,
-      "ci": 10.1,
+      "ci": 9.7,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "4817 blind votes, 53.3% win rate"
+        "5308 blind votes, 52.8% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "hampshire",
       "model_raw": "hampshire",
-      "score": 1363.0,
+      "score": 1362.0,
       "ci": 5.3,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "20570 blind votes, 52.5% win rate"
+        "20618 blind votes, 52.5% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "5-flash",
+      "model_raw": "mistral-5-flash",
+      "score": 1362.0,
+      "ci": 30.3,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "522 blind votes, 55% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "gpt-6-1-sol",
       "model_raw": "gpt-6.1-sol",
-      "score": 1362.0,
-      "ci": 9.4,
+      "score": 1360.0,
+      "ci": 9.0,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "5734 blind votes, 53.1% win rate"
+        "6239 blind votes, 52.4% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "muse-spark-1-2",
       "model_raw": "muse-spark-1.2",
-      "score": 1360.0,
+      "score": 1359.0,
       "ci": 4.5,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "30936 blind votes, 52.8% win rate"
+        "30939 blind votes, 52.8% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "deepseek-v4-1-flash-1214",
+      "model_raw": "deepseek-v4-1-flash-1214",
+      "score": 1359.0,
+      "ci": 20.6,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1149 blind votes, 58% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "ergo-1-0",
       "model_raw": "ergo-1.0",
-      "score": 1359.0,
-      "ci": 14.1,
+      "score": 1358.0,
+      "ci": 13.8,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "2439 blind votes, 50.7% win rate"
+        "2531 blind votes, 50.8% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "muse-spark-open",
       "model_raw": "muse-spark-open",
-      "score": 1359.0,
-      "ci": 9.5,
+      "score": 1357.0,
+      "ci": 9.4,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "5477 blind votes, 52.3% win rate"
+        "5596 blind votes, 52.1% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "fable-5-1",
       "model_raw": "claude-fable-5-1",
-      "score": 1357.0,
+      "score": 1356.0,
       "ci": 9.3,
       "effort": null,
       "org": null,
@@ -395,33 +434,46 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "12635 blind votes, 55.7% win rate"
+        "12699 blind votes, 55.6% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "gemini-4-hydrogen",
       "model_raw": "gemini-4-hydrogen",
-      "score": 1355.0,
-      "ci": 13.5,
+      "score": 1353.0,
+      "ci": 13.2,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "2661 blind votes, 53.6% win rate"
+        "2787 blind votes, 53.3% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "gpt-5-6-sol",
       "model_raw": "gpt-5.6-sol",
-      "score": 1353.0,
+      "score": 1352.0,
       "ci": 5.7,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "16299 blind votes, 55.8% win rate"
+        "16367 blind votes, 55.8% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "step-5-preview",
+      "model_raw": "step-5",
+      "score": 1348.0,
+      "ci": 21.8,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1012 blind votes, 55% win rate"
       ]
     },
     {
@@ -447,20 +499,7 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "49534 blind votes, 53.5% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "fable-5",
-      "model_raw": "claude-fable-5",
-      "score": 1339.0,
-      "ci": 6.8,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "10978 blind votes, 56.3% win rate"
+        "49539 blind votes, 53.5% win rate"
       ]
     },
     {
@@ -468,12 +507,12 @@
       "model": "gemini-3-6-flash",
       "model_raw": "gemini-3.6-flash",
       "score": 1339.0,
-      "ci": 5.0,
+      "ci": 4.9,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "22362 blind votes, 53.4% win rate"
+        "22462 blind votes, 53.3% win rate"
       ]
     },
     {
@@ -481,12 +520,12 @@
       "model": "deepseek-v4-1-flash-1017",
       "model_raw": "deepseek-v4-1-flash-1017",
       "score": 1339.0,
-      "ci": 10.2,
+      "ci": 10.1,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "4762 blind votes, 50.6% win rate"
+        "4862 blind votes, 50.7% win rate"
       ]
     },
     {
@@ -499,20 +538,20 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "26909 blind votes, 49.4% win rate"
+        "27007 blind votes, 49.4% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
-      "model": "colorado",
-      "model_raw": "colorado",
-      "score": 1339.0,
-      "ci": 8.0,
+      "model": "fable-5",
+      "model_raw": "claude-fable-5",
+      "score": 1338.0,
+      "ci": 6.8,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "7895 blind votes, 51% win rate"
+        "10978 blind votes, 56.3% win rate"
       ]
     },
     {
@@ -520,12 +559,25 @@
       "model": "gpt-6-sol",
       "model_raw": "gpt-6-sol",
       "score": 1338.0,
-      "ci": 9.6,
+      "ci": 9.5,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "5373 blind votes, 51.6% win rate"
+        "5497 blind votes, 51.7% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "colorado",
+      "model_raw": "colorado",
+      "score": 1338.0,
+      "ci": 8.0,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "7897 blind votes, 51% win rate"
       ]
     },
     {
@@ -533,51 +585,25 @@
       "model": "gpt-6-1-terra",
       "model_raw": "gpt-6.1-terra",
       "score": 1336.0,
-      "ci": 10.4,
+      "ci": 10.2,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "4569 blind votes, 51.3% win rate"
+        "4709 blind votes, 51.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "opus-4-6",
       "model_raw": "claude-opus-4-6",
-      "score": 1333.0,
+      "score": 1332.0,
       "ci": 5.7,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
         "16262 blind votes, 61% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "large-4-oss",
-      "model_raw": "mistral-large-4-oss",
-      "score": 1333.0,
-      "ci": 12.2,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "3305 blind votes, 48.1% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "opus-4-6",
-      "model_raw": "claude-opus-4-6-thinking",
-      "score": 1328.0,
-      "ci": 6.0,
-      "effort": "thinking",
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "14921 blind votes, 60.1% win rate"
       ]
     },
     {
@@ -590,27 +616,53 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "12078 blind votes, 52.1% win rate"
+        "12139 blind votes, 52.1% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "large-4-oss",
+      "model_raw": "mistral-large-4-oss",
+      "score": 1328.0,
+      "ci": 11.9,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "3461 blind votes, 47.7% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "opus-4-6",
+      "model_raw": "claude-opus-4-6-thinking",
+      "score": 1327.0,
+      "ci": 6.0,
+      "effort": "thinking",
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "14921 blind votes, 60.1% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "grogu",
       "model_raw": "grogu",
-      "score": 1328.0,
+      "score": 1327.0,
       "ci": 5.4,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "18804 blind votes, 51.2% win rate"
+        "18861 blind votes, 51.1% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "sonnet-4-6",
       "model_raw": "claude-sonnet-4-6",
-      "score": 1327.0,
+      "score": 1326.0,
       "ci": 5.9,
       "effort": null,
       "org": null,
@@ -629,59 +681,46 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "34924 blind votes, 49.8% win rate"
+        "34985 blind votes, 49.7% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "snowhare",
       "model_raw": "snowhare",
-      "score": 1325.0,
-      "ci": 12.0,
+      "score": 1323.0,
+      "ci": 11.8,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "3380 blind votes, 49.9% win rate"
+        "3488 blind votes, 49.7% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "deca-2-5-mini",
       "model_raw": "deca-2.5-mini",
-      "score": 1323.0,
+      "score": 1322.0,
       "ci": 14.4,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "2301 blind votes, 52.7% win rate"
+        "2307 blind votes, 52.7% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "yoda",
       "model_raw": "yoda",
-      "score": 1321.0,
+      "score": 1320.0,
       "ci": 5.2,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "19735 blind votes, 51.7% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "inkling-2-mini",
-      "model_raw": "inkling-2-mini",
-      "score": 1321.0,
-      "ci": 16.8,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "1703 blind votes, 49.3% win rate"
+        "19807 blind votes, 51.7% win rate"
       ]
     },
     {
@@ -694,14 +733,27 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "7119 blind votes, 50.8% win rate"
+        "7180 blind votes, 50.8% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "inkling-2-mini",
+      "model_raw": "inkling-2-mini",
+      "score": 1319.0,
+      "ci": 16.4,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1793 blind votes, 49.1% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "deca-2-6-ultra",
       "model_raw": "deca-2.6-ultra",
-      "score": 1319.0,
+      "score": 1318.0,
       "ci": 19.8,
       "effort": null,
       "org": null,
@@ -720,7 +772,7 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "21216 blind votes, 54.2% win rate"
+        "21269 blind votes, 54.2% win rate"
       ]
     },
     {
@@ -728,12 +780,12 @@
       "model": "glm-5-4",
       "model_raw": "glm-5.4",
       "score": 1317.0,
-      "ci": 17.4,
+      "ci": 16.6,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1578 blind votes, 49.3% win rate"
+        "1735 blind votes, 49.2% win rate"
       ]
     },
     {
@@ -741,12 +793,12 @@
       "model": "sonnet-5",
       "model_raw": "claude-sonnet-5",
       "score": 1316.0,
-      "ci": 5.9,
+      "ci": 5.8,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "15082 blind votes, 52.4% win rate"
+        "15160 blind votes, 52.4% win rate"
       ]
     },
     {
@@ -767,25 +819,12 @@
       "model": "gpt-6-luna",
       "model_raw": "gpt-6-luna",
       "score": 1314.0,
-      "ci": 9.4,
+      "ci": 9.3,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "5572 blind votes, 48.6% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "large-4-0",
-      "model_raw": "mistral-large-4-0",
-      "score": 1314.0,
-      "ci": 14.4,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "2427 blind votes, 49% win rate"
+        "5664 blind votes, 48.7% win rate"
       ]
     },
     {
@@ -803,28 +842,28 @@
     },
     {
       "benchmark": "design-arena-website",
-      "model": "qwen3-7-plus",
-      "model_raw": "qwen3.7-plus",
+      "model": "large-4-0",
+      "model_raw": "mistral-large-4-0",
       "score": 1313.0,
-      "ci": 6.7,
+      "ci": 14.4,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "11467 blind votes, 50.4% win rate"
+        "2427 blind votes, 49% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
-      "model": "kimi-k2-6",
-      "model_raw": "kimi-k2.6",
-      "score": 1311.0,
-      "ci": 5.7,
+      "model": "qwen3-7-plus",
+      "model_raw": "qwen3.7-plus",
+      "score": 1312.0,
+      "ci": 6.6,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "16064 blind votes, 54.2% win rate"
+        "11549 blind votes, 50.4% win rate"
       ]
     },
     {
@@ -845,25 +884,25 @@
       "model": "coconut",
       "model_raw": "coconut",
       "score": 1310.0,
-      "ci": 5.6,
+      "ci": 5.4,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "16830 blind votes, 52.2% win rate"
+        "17569 blind votes, 52.1% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
-      "model": "gemini-3-5-flash",
-      "model_raw": "gemini-3.5-flash",
-      "score": 1309.0,
-      "ci": 4.9,
+      "model": "kimi-k2-6",
+      "model_raw": "kimi-k2.6",
+      "score": 1310.0,
+      "ci": 5.7,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "22740 blind votes, 53.8% win rate"
+        "16065 blind votes, 54.2% win rate"
       ]
     },
     {
@@ -876,7 +915,20 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "26488 blind votes, 54% win rate"
+        "26491 blind votes, 54% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "gemini-3-5-flash",
+      "model_raw": "gemini-3.5-flash",
+      "score": 1308.0,
+      "ci": 4.9,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "22744 blind votes, 53.8% win rate"
       ]
     },
     {
@@ -889,7 +941,7 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "37580 blind votes, 51.6% win rate"
+        "37676 blind votes, 51.6% win rate"
       ]
     },
     {
@@ -902,7 +954,7 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "16241 blind votes, 47.4% win rate"
+        "16357 blind votes, 47.3% win rate"
       ]
     },
     {
@@ -910,12 +962,12 @@
       "model": "glm-5-turbo",
       "model_raw": "glm-5-turbo",
       "score": 1305.0,
-      "ci": 4.4,
+      "ci": 4.3,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "28874 blind votes, 52.9% win rate"
+        "29617 blind votes, 52.8% win rate"
       ]
     },
     {
@@ -923,25 +975,12 @@
       "model": "hy4",
       "model_raw": "hy4",
       "score": 1305.0,
-      "ci": 13.2,
+      "ci": 13.0,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "2786 blind votes, 48% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "kimi-k2-7-code",
-      "model_raw": "kimi-k2.7-code",
-      "score": 1304.0,
-      "ci": 6.1,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "13681 blind votes, 50.9% win rate"
+        "2866 blind votes, 48% win rate"
       ]
     },
     {
@@ -954,7 +993,20 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "7087 blind votes, 48.2% win rate"
+        "7162 blind votes, 48.3% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "kimi-k2-7-code",
+      "model_raw": "kimi-k2.7-code",
+      "score": 1303.0,
+      "ci": 6.1,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "13766 blind votes, 50.8% win rate"
       ]
     },
     {
@@ -972,41 +1024,41 @@
     },
     {
       "benchmark": "design-arena-website",
-      "model": "opus-4-8",
-      "model_raw": "claude-opus-4-8",
-      "score": 1299.0,
-      "ci": 5.0,
+      "model": "gpt-5-5",
+      "model_raw": "gpt-5.5",
+      "score": 1298.0,
+      "ci": 4.9,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "21433 blind votes, 52.7% win rate"
+        "22383 blind votes, 51.8% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
-      "model": "gpt-5-5",
-      "model_raw": "gpt-5.5",
+      "model": "opus-4-8",
+      "model_raw": "claude-opus-4-8",
       "score": 1298.0,
       "ci": 5.0,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "21361 blind votes, 52.1% win rate"
+        "21508 blind votes, 52.7% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "minimax-m3",
       "model_raw": "minimax-m3",
-      "score": 1296.0,
-      "ci": 5.4,
+      "score": 1295.0,
+      "ci": 5.3,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "18171 blind votes, 51.2% win rate"
+        "18246 blind votes, 51.2% win rate"
       ]
     },
     {
@@ -1019,72 +1071,46 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "14387 blind votes, 48.7% win rate"
+        "14515 blind votes, 48.7% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "grok-4-7",
       "model_raw": "grok-4.7",
-      "score": 1295.0,
-      "ci": 14.4,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "2341 blind votes, 45.8% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "riftrunner",
-      "model_raw": "riftrunner",
       "score": 1293.0,
-      "ci": 5.5,
+      "ci": 14.3,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "19068 blind votes, 64.3% win rate"
+        "2369 blind votes, 45.6% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "qwen4-35b-a3b",
       "model_raw": "qwen4-35b-a3b",
+      "score": 1293.0,
+      "ci": 16.8,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1701 blind votes, 46.7% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "riftrunner",
+      "model_raw": "riftrunner",
       "score": 1292.0,
-      "ci": 17.3,
+      "ci": 5.5,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1608 blind votes, 46.8% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "kimi-k2-5",
-      "model_raw": "kimi-k2.5",
-      "score": 1288.0,
-      "ci": 4.6,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "25827 blind votes, 54.9% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "glm-5",
-      "model_raw": "glm-5",
-      "score": 1288.0,
-      "ci": 4.5,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "26908 blind votes, 54.8% win rate"
+        "19068 blind votes, 64.3% win rate"
       ]
     },
     {
@@ -1102,15 +1128,54 @@
     },
     {
       "benchmark": "design-arena-website",
-      "model": "qwen3-6-plus",
-      "model_raw": "qwen3.6-plus",
-      "score": 1284.0,
-      "ci": 5.1,
+      "model": "kimi-k2-5",
+      "model_raw": "kimi-k2.5",
+      "score": 1288.0,
+      "ci": 4.6,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "20208 blind votes, 49.8% win rate"
+        "25828 blind votes, 54.9% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "glm-5",
+      "model_raw": "glm-5",
+      "score": 1287.0,
+      "ci": 4.5,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "26910 blind votes, 54.8% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "hy4-direct",
+      "model_raw": "hy4-direct",
+      "score": 1286.0,
+      "ci": 16.4,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1806 blind votes, 44.9% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "beam-1-0",
+      "model_raw": "beam-1.0",
+      "score": 1285.0,
+      "ci": 12.5,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "3120 blind votes, 45.6% win rate"
       ]
     },
     {
@@ -1118,58 +1183,45 @@
       "model": "deepocto",
       "model_raw": "deepocto",
       "score": 1283.0,
-      "ci": 4.4,
+      "ci": 4.3,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "28218 blind votes, 51% win rate"
+        "29006 blind votes, 50.8% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
-      "model": "hy4-direct",
-      "model_raw": "hy4-direct",
+      "model": "qwen3-6-plus",
+      "model_raw": "qwen3.6-plus",
       "score": 1283.0,
-      "ci": 16.8,
+      "ci": 5.0,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "1721 blind votes, 44.5% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "beam-1-0",
-      "model_raw": "beam-1.0",
-      "score": 1283.0,
-      "ci": 12.7,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "3047 blind votes, 45.3% win rate"
+        "21098 blind votes, 49.5% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "ernie-5-5-flash-preview",
       "model_raw": "ernie-5-5-flash-preview",
-      "score": 1282.0,
-      "ci": 30.5,
+      "score": 1278.0,
+      "ci": 27.2,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "518 blind votes, 44% win rate"
+        "649 blind votes, 43.3% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "mercury-3",
       "model_raw": "mercury-3",
-      "score": 1278.0,
+      "score": 1277.0,
       "ci": 15.6,
       "effort": null,
       "org": null,
@@ -1188,98 +1240,85 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "6244 blind votes, 46.4% win rate"
+        "6247 blind votes, 46.4% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "deepseek-v4-pro",
       "model_raw": "deepseek-v4-pro",
-      "score": 1274.0,
+      "score": 1273.0,
       "ci": 5.7,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "15764 blind votes, 50.7% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "hy4-flash",
-      "model_raw": "hy4-flash",
-      "score": 1274.0,
-      "ci": 16.4,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "1818 blind votes, 43.7% win rate"
+        "15768 blind votes, 50.7% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "gemini-3-1-pro-preview",
       "model_raw": "gemini-3.1-pro-preview",
-      "score": 1273.0,
+      "score": 1272.0,
       "ci": 4.3,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "29036 blind votes, 54% win rate"
+        "29038 blind votes, 54% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "hy4-flash",
+      "model_raw": "hy4-flash",
+      "score": 1272.0,
+      "ci": 15.9,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1932 blind votes, 43.4% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "glm-5v-turbo",
       "model_raw": "glm-5v-turbo",
-      "score": 1270.0,
-      "ci": 4.3,
+      "score": 1269.0,
+      "ci": 4.2,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "29841 blind votes, 48.5% win rate"
+        "30827 blind votes, 48.2% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "grok-4-20-beta",
       "model_raw": "grok-4-20-beta-reasoning",
-      "score": 1270.0,
+      "score": 1269.0,
       "ci": 4.9,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "22306 blind votes, 52.1% win rate"
+        "22309 blind votes, 52.1% win rate"
       ]
     },
     {
       "benchmark": "design-arena-website",
       "model": "nex-n2-pro",
       "model_raw": "nex-n2-pro",
-      "score": 1268.0,
+      "score": 1267.0,
       "ci": 8.5,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
         "6745 blind votes, 46.8% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "hy3-direct",
-      "model_raw": "hy3-direct",
-      "score": 1266.0,
-      "ci": 5.1,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "20488 blind votes, 45.2% win rate"
       ]
     },
     {
@@ -1297,9 +1336,35 @@
     },
     {
       "benchmark": "design-arena-website",
+      "model": "hy3-direct",
+      "model_raw": "hy3-direct",
+      "score": 1265.0,
+      "ci": 5.1,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "20533 blind votes, 45.2% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "inkling",
+      "model_raw": "inkling",
+      "score": 1261.0,
+      "ci": 6.6,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "11728 blind votes, 43.8% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
       "model": "deepmolt",
       "model_raw": "deepmolt",
-      "score": 1261.0,
+      "score": 1260.0,
       "ci": 8.0,
       "effort": null,
       "org": null,
@@ -1319,19 +1384,6 @@
       "release_date": null,
       "notes": [
         "9580 blind votes, 52.5% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "inkling",
-      "model_raw": "inkling",
-      "score": 1260.0,
-      "ci": 6.7,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "11653 blind votes, 43.7% win rate"
       ]
     },
     {
@@ -1364,13 +1416,26 @@
       "benchmark": "design-arena-website",
       "model": "hy4-flash-direct",
       "model_raw": "hy4-flash-direct",
-      "score": 1245.0,
-      "ci": 24.2,
+      "score": 1255.0,
+      "ci": 22.6,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "853 blind votes, 39.3% win rate"
+        "974 blind votes, 40.5% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "solar-mini4-5-preview",
+      "model_raw": "solar-mini4-5-preview",
+      "score": 1245.0,
+      "ci": 15.4,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "2109 blind votes, 39.5% win rate"
       ]
     },
     {
@@ -1383,7 +1448,7 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "14409 blind votes, 48.5% win rate"
+        "14412 blind votes, 48.5% win rate"
       ]
     },
     {
@@ -1403,26 +1468,13 @@
       "benchmark": "design-arena-website",
       "model": "gpt-5-4",
       "model_raw": "gpt-5.4-low",
-      "score": 1240.0,
+      "score": 1239.0,
       "ci": 6.1,
       "effort": "low",
       "org": null,
       "release_date": null,
       "notes": [
         "13856 blind votes, 50.7% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "solar-mini4-5-preview",
-      "model_raw": "solar-mini4-5-preview",
-      "score": 1240.0,
-      "ci": 16.0,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "1976 blind votes, 38.8% win rate"
       ]
     },
     {
@@ -1440,28 +1492,28 @@
     },
     {
       "benchmark": "design-arena-website",
+      "model": "deca-2-6-mini",
+      "model_raw": "deca-2.6-mini",
+      "score": 1237.0,
+      "ci": 18.0,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "1552 blind votes, 38.7% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
       "model": "candycane",
       "model_raw": "candycane",
-      "score": 1236.0,
+      "score": 1235.0,
       "ci": 23.6,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
         "858 blind votes, 54.4% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "deca-2-6-mini",
-      "model_raw": "deca-2.6-mini",
-      "score": 1236.0,
-      "ci": 18.4,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "1504 blind votes, 38.5% win rate"
       ]
     },
     {
@@ -1492,28 +1544,28 @@
     },
     {
       "benchmark": "design-arena-website",
+      "model": "grok-4-3",
+      "model_raw": "grok-4.3",
+      "score": 1233.0,
+      "ci": 4.6,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "26114 blind votes, 43.2% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
       "model": "step-3-7-flash",
       "model_raw": "step-3.7-flash",
-      "score": 1234.0,
+      "score": 1233.0,
       "ci": 5.2,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "20072 blind votes, 43.4% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "grok-4-3",
-      "model_raw": "grok-4.3",
-      "score": 1233.0,
-      "ci": 4.7,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "25104 blind votes, 43.4% win rate"
+        "20135 blind votes, 43.4% win rate"
       ]
     },
     {
@@ -1565,7 +1617,20 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "29990 blind votes, 51.5% win rate"
+        "29992 blind votes, 51.5% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "muse-glimmer",
+      "model_raw": "muse-glimmer-30b",
+      "score": 1229.0,
+      "ci": 14.1,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "2570 blind votes, 38.3% win rate"
       ]
     },
     {
@@ -1592,19 +1657,6 @@
       "release_date": null,
       "notes": [
         "12858 blind votes, 56.3% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "muse-glimmer",
-      "model_raw": "muse-glimmer-30b",
-      "score": 1227.0,
-      "ci": 14.4,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "2487 blind votes, 38% win rate"
       ]
     },
     {
@@ -1637,7 +1689,7 @@
       "benchmark": "design-arena-website",
       "model": "qwen3-5-plus-02-15",
       "model_raw": "qwen3.5-plus-02-15",
-      "score": 1225.0,
+      "score": 1224.0,
       "ci": 6.6,
       "effort": null,
       "org": null,
@@ -1650,7 +1702,7 @@
       "benchmark": "design-arena-website",
       "model": "gpt-5",
       "model_raw": "gpt-5-high",
-      "score": 1224.0,
+      "score": 1223.0,
       "ci": 7.0,
       "effort": "high",
       "org": null,
@@ -1669,20 +1721,7 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "18399 blind votes, 50.6% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "gpt-5-1",
-      "model_raw": "gpt-5.1-medium",
-      "score": 1220.0,
-      "ci": 5.8,
-      "effort": "medium",
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "15673 blind votes, 53.1% win rate"
+        "18402 blind votes, 50.6% win rate"
       ]
     },
     {
@@ -1700,6 +1739,19 @@
     },
     {
       "benchmark": "design-arena-website",
+      "model": "gpt-5-1",
+      "model_raw": "gpt-5.1-medium",
+      "score": 1219.0,
+      "ci": 5.8,
+      "effort": "medium",
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "15673 blind votes, 53.1% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
       "model": "macaroni",
       "model_raw": "macaroni",
       "score": 1218.0,
@@ -1709,19 +1761,6 @@
       "release_date": null,
       "notes": [
         "17131 blind votes, 51% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "opus-4-1",
-      "model_raw": "claude-opus-4-1-20250805-thinking",
-      "score": 1217.0,
-      "ci": 6.5,
-      "effort": "thinking",
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "12455 blind votes, 55.3% win rate"
       ]
     },
     {
@@ -1739,15 +1778,15 @@
     },
     {
       "benchmark": "design-arena-website",
-      "model": "glm-4-6",
-      "model_raw": "glm-4.6",
-      "score": 1215.0,
-      "ci": 6.4,
-      "effort": null,
+      "model": "opus-4-1",
+      "model_raw": "claude-opus-4-1-20250805-thinking",
+      "score": 1217.0,
+      "ci": 6.5,
+      "effort": "thinking",
       "org": null,
       "release_date": null,
       "notes": [
-        "12795 blind votes, 54.3% win rate"
+        "12455 blind votes, 55.3% win rate"
       ]
     },
     {
@@ -1761,6 +1800,19 @@
       "release_date": null,
       "notes": [
         "18936 blind votes, 50.1% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "glm-4-6",
+      "model_raw": "glm-4.6",
+      "score": 1214.0,
+      "ci": 6.4,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "12795 blind votes, 54.3% win rate"
       ]
     },
     {
@@ -1786,7 +1838,7 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "10037 blind votes, 37% win rate"
+        "10040 blind votes, 37% win rate"
       ]
     },
     {
@@ -1830,22 +1882,9 @@
     },
     {
       "benchmark": "design-arena-website",
-      "model": "mimo-v2-flash",
-      "model_raw": "mimo-v2-flash",
-      "score": 1207.0,
-      "ci": 4.7,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "24191 blind votes, 49.8% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
       "model": "gpt-5-1-codex",
       "model_raw": "gpt-5.1-codex",
-      "score": 1207.0,
+      "score": 1206.0,
       "ci": 17.7,
       "effort": null,
       "org": null,
@@ -1856,15 +1895,15 @@
     },
     {
       "benchmark": "design-arena-website",
-      "model": "opus-4-1",
-      "model_raw": "claude-opus-4-1-20250805",
+      "model": "mimo-v2-flash",
+      "model_raw": "mimo-v2-flash",
       "score": 1206.0,
-      "ci": 4.5,
+      "ci": 4.7,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "27201 blind votes, 49.4% win rate"
+        "24193 blind votes, 49.8% win rate"
       ]
     },
     {
@@ -1882,15 +1921,15 @@
     },
     {
       "benchmark": "design-arena-website",
-      "model": "gpt-5-3-codex",
-      "model_raw": "gpt-5.3-codex",
+      "model": "opus-4-1",
+      "model_raw": "claude-opus-4-1-20250805",
       "score": 1205.0,
-      "ci": 7.3,
+      "ci": 4.5,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "9368 blind votes, 48.8% win rate"
+        "27201 blind votes, 49.4% win rate"
       ]
     },
     {
@@ -1898,12 +1937,25 @@
       "model": "nemotron-3-5-super-vl",
       "model_raw": "nemotron-3.5-super-vl",
       "score": 1205.0,
-      "ci": 13.0,
+      "ci": 12.8,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
-        "3189 blind votes, 34.2% win rate"
+        "3271 blind votes, 34.2% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "gpt-5-3-codex",
+      "model_raw": "gpt-5.3-codex",
+      "score": 1204.0,
+      "ci": 7.3,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "9368 blind votes, 48.8% win rate"
       ]
     },
     {
@@ -1950,7 +2002,7 @@
       "model": "honeycomb",
       "model_raw": "honeycomb",
       "score": 1196.0,
-      "ci": 12.6,
+      "ci": 12.7,
       "effort": null,
       "org": null,
       "release_date": null,
@@ -1975,7 +2027,7 @@
       "benchmark": "design-arena-website",
       "model": "glm-4-5-air",
       "model_raw": "glm-4.5-air",
-      "score": 1188.0,
+      "score": 1187.0,
       "ci": 6.2,
       "effort": null,
       "org": null,
@@ -2012,6 +2064,19 @@
     },
     {
       "benchmark": "design-arena-website",
+      "model": "solar-mini4",
+      "model_raw": "solar-mini4",
+      "score": 1185.0,
+      "ci": 13.8,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "2933 blind votes, 31.6% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
       "model": "minimax-m2-stable",
       "model_raw": "minimax-m2-stable",
       "score": 1183.0,
@@ -2025,54 +2090,15 @@
     },
     {
       "benchmark": "design-arena-website",
-      "model": "solar-mini4",
-      "model_raw": "solar-mini4",
-      "score": 1183.0,
-      "ci": 14.0,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "2864 blind votes, 31.3% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
       "model": "medium-3-5",
       "model_raw": "mistral-medium-3.5",
-      "score": 1182.0,
+      "score": 1181.0,
       "ci": 8.7,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
         "6609 blind votes, 42.5% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "aescoder-4b",
-      "model_raw": "aescoder-4b",
-      "score": 1181.0,
-      "ci": 4.5,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "27931 blind votes, 47% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "nemotron-3-ultra-550b-a55b",
-      "model_raw": "nemotron-3-ultra-550b-a55b",
-      "score": 1181.0,
-      "ci": 6.2,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "14726 blind votes, 34.5% win rate"
       ]
     },
     {
@@ -2090,9 +2116,35 @@
     },
     {
       "benchmark": "design-arena-website",
+      "model": "aescoder-4b",
+      "model_raw": "aescoder-4b",
+      "score": 1180.0,
+      "ci": 4.5,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "27932 blind votes, 47% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
+      "model": "nemotron-3-ultra-550b-a55b",
+      "model_raw": "nemotron-3-ultra-550b-a55b",
+      "score": 1180.0,
+      "ci": 6.2,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "14777 blind votes, 34.5% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
       "model": "trinity-large",
       "model_raw": "trinity-large-thinking",
-      "score": 1176.0,
+      "score": 1175.0,
       "ci": 8.1,
       "effort": "thinking",
       "org": null,
@@ -2105,7 +2157,7 @@
       "benchmark": "design-arena-website",
       "model": "medium-2508",
       "model_raw": "mistral-medium-2508",
-      "score": 1175.0,
+      "score": 1174.0,
       "ci": 5.4,
       "effort": null,
       "org": null,
@@ -2131,7 +2183,7 @@
       "benchmark": "design-arena-website",
       "model": "haiku-4-5",
       "model_raw": "claude-haiku-4-5",
-      "score": 1164.0,
+      "score": 1163.0,
       "ci": 4.7,
       "effort": null,
       "org": null,
@@ -2144,7 +2196,7 @@
       "benchmark": "design-arena-website",
       "model": "deepseek-v3-1",
       "model_raw": "deepseek-v3p1",
-      "score": 1163.0,
+      "score": 1162.0,
       "ci": 5.7,
       "effort": null,
       "org": null,
@@ -2183,7 +2235,7 @@
       "benchmark": "design-arena-website",
       "model": "gemini-2-5-flash-preview-09-2025",
       "model_raw": "gemini-2.5-flash-preview-09-2025",
-      "score": 1156.0,
+      "score": 1155.0,
       "ci": 5.9,
       "effort": null,
       "org": null,
@@ -2196,7 +2248,7 @@
       "benchmark": "design-arena-website",
       "model": "intellect-3",
       "model_raw": "intellect-3",
-      "score": 1156.0,
+      "score": 1155.0,
       "ci": 5.0,
       "effort": null,
       "org": null,
@@ -2209,7 +2261,7 @@
       "benchmark": "design-arena-website",
       "model": "kimi-k2",
       "model_raw": "kimi-k2-thinking",
-      "score": 1156.0,
+      "score": 1155.0,
       "ci": 25.8,
       "effort": "thinking",
       "org": null,
@@ -2222,7 +2274,7 @@
       "benchmark": "design-arena-website",
       "model": "grok-4-fast",
       "model_raw": "grok-4-fast-non-reasoning",
-      "score": 1154.0,
+      "score": 1153.0,
       "ci": 4.7,
       "effort": null,
       "org": null,
@@ -2235,7 +2287,7 @@
       "benchmark": "design-arena-website",
       "model": "gpt-5-1-codex-mini",
       "model_raw": "gpt-5.1-codex-mini",
-      "score": 1152.0,
+      "score": 1151.0,
       "ci": 4.8,
       "effort": null,
       "org": null,
@@ -2280,7 +2332,7 @@
       "org": null,
       "release_date": null,
       "notes": [
-        "23198 blind votes, 42.6% win rate"
+        "23201 blind votes, 42.6% win rate"
       ]
     },
     {
@@ -2313,7 +2365,7 @@
       "benchmark": "design-arena-website",
       "model": "gemini-2-5-flash-lite-preview-09-2025",
       "model_raw": "gemini-2.5-flash-lite-preview-09-2025",
-      "score": 1140.0,
+      "score": 1139.0,
       "ci": 9.4,
       "effort": null,
       "org": null,
@@ -2391,7 +2443,7 @@
       "benchmark": "design-arena-website",
       "model": "gemini-2-5-flash",
       "model_raw": "gemini-2.5-flash",
-      "score": 1115.0,
+      "score": 1114.0,
       "ci": 9.5,
       "effort": null,
       "org": null,
@@ -2415,9 +2467,22 @@
     },
     {
       "benchmark": "design-arena-website",
+      "model": "v0-1-5-md",
+      "model_raw": "v0-1.5-md",
+      "score": 1099.0,
+      "ci": 7.8,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "8542 blind votes, 39% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
       "model": "grok-3",
       "model_raw": "grok-3",
-      "score": 1099.0,
+      "score": 1098.0,
       "ci": 5.3,
       "effort": null,
       "org": null,
@@ -2430,26 +2495,13 @@
       "benchmark": "design-arena-website",
       "model": "qwen3-235b-a22b-instruct-2507",
       "model_raw": "qwen3-235b-a22b-instruct-2507",
-      "score": 1099.0,
+      "score": 1098.0,
       "ci": 9.6,
       "effort": null,
       "org": null,
       "release_date": null,
       "notes": [
         "5549 blind votes, 43.8% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
-      "model": "v0-1-5-md",
-      "model_raw": "v0-1.5-md",
-      "score": 1099.0,
-      "ci": 7.8,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "8542 blind votes, 39% win rate"
       ]
     },
     {
@@ -2482,7 +2534,7 @@
       "benchmark": "design-arena-website",
       "model": "kimi-k2-0711-preview",
       "model_raw": "kimi-k2-0711-preview",
-      "score": 1089.0,
+      "score": 1088.0,
       "ci": 23.1,
       "effort": null,
       "org": null,
@@ -2508,7 +2560,7 @@
       "benchmark": "design-arena-website",
       "model": "magistral-medium-2509",
       "model_raw": "magistral-medium-2509",
-      "score": 1081.0,
+      "score": 1080.0,
       "ci": 10.4,
       "effort": null,
       "org": null,
@@ -2558,19 +2610,6 @@
     },
     {
       "benchmark": "design-arena-website",
-      "model": "mercury-2",
-      "model_raw": "mercury-2",
-      "score": 1059.0,
-      "ci": 7.2,
-      "effort": null,
-      "org": null,
-      "release_date": null,
-      "notes": [
-        "14465 blind votes, 20.6% win rate"
-      ]
-    },
-    {
-      "benchmark": "design-arena-website",
       "model": "devstral-medium-2507",
       "model_raw": "devstral-medium-2507",
       "score": 1058.0,
@@ -2584,9 +2623,22 @@
     },
     {
       "benchmark": "design-arena-website",
+      "model": "mercury-2",
+      "model_raw": "mercury-2",
+      "score": 1058.0,
+      "ci": 7.2,
+      "effort": null,
+      "org": null,
+      "release_date": null,
+      "notes": [
+        "14469 blind votes, 20.6% win rate"
+      ]
+    },
+    {
+      "benchmark": "design-arena-website",
       "model": "grok-4",
       "model_raw": "grok-4",
-      "score": 1055.0,
+      "score": 1054.0,
       "ci": 5.7,
       "effort": null,
       "org": null,
@@ -2599,7 +2651,7 @@
       "benchmark": "design-arena-website",
       "model": "codestral-2508",
       "model_raw": "codestral-2508",
-      "score": 1054.0,
+      "score": 1053.0,
       "ci": 9.9,
       "effort": null,
       "org": null,
@@ -2651,7 +2703,7 @@
       "benchmark": "design-arena-website",
       "model": "gpt-o4-mini",
       "model_raw": "gpt-o4-mini",
-      "score": 1027.0,
+      "score": 1026.0,
       "ci": 19.4,
       "effort": null,
       "org": null,
@@ -2677,7 +2729,7 @@
       "benchmark": "design-arena-website",
       "model": "gpt-oss-120b",
       "model_raw": "gpt-oss-120b",
-      "score": 1010.0,
+      "score": 1009.0,
       "ci": 11.6,
       "effort": null,
       "org": null,
@@ -2690,7 +2742,7 @@
       "benchmark": "design-arena-website",
       "model": "gpt-4-1-nano",
       "model_raw": "gpt-4.1-nano",
-      "score": 1009.0,
+      "score": 1008.0,
       "ci": 20.9,
       "effort": null,
       "org": null,
@@ -2729,7 +2781,7 @@
       "benchmark": "design-arena-website",
       "model": "qwen3-30b-a3b-thinking-2507",
       "model_raw": "qwen3-30b-a3b-thinking-2507",
-      "score": 973.0,
+      "score": 972.0,
       "ci": 31.1,
       "effort": null,
       "org": null,
@@ -2742,7 +2794,7 @@
       "benchmark": "design-arena-website",
       "model": "grok-3-mini",
       "model_raw": "grok-3-mini",
-      "score": 969.0,
+      "score": 968.0,
       "ci": 10.1,
       "effort": null,
       "org": null,
@@ -2781,7 +2833,7 @@
       "benchmark": "design-arena-website",
       "model": "llama-4-maverick",
       "model_raw": "llama-4-maverick",
-      "score": 914.0,
+      "score": 913.0,
       "ci": 22.9,
       "effort": null,
       "org": null,
@@ -2807,7 +2859,7 @@
       "benchmark": "design-arena-website",
       "model": "large-2411",
       "model_raw": "mistral-large-2411",
-      "score": 902.0,
+      "score": 901.0,
       "ci": 25.3,
       "effort": null,
       "org": null,
@@ -2820,7 +2872,7 @@
       "benchmark": "design-arena-website",
       "model": "gpt-4o",
       "model_raw": "gpt-4o",
-      "score": 875.0,
+      "score": 874.0,
       "ci": 23.3,
       "effort": null,
       "org": null,
@@ -2834,7 +2886,7 @@
       "model": "codestral-2-2501",
       "model_raw": "codestral-2-2501",
       "score": 851.0,
-      "ci": 26.0,
+      "ci": 26.1,
       "effort": null,
       "org": null,
       "release_date": null,

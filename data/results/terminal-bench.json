@@ -1,6 +1,6 @@
 {
   "benchmark": "terminal-bench",
-  "fetched_at": "2026-12-15T01:59:03+00:00",
+  "fetched_at": "2026-12-21T15:37:56+00:00",
   "meta": {
     "url": "https://www.tbench.ai",
     "version": "Terminal-Bench 4.0",
@@ -1124,6 +1124,34 @@
       "release_date": null,
       "notes": [
         "agent: Codex",
+        "trials: 330"
+      ]
+    },
+    {
+      "benchmark": "terminal-bench",
+      "model": "deepseek-v4-1-flash-1214",
+      "model_raw": "openrouter/deepseek/deepseek-v4.1-flash-1214",
+      "score": 56.97,
+      "ci": 3.61,
+      "effort": "max",
+      "org": "DeepSeek",
+      "release_date": null,
+      "notes": [
+        "agent: Claude Code",
+        "trials: 330"
+      ]
+    },
+    {
+      "benchmark": "terminal-bench",
+      "model": "gemini-helium",
+      "model_raw": "gemini/gemini-helium",
+      "score": 60.61,
+      "ci": 3.39,
+      "effort": "xhigh",
+      "org": "Google",
+      "release_date": null,
+      "notes": [
+        "agent: Antigravity CLI",
         "trials: 330"
       ]
     }

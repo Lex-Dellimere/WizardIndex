@@ -1,12 +1,25 @@
 {
   "benchmark": "ale-bench",
-  "fetched_at": "2026-12-15T01:59:07+00:00",
+  "fetched_at": "2026-12-21T15:38:00+00:00",
   "meta": {
     "url": "https://sakanaai.github.io/ALE-Bench-Leaderboard/",
     "via": "https://epoch.ai/benchmarks",
     "credit": "Epoch AI, 'Capabilities & benchmarking', https://epoch.ai/benchmarks (CC BY 4.0)"
   },
   "results": [
+    {
+      "benchmark": "ale-bench",
+      "model": "gpt-6-3-astra",
+      "model_raw": "gpt-6.3-astra-max",
+      "score": 3372.47,
+      "ci": null,
+      "effort": "max",
+      "org": "OpenAI",
+      "release_date": "2026-12-11",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
     {
       "benchmark": "ale-bench",
       "model": "gpt-6-2-sol",
