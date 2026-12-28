@@ -1,6 +1,6 @@
 {
   "benchmark": "mirrorcode",
-  "fetched_at": "2026-12-21T15:37:38+00:00",
+  "fetched_at": "2026-12-28T16:51:14+00:00",
   "meta": {
     "url": "https://epoch.ai/benchmarks",
     "via": "https://epoch.ai/benchmarks",
@@ -29,6 +29,45 @@
       "effort": "high",
       "org": "Tencent",
       "release_date": "2026-11-04",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "mirrorcode",
+      "model": "kimi-k3-together",
+      "model_raw": "kimi-k3-together_max",
+      "score": 50.0,
+      "ci": 21.15,
+      "effort": "max",
+      "org": "Moonshot",
+      "release_date": "2026-07-16",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "mirrorcode",
+      "model": "opus-4-5",
+      "model_raw": "claude-opus-4-5-20251101_59K",
+      "score": 18.889,
+      "ci": 15.57,
+      "effort": null,
+      "org": "Anthropic",
+      "release_date": "2025-11-24",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "mirrorcode",
+      "model": "gpt-ada",
+      "model_raw": "gpt-ada_max",
+      "score": 91.111,
+      "ci": 13.48,
+      "effort": "max",
+      "org": "OpenAI",
+      "release_date": "2026-12-21",
       "notes": [
         "via Epoch AI; source: Epoch AI evaluation"
       ]

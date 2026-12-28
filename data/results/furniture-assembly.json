@@ -1,12 +1,51 @@
 {
   "benchmark": "furniture-assembly",
-  "fetched_at": "2026-12-21T15:37:59+00:00",
+  "fetched_at": "2026-12-28T16:51:28+00:00",
   "meta": {
     "url": "https://epoch.ai/benchmarks",
     "via": "https://epoch.ai/benchmarks",
     "credit": "Epoch AI, 'Capabilities & benchmarking', https://epoch.ai/benchmarks (CC BY 4.0)"
   },
   "results": [
+    {
+      "benchmark": "furniture-assembly",
+      "model": "opus-5-6",
+      "model_raw": "claude-opus-5-6_max",
+      "score": 94.167,
+      "ci": 5.75,
+      "effort": "max",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "furniture-assembly",
+      "model": "sonnet-5-6",
+      "model_raw": "claude-sonnet-5-6_max",
+      "score": 87.5,
+      "ci": 8.28,
+      "effort": "max",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "furniture-assembly",
+      "model": "gemini-helium",
+      "model_raw": "gemini-helium_xhigh",
+      "score": 76.667,
+      "ci": 10.28,
+      "effort": "xhigh",
+      "org": "Google DeepMind",
+      "release_date": "2026-12-18",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
     {
       "benchmark": "furniture-assembly",
       "model": "muse-glimmer-1-5-30b-gguf",
@@ -120,6 +159,19 @@
       "effort": "xhigh",
       "org": "Thinking Machines",
       "release_date": "2026-11-20",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "furniture-assembly",
+      "model": "gpt-ada",
+      "model_raw": "gpt-ada_max",
+      "score": 93.333,
+      "ci": 5.92,
+      "effort": "max",
+      "org": "OpenAI",
+      "release_date": "2026-12-21",
       "notes": [
         "via Epoch AI; source: Epoch AI evaluation"
       ]

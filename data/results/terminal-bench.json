@@ -1,6 +1,6 @@
 {
   "benchmark": "terminal-bench",
-  "fetched_at": "2026-12-21T15:37:56+00:00",
+  "fetched_at": "2026-12-28T16:51:25+00:00",
   "meta": {
     "url": "https://www.tbench.ai",
     "version": "Terminal-Bench 4.0",
@@ -1152,6 +1152,34 @@
       "release_date": null,
       "notes": [
         "agent: Antigravity CLI",
+        "trials: 330"
+      ]
+    },
+    {
+      "benchmark": "terminal-bench",
+      "model": "opus-5-6",
+      "model_raw": "anthropic/claude-opus-5-6",
+      "score": 70.3,
+      "ci": 2.34,
+      "effort": "max",
+      "org": "Anthropic",
+      "release_date": null,
+      "notes": [
+        "agent: Claude Code",
+        "trials: 330"
+      ]
+    },
+    {
+      "benchmark": "terminal-bench",
+      "model": "sonnet-5-6",
+      "model_raw": "anthropic/claude-sonnet-5-6",
+      "score": 69.39,
+      "ci": 2.66,
+      "effort": "max",
+      "org": "Anthropic",
+      "release_date": null,
+      "notes": [
+        "agent: Claude Code",
         "trials: 330"
       ]
     }

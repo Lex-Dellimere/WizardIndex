@@ -1,12 +1,38 @@
 {
   "benchmark": "mystery-game-puzzles",
-  "fetched_at": "2026-12-21T15:37:59+00:00",
+  "fetched_at": "2026-12-28T16:51:27+00:00",
   "meta": {
     "url": "https://epoch.ai/benchmarks/mystery-game-puzzles",
     "via": "https://epoch.ai/benchmarks",
     "credit": "Epoch AI, 'Capabilities & benchmarking', https://epoch.ai/benchmarks (CC BY 4.0)"
   },
   "results": [
+    {
+      "benchmark": "mystery-game-puzzles",
+      "model": "sonnet-5-6",
+      "model_raw": "claude-sonnet-5-6_max",
+      "score": 86.0,
+      "ci": 6.84,
+      "effort": "max",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "mystery-game-puzzles",
+      "model": "opus-5-6",
+      "model_raw": "claude-opus-5-6_max",
+      "score": 98.0,
+      "ci": 2.76,
+      "effort": "max",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
     {
       "benchmark": "mystery-game-puzzles",
       "model": "muse-glimmer-1-5-30b-gguf",
@@ -52,6 +78,19 @@
       "model_raw": "mistral-5-0-flash_max",
       "score": 37.0,
       "ci": 9.51,
+      "effort": "max",
+      "org": "Mistral AI,Nvidia",
+      "release_date": "2026-12-17",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "mystery-game-puzzles",
+      "model": "5-0-nano",
+      "model_raw": "mistral-5-0-nano_max",
+      "score": 24.0,
+      "ci": 8.41,
       "effort": "max",
       "org": "Mistral AI,Nvidia",
       "release_date": "2026-12-17",
@@ -198,6 +237,19 @@
       "effort": "xhigh",
       "org": "Alibaba",
       "release_date": "2026-08-14",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "mystery-game-puzzles",
+      "model": "gpt-ada",
+      "model_raw": "gpt-ada_max",
+      "score": 100.0,
+      "ci": null,
+      "effort": "max",
+      "org": "OpenAI",
+      "release_date": "2026-12-21",
       "notes": [
         "via Epoch AI; source: Epoch AI evaluation"
       ]

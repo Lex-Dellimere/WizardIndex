@@ -1,6 +1,6 @@
 {
   "benchmark": "cursorbench",
-  "fetched_at": "2026-12-21T15:37:38+00:00",
+  "fetched_at": "2026-12-28T16:51:14+00:00",
   "meta": {
     "url": "https://cursor.com/cursorbench",
     "via": "https://epoch.ai/benchmarks",
@@ -757,6 +757,149 @@
       "effort": "low",
       "org": "OpenAI",
       "release_date": "2026-12-11",
+      "notes": [
+        "via Epoch AI; source: https://cursor.com/cursorbench"
+      ]
+    },
+    {
+      "benchmark": "cursorbench",
+      "model": "opus-5-6",
+      "model_raw": "Opus 5.6 Max",
+      "score": 63.9,
+      "ci": null,
+      "effort": "max",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "via Epoch AI; source: https://cursor.com/cursorbench"
+      ]
+    },
+    {
+      "benchmark": "cursorbench",
+      "model": "opus-5-6",
+      "model_raw": "Opus 5.6 High",
+      "score": 61.0,
+      "ci": null,
+      "effort": "high",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "via Epoch AI; source: https://cursor.com/cursorbench"
+      ]
+    },
+    {
+      "benchmark": "cursorbench",
+      "model": "opus-5-6",
+      "model_raw": "Opus 5.6 Extra High",
+      "score": 60.9,
+      "ci": null,
+      "effort": "xhigh",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "via Epoch AI; source: https://cursor.com/cursorbench"
+      ]
+    },
+    {
+      "benchmark": "cursorbench",
+      "model": "opus-5-6",
+      "model_raw": "Opus 5.6 Low",
+      "score": 58.9,
+      "ci": null,
+      "effort": "low",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "via Epoch AI; source: https://cursor.com/cursorbench"
+      ]
+    },
+    {
+      "benchmark": "cursorbench",
+      "model": "sonnet-5-6",
+      "model_raw": "Sonnet 5.6 Max",
+      "score": 58.9,
+      "ci": null,
+      "effort": "max",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "via Epoch AI; source: https://cursor.com/cursorbench"
+      ]
+    },
+    {
+      "benchmark": "cursorbench",
+      "model": "opus-5-6",
+      "model_raw": "Opus 5.6 Medium",
+      "score": 58.6,
+      "ci": null,
+      "effort": "medium",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "via Epoch AI; source: https://cursor.com/cursorbench"
+      ]
+    },
+    {
+      "benchmark": "cursorbench",
+      "model": "sonnet-5-6",
+      "model_raw": "Sonnet 5.6 Extra High",
+      "score": 57.0,
+      "ci": null,
+      "effort": "xhigh",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "via Epoch AI; source: https://cursor.com/cursorbench"
+      ]
+    },
+    {
+      "benchmark": "cursorbench",
+      "model": "sonnet-5-6",
+      "model_raw": "Sonnet 5.6 High",
+      "score": 53.7,
+      "ci": null,
+      "effort": "high",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "via Epoch AI; source: https://cursor.com/cursorbench"
+      ]
+    },
+    {
+      "benchmark": "cursorbench",
+      "model": "sonnet-5-6",
+      "model_raw": "Sonnet 5.6 Medium",
+      "score": 51.1,
+      "ci": null,
+      "effort": "medium",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "via Epoch AI; source: https://cursor.com/cursorbench"
+      ]
+    },
+    {
+      "benchmark": "cursorbench",
+      "model": "sonnet-5-6",
+      "model_raw": "Sonnet 5.6 Low",
+      "score": 48.5,
+      "ci": null,
+      "effort": "low",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "via Epoch AI; source: https://cursor.com/cursorbench"
+      ]
+    },
+    {
+      "benchmark": "cursorbench",
+      "model": "ergo",
+      "model_raw": "Amazon Ergo",
+      "score": 46.6,
+      "ci": null,
+      "effort": null,
+      "org": "Amazon",
+      "release_date": "2026-12-01",
       "notes": [
         "via Epoch AI; source: https://cursor.com/cursorbench"
       ]

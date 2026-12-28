@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:38:02+00:00",
+ "generated_at": "2026-12-28T16:51:30+00:00",
  "tracked": [
   {
    "id": "aa-hle",
@@ -39,7 +39,7 @@
      "title": "Wizard Emeritus of Riddles",
      "pixels": "1120021122022022020110200000000000000000020110202202202211200211",
      "released": "2024-02-29",
-     "index": 16.8,
+     "index": 17.0,
      "coverage": 11,
      "ranked": false,
      "scores": {
@@ -69,7 +69,7 @@
      "title": "Wizard Emeritus of Solid Forms",
      "pixels": "2000000200011000123113212211112222111122123113210001100020000002",
      "released": "2025-08-05",
-     "index": 13.0,
+     "index": 12.9,
      "coverage": 47,
      "ranked": false,
      "scores": {
@@ -85,8 +85,8 @@
      "title": "Wizard Emeritus of Fair Design",
      "pixels": "0203211032100102133020110120002112000210110203312010012301123020",
      "released": "2025-11-24",
-     "index": 15.3,
-     "coverage": 47,
+     "index": 18.3,
+     "coverage": 74,
      "ranked": false,
      "scores": {
       "aa-hle": 30.12,
@@ -102,7 +102,7 @@
      "title": "Wizard Emeritus of Fair Design",
      "pixels": "1011120100301120112032112100020110200012112302110211030010211101",
      "released": "2026-02-05",
-     "index": 23.7,
+     "index": 23.6,
      "coverage": 74,
      "ranked": false,
      "scores": {
@@ -119,7 +119,7 @@
      "title": "Wizard Emeritus of Riddles",
      "pixels": "1201102100000000013113101000000110000001013113100000000012011021",
      "released": "2026-04-16",
-     "index": 27.1,
+     "index": 26.7,
      "coverage": 84,
      "ranked": false,
      "scores": {
@@ -135,7 +135,7 @@
      "title": "Wizard Emeritus of Riddles",
      "pixels": "0303303000211200221331220231132002311320221331220021120003033030",
      "released": "2026-05-28",
-     "index": 36.2,
+     "index": 35.6,
      "coverage": 95,
      "ranked": false,
      "scores": {
@@ -144,7 +144,7 @@
       "arc-agi-2": 72.083,
       "aa-terminal-bench": 21.717,
       "webdev-arena": 1558.83,
-      "design-arena-website": 1298.0
+      "design-arena-website": 1299.0
      }
     },
     {
@@ -154,7 +154,7 @@
      "title": "Herald of Endless Caveats",
      "pixels": "3111010001002012200302000000001001000000002030022102001000101113",
      "released": "2026-07-24",
-     "index": 65.7,
+     "index": 64.4,
      "coverage": 100,
      "ranked": false,
      "scores": {
@@ -173,7 +173,7 @@
      "title": "Archmage of Many Hands",
      "pixels": "1131131110122101001111000200002002000020001111001012210111311311",
      "released": "2026-09-22",
-     "index": 78.9,
+     "index": 77.6,
      "coverage": 100,
      "ranked": true,
      "scores": {
@@ -182,7 +182,22 @@
       "arc-agi-2": 93.333,
       "aa-terminal-bench": 59.596,
       "webdev-arena": 1820.31,
-      "design-arena-website": 1380.0
+      "design-arena-website": 1387.0
+     }
+    },
+    {
+     "model": "opus-5-6",
+     "name": "Claude Opus 5.6",
+     "org": "anthropic",
+     "title": "Sorcerer of Invention",
+     "pixels": "2210012203000030210000122001100211011011001001000022220010033001",
+     "released": "2026-12-21",
+     "index": 86.1,
+     "coverage": 84,
+     "ranked": true,
+     "scores": {
+      "arc-agi-2": 95.417,
+      "design-arena-website": 1384.0
      }
     }
    ]
@@ -198,7 +213,7 @@
      "title": "Wizard Emeritus of Riddles",
      "pixels": "0300003021122112003223000202202002022020003223002112211203000030",
      "released": "2024-02-29",
-     "index": 16.1,
+     "index": 16.6,
      "coverage": 11,
      "ranked": false,
      "scores": {
@@ -212,7 +227,7 @@
      "title": "Wizard Emeritus of Riddles",
      "pixels": "0123012000101000103001011011001001001101101003010001010002103210",
      "released": "2024-10-22",
-     "index": 16.1,
+     "index": 16.6,
      "coverage": 11,
      "ranked": false,
      "scores": {
@@ -258,7 +273,7 @@
      "title": "Wizard Emeritus",
      "pixels": "0220010100000100001000023010101221010103200001000010000010100220",
      "released": "2025-09-29",
-     "index": 19.3,
+     "index": 19.2,
      "coverage": 68,
      "ranked": false,
      "scores": {
@@ -277,7 +292,7 @@
      "title": "Wizard Emeritus of Fair Design",
      "pixels": "0010110101012000300210021030133113310301200120030002101010110100",
      "released": "2026-02-17",
-     "index": 27.1,
+     "index": 27.0,
      "coverage": 95,
      "ranked": false,
      "scores": {
@@ -296,7 +311,7 @@
      "title": "Wizard Emeritus of the Unknown",
      "pixels": "2110011211000011101001013100001321100112000220000100001023200232",
      "released": "2026-06-30",
-     "index": 33.4,
+     "index": 32.9,
      "coverage": 95,
      "ranked": false,
      "scores": {
@@ -314,7 +329,7 @@
      "title": "The Nine-Tenths Sorcerer",
      "pixels": "0000213330010000012000213002000000002003120002100000100333120000",
      "released": "2026-09-28",
-     "index": 71.9,
+     "index": 69.7,
      "coverage": 100,
      "ranked": true,
      "scores": {
@@ -323,7 +338,22 @@
       "arc-agi-2": 83.889,
       "aa-terminal-bench": 63.636,
       "webdev-arena": 1786.26,
-      "design-arena-website": 1363.0
+      "design-arena-website": 1362.0
+     }
+    },
+    {
+     "model": "sonnet-5-6",
+     "name": "Claude Sonnet 5.6",
+     "org": "anthropic",
+     "title": "Magus of the Terminal",
+     "pixels": "0210012000133100101111010012210011100111201331023000000300122100",
+     "released": "2026-12-21",
+     "index": 68.8,
+     "coverage": 84,
+     "ranked": true,
+     "scores": {
+      "arc-agi-2": 92.083,
+      "design-arena-website": 1375.0
      }
     }
    ]
@@ -339,7 +369,7 @@
      "title": "Wizard Emeritus of Riddles",
      "pixels": "0122221000022000302002030000000000000000302002030002200001222210",
      "released": "2024-03-04",
-     "index": 16.5,
+     "index": 16.7,
      "coverage": 11,
      "ranked": false,
      "scores": {
@@ -353,7 +383,7 @@
      "title": "Wizard Emeritus of Riddles",
      "pixels": "0300111203112011100002100000010000100000012000011102113021110030",
      "released": "2024-10-22",
-     "index": 16.1,
+     "index": 16.6,
      "coverage": 11,
      "ranked": false,
      "scores": {
@@ -367,7 +397,7 @@
      "title": "Wizard Emeritus",
      "pixels": "0100001030200203231001320210012010011001031111301001100101000010",
      "released": "2025-10-15",
-     "index": 21.7,
+     "index": 21.1,
      "coverage": 63,
      "ranked": false,
      "scores": {
@@ -376,7 +406,7 @@
       "arc-agi-2": 4.028,
       "aa-terminal-bench": 0,
       "webdev-arena": 1329.31,
-      "design-arena-website": 1163.0
+      "design-arena-website": 1164.0
      }
     },
     {
@@ -386,7 +416,7 @@
      "title": "Small Poet of Quick Errands",
      "pixels": "2110000110010231030001012000000110000002101000301320100110000112",
      "released": "2026-10-07",
-     "index": 48.4,
+     "index": 47.7,
      "coverage": 100,
      "ranked": true,
      "scores": {
@@ -394,7 +424,7 @@
       "aa-scicode": 54.977,
       "arc-agi-2": 61.25,
       "aa-terminal-bench": 32.828,
-      "design-arena-website": 1304.0
+      "design-arena-website": 1303.0
      }
     }
    ]
@@ -407,10 +437,10 @@
      "model": "fable-5",
      "name": "Claude Fable 5",
      "org": "anthropic",
-     "title": "Wizard Emeritus of Riddles",
+     "title": "Wizard Emeritus of the Codebase",
      "pixels": "0200320320112101120003020200221111220020203000211012110230230020",
      "released": "2026-06-09",
-     "index": 57.4,
+     "index": 56.6,
      "coverage": 95,
      "ranked": false,
      "scores": {
@@ -429,7 +459,7 @@
      "title": "The Bard Who Burns Your Candle",
      "pixels": "0100001000100100020110200101101001011010020110200010010001000010",
      "released": "2026-09-01",
-     "index": 67.4,
+     "index": 65.9,
      "coverage": 100,
      "ranked": true,
      "scores": {
@@ -438,22 +468,22 @@
       "arc-agi-2": 90.0,
       "aa-terminal-bench": 55.051,
       "webdev-arena": 1758.05,
-      "design-arena-website": 1356.0
+      "design-arena-website": 1357.0
      }
     },
     {
      "model": "fable-5-2",
      "name": "Claude Fable 5.2",
      "org": "anthropic",
-     "title": "Sorcerer of Riddles",
+     "title": "Sorcerer of Fair Design",
      "pixels": "1120111113020021111102000001000000001000002011111200203111110211",
      "released": "2026-11-09",
-     "index": 86.2,
+     "index": 84.6,
      "coverage": 84,
      "ranked": true,
      "scores": {
       "arc-agi-2": 93.75,
-      "design-arena-website": 1412.0
+      "design-arena-website": 1411.0
      }
     }
    ]
@@ -466,10 +496,10 @@
      "model": "gpt-5",
      "name": "GPT-5",
      "org": "openai",
-     "title": "Wizard Emeritus of Riddles",
+     "title": "Wizard Emeritus of Fair Design",
      "pixels": "2000000220110201100011000100000000000010001100011020110220000002",
      "released": "2025-08-07",
-     "index": 18.0,
+     "index": 17.9,
      "coverage": 74,
      "ranked": false,
      "scores": {
@@ -486,7 +516,7 @@
      "title": "Wizard Emeritus of the Unknown",
      "pixels": "1013313122230020101023112201210000121022113201010200322213133101",
      "released": "2025-11-13",
-     "index": 18.2,
+     "index": 22.5,
      "coverage": 47,
      "ranked": false,
      "scores": {
@@ -503,7 +533,7 @@
      "title": "Wizard Emeritus of Riddles",
      "pixels": "0110200110100201202000200013102002013100020002021020010110020110",
      "released": "2025-12-11",
-     "index": 26.7,
+     "index": 26.1,
      "coverage": 74,
      "ranked": false,
      "scores": {
@@ -519,7 +549,7 @@
      "title": "Wizard Emeritus of Riddles",
      "pixels": "0033112210323010332011102003010220103002011102330103230122113300",
      "released": "2026-03-05",
-     "index": 26.4,
+     "index": 26.0,
      "coverage": 74,
      "ranked": false,
      "scores": {
@@ -533,10 +563,10 @@
      "model": "gpt-5-5",
      "name": "GPT-5.5",
      "org": "openai",
-     "title": "Wizard Emeritus of Riddles",
+     "title": "Wizard Emeritus of Invention",
      "pixels": "0001032001100201010002020120100000010210202000101020011002301000",
      "released": "2026-04-22",
-     "index": 38.3,
+     "index": 37.6,
      "coverage": 95,
      "ranked": false,
      "scores": {
@@ -555,7 +585,7 @@
      "title": "Wizard Emeritus of Invention",
      "pixels": "0020211202010003310111010000100110010000101110133000102021120200",
      "released": "2026-07-09",
-     "index": 47.3,
+     "index": 46.3,
      "coverage": 95,
      "ranked": false,
      "scores": {
@@ -564,7 +594,7 @@
       "arc-agi-2": 92.5,
       "aa-terminal-bench": 39.899,
       "webdev-arena": 1617.32,
-      "design-arena-website": 1368.0
+      "design-arena-website": 1369.0
      }
     },
     {
@@ -574,7 +604,7 @@
      "title": "The Seven-Day King",
      "pixels": "1003120011012110011000000110002002000110000001100112101100213001",
      "released": "2026-09-22",
-     "index": 55.4,
+     "index": 54.2,
      "coverage": 100,
      "ranked": true,
      "scores": {
@@ -583,7 +613,7 @@
       "arc-agi-2": 89.583,
       "aa-terminal-bench": 43.939,
       "webdev-arena": 1689.33,
-      "design-arena-website": 1338.0
+      "design-arena-website": 1339.0
      }
     },
     {
@@ -593,7 +623,7 @@
      "title": "Sun-King of Unasked Favours",
      "pixels": "1000000101122110001001000012210000022000000000000011110020000002",
      "released": "2026-09-29",
-     "index": 70.8,
+     "index": 69.4,
      "coverage": 100,
      "ranked": true,
      "scores": {
@@ -602,7 +632,7 @@
       "arc-agi-2": 94.167,
       "aa-terminal-bench": 56.061,
       "webdev-arena": 1758.72,
-      "design-arena-website": 1360.0
+      "design-arena-website": 1361.0
      }
     },
     {
@@ -612,12 +642,12 @@
      "title": "Warlock of Invention",
      "pixels": "0112211000022000011111100001100021000012103003010130031010000001",
      "released": "2026-11-17",
-     "index": 73.9,
+     "index": 72.0,
      "coverage": 84,
      "ranked": true,
      "scores": {
       "arc-agi-2": 85.833,
-      "design-arena-website": 1385.0
+      "design-arena-website": 1386.0
      }
     }
    ]
@@ -633,7 +663,7 @@
      "title": "Keeper of the Middle Scales",
      "pixels": "1101011000313220021030000300300110030030000301200223130001101011",
      "released": "2026-07-09",
-     "index": 36.1,
+     "index": 35.4,
      "coverage": 100,
      "ranked": false,
      "scores": {
@@ -652,14 +682,14 @@
      "title": "Geomancer of Solid Ground",
      "pixels": "0010010010033001011111101210012103033030001331001000000131200213",
      "released": "2026-10-26",
-     "index": 61.5,
+     "index": 60.2,
      "coverage": 100,
      "ranked": true,
      "scores": {
       "aa-hle": 46.247,
       "aa-scicode": 55.093,
       "aa-terminal-bench": 55.556,
-      "design-arena-website": 1336.0
+      "design-arena-website": 1337.0
      }
     }
    ]
@@ -675,7 +705,7 @@
      "title": "Wizard Emeritus",
      "pixels": "0011110020100102130000311100001111000011130000312010010200111100",
      "released": "2026-07-09",
-     "index": 36.5,
+     "index": 36.1,
      "coverage": 100,
      "ranked": false,
      "scores": {
@@ -694,7 +724,7 @@
      "title": "Night Owl of the Middle Tier",
      "pixels": "1020111102000000002132011200102112010021102312000000002011110201",
      "released": "2026-09-22",
-     "index": 36.9,
+     "index": 36.5,
      "coverage": 100,
      "ranked": true,
      "scores": {
@@ -703,7 +733,7 @@
       "arc-agi-2": 59.306,
       "aa-terminal-bench": 12.626,
       "webdev-arena": 1581.95,
-      "design-arena-website": 1314.0
+      "design-arena-website": 1315.0
      }
     }
    ]
@@ -719,7 +749,7 @@
      "title": "Wizard Emeritus of Riddles",
      "pixels": "0301103002000020100000011021120100111100100000011001100111100111",
      "released": "2023-12-06",
-     "index": 16.5,
+     "index": 16.8,
      "coverage": 11,
      "ranked": false,
      "scores": {
@@ -733,7 +763,7 @@
      "title": "Wizard Emeritus of Riddles",
      "pixels": "0032230011133111002002000000000000000000002002001113311100322300",
      "released": "2024-09-24",
-     "index": 16.1,
+     "index": 16.6,
      "coverage": 11,
      "ranked": false,
      "scores": {
@@ -748,7 +778,7 @@
      "title": "Wizard Emeritus",
      "pixels": "0002200001000010002112000020020000200200002112000100001000022000",
      "released": "2025-06-05",
-     "index": 18.8,
+     "index": 18.6,
      "coverage": 58,
      "ranked": false,
      "scores": {
@@ -767,7 +797,7 @@
      "title": "Wizard Emeritus of Riddles",
      "pixels": "2000000202011020010330100001100001122110001001002000000200100100",
      "released": "2025-11-18",
-     "index": 35.4,
+     "index": 35.6,
      "coverage": 11,
      "ranked": false,
      "scores": {
@@ -782,7 +812,7 @@
      "title": "Wizard Emeritus of Riddles",
      "pixels": "0003300002000020100000010010010000211200021111200301103021000012",
      "released": "2026-02-19",
-     "index": 30.9,
+     "index": 28.8,
      "coverage": 21,
      "ranked": false,
      "scores": {
@@ -796,7 +826,7 @@
      "title": "Lamplighter of Honest Doubt",
      "pixels": "0101101000211200001001000022220000222200001001000021120001011010",
      "released": "2026-09-30",
-     "index": 62.7,
+     "index": 60.9,
      "coverage": 100,
      "ranked": true,
      "scores": {
@@ -805,7 +835,7 @@
       "arc-agi-2": 91.25,
       "aa-terminal-bench": 57.071,
       "webdev-arena": 1679.5,
-      "design-arena-website": 1367.0
+      "design-arena-website": 1368.0
      }
     }
    ]
@@ -821,7 +851,7 @@
      "title": "Wizard Emeritus of Riddles",
      "pixels": "2110000011010100001201001001210000121001001021000010101100000112",
      "released": "2024-09-24",
-     "index": 16.1,
+     "index": 16.6,
      "coverage": 11,
      "ranked": false,
      "scores": {
@@ -835,7 +865,7 @@
      "title": "Wizard Emeritus of Riddles",
      "pixels": "0000003222100201100202031121120000211211302020011020012223000000",
      "released": "2025-02-02",
-     "index": 17.0,
+     "index": 17.1,
      "coverage": 11,
      "ranked": false,
      "scores": {
@@ -866,7 +896,7 @@
      "title": "Wizard Emeritus of Riddles",
      "pixels": "0201011000103002000000301000000220000001030000002003010001101020",
      "released": "2025-12-17",
-     "index": 28.2,
+     "index": 26.7,
      "coverage": 11,
      "ranked": false,
      "scores": {
@@ -881,7 +911,7 @@
      "title": "Wizard Emeritus of Riddles",
      "pixels": "0011110010000001131111311002200110022001131111311000000100111100",
      "released": "2026-05-19",
-     "index": 20.9,
+     "index": 20.6,
      "coverage": 95,
      "ranked": false,
      "scores": {
@@ -900,7 +930,7 @@
      "title": "Twin Who Swears It's Finished",
      "pixels": "0000210301310012000102302310111001110132032010002100131030120000",
      "released": "2026-07-21",
-     "index": 32.0,
+     "index": 31.6,
      "coverage": 95,
      "ranked": false,
      "scores": {
@@ -919,7 +949,7 @@
      "title": "Swift Arrow of Little Pages",
      "pixels": "1000000132022023300110030110011001011010022002200010010000000000",
      "released": "2026-08-13",
-     "index": 34.0,
+     "index": 33.3,
      "coverage": 84,
      "ranked": false,
      "scores": {
@@ -938,7 +968,7 @@
      "title": "The Chattering Twin",
      "pixels": "1010010100100100100110012020020220200202100110010010010010100101",
      "released": "2026-09-02",
-     "index": 37.5,
+     "index": 36.6,
      "coverage": 100,
      "ranked": true,
      "scores": {
@@ -963,7 +993,7 @@
      "title": "Wizard Emeritus of Riddles",
      "pixels": "0021120010311301000220001010010110100101000220001031130100211200",
      "released": "2024-12-12",
-     "index": 16.0,
+     "index": 16.6,
      "coverage": 11,
      "ranked": false,
      "scores": {
@@ -977,7 +1007,7 @@
      "title": "Wizard Emeritus of Solid Forms",
      "pixels": "2332233200233200010000101101101111011011010000100023320023322332",
      "released": "2025-02-19",
-     "index": 16.4,
+     "index": 20.8,
      "coverage": 37,
      "ranked": false,
      "scores": {
@@ -1009,7 +1039,7 @@
      "title": "Wizard Emeritus of Fair Design",
      "pixels": "1032230112311321033003302112211231011013100000013310013322300322",
      "released": "2025-11-17",
-     "index": 12.2,
+     "index": 12.4,
      "coverage": 11,
      "ranked": false,
      "scores": {
@@ -1047,7 +1077,7 @@
       "aa-scicode": 48.264,
       "aa-terminal-bench": 0,
       "webdev-arena": 1357.17,
-      "design-arena-website": 1233.0
+      "design-arena-website": 1232.0
      }
     },
     {
@@ -1057,7 +1087,7 @@
      "title": "Lucky Charm of the Cheap Seats",
      "pixels": "1000000110000001110220111100001101000010100220012100001210111101",
      "released": "2026-07-08",
-     "index": 32.4,
+     "index": 32.2,
      "coverage": 95,
      "ranked": false,
      "scores": {
@@ -1075,7 +1105,7 @@
      "title": "The Obedient Wand",
      "pixels": "0000303302031200221121010122200220022210101211220021302033030000",
      "released": "2026-08-12",
-     "index": 34.9,
+     "index": 34.2,
      "coverage": 100,
      "ranked": false,
      "scores": {
@@ -1093,7 +1123,7 @@
      "title": "Familiar of Modest Upgrades",
      "pixels": "1002200130011003011001100002200012100121130220310011110000100100",
      "released": "2026-09-21",
-     "index": 42.1,
+     "index": 41.6,
      "coverage": 100,
      "ranked": true,
      "scores": {
@@ -1102,7 +1132,7 @@
       "arc-agi-2": 61.389,
       "aa-terminal-bench": 25.758,
       "webdev-arena": 1637.52,
-      "design-arena-website": 1293.0
+      "design-arena-website": 1294.0
      }
     }
    ]
@@ -1118,7 +1148,7 @@
      "title": "Wizard Emeritus",
      "pixels": "0001100022011022120000210030030012000021011001100010010023011032",
      "released": "2024-12-26",
-     "index": 16.6,
+     "index": 16.5,
      "coverage": 32,
      "ranked": false,
      "scores": {
@@ -1134,7 +1164,7 @@
      "title": "Wizard Emeritus",
      "pixels": "2010010202022020000000003021120330211203000000000202202020100102",
      "released": "2025-03-24",
-     "index": 18.6,
+     "index": 18.2,
      "coverage": 32,
      "ranked": false,
      "scores": {
@@ -1150,7 +1180,7 @@
      "title": "Wizard Emeritus of Solid Forms",
      "pixels": "1120021132033023201111020110011010333301103113010001100010011001",
      "released": "2025-08-21",
-     "index": 18.3,
+     "index": 18.0,
      "coverage": 37,
      "ranked": false,
      "scores": {
@@ -1165,7 +1195,7 @@
      "title": "Wizard Emeritus",
      "pixels": "0000000021000012012002102020020201300310001001001012210102111120",
      "released": "2025-09-22",
-     "index": 17.3,
+     "index": 17.0,
      "coverage": 39,
      "ranked": false,
      "scores": {
@@ -1181,7 +1211,7 @@
      "title": "Wizard Emeritus of Solid Forms",
      "pixels": "1110011100100100002112000200002010100101220000221101101110000001",
      "released": "2025-09-29",
-     "index": 18.0,
+     "index": 17.8,
      "coverage": 37,
      "ranked": false,
      "scores": {
@@ -1197,7 +1227,7 @@
      "title": "Wizard Emeritus of Solid Forms",
      "pixels": "0111111000000000212002120022220000222200212002120000000001111110",
      "released": "2025-12-01",
-     "index": 17.1,
+     "index": 16.9,
      "coverage": 37,
      "ranked": false,
      "scores": {
@@ -1214,7 +1244,7 @@
      "title": "Wizard Emeritus of Solid Forms",
      "pixels": "0202202000011000000000002102201221022012000000000001100002022020",
      "released": "2026-04-24",
-     "index": 32.1,
+     "index": 31.8,
      "coverage": 100,
      "ranked": false,
      "scores": {
@@ -1222,7 +1252,7 @@
       "aa-scicode": 51.042,
       "aa-terminal-bench": 14.646,
       "webdev-arena": 1463.63,
-      "design-arena-website": 1273.0
+      "design-arena-website": 1274.0
      }
     },
     {
@@ -1232,7 +1262,7 @@
      "title": "Old Sea-Dog of August",
      "pixels": "1203302100100100100000011020020110200201100000010010010012033021",
      "released": "2026-08-13",
-     "index": 34.4,
+     "index": 33.5,
      "coverage": 76,
      "ranked": false,
      "scores": {
@@ -1253,7 +1283,7 @@
      "title": "Wizard Emeritus",
      "pixels": "0032230003111130000000003200002310000001101111010020020020222202",
      "released": "2026-04-24",
-     "index": 36.5,
+     "index": 35.9,
      "coverage": 84,
      "ranked": false,
      "scores": {
@@ -1271,7 +1301,7 @@
      "title": "Forgotten Pearl of July",
      "pixels": "0211112011000011003113000111111001111110003113001100001102111120",
      "released": "2026-07-31",
-     "index": 32.7,
+     "index": 32.2,
      "coverage": 74,
      "ranked": false,
      "scores": {
@@ -1287,7 +1317,7 @@
      "title": "Leviathan of Cheap Code",
      "pixels": "1000000102000020101221010310013003000030003003003300003302100120",
      "released": "2026-09-09",
-     "index": 42.5,
+     "index": 42.0,
      "coverage": 95,
      "ranked": true,
      "scores": {
@@ -1306,7 +1336,7 @@
      "title": "Penny Prophet of Tall Tales",
      "pixels": "2100001200311300312002131020020122000022211221120101101010100101",
      "released": "2026-10-17",
-     "index": 46.6,
+     "index": 45.9,
      "coverage": 100,
      "ranked": true,
      "scores": {
@@ -1324,12 +1354,12 @@
      "title": "Conjurer of Solid Forms",
      "pixels": "0220022002111120001221000001100003300330003003000000000002200220",
      "released": "2026-12-14",
-     "index": 51.8,
+     "index": 50.3,
      "coverage": 58,
      "ranked": true,
      "scores": {
       "arc-agi-2": 80.833,
-      "design-arena-website": 1359.0
+      "design-arena-website": 1361.0
      }
     }
    ]
@@ -1342,10 +1372,10 @@
      "model": "kimi-k2",
      "name": "Kimi K2",
      "org": "kimi",
-     "title": "Wizard Emeritus of Riddles",
+     "title": "Wizard Emeritus of Fair Design",
      "pixels": "0200002102212001000232220000010000100000222320001002122012000020",
      "released": "2025-07-11",
-     "index": 17.6,
+     "index": 17.8,
      "coverage": 28,
      "ranked": false,
      "scores": {
@@ -1360,7 +1390,7 @@
      "title": "Wizard Emeritus of Riddles",
      "pixels": "0202202000011000111221111033330110333301111221110001100002022020",
      "released": "2025-09-05",
-     "index": 13.9,
+     "index": 14.5,
      "coverage": 18,
      "ranked": false,
      "scores": {
@@ -1374,7 +1404,7 @@
      "title": "Wizard Emeritus of Solid Forms",
      "pixels": "3102013000022301210031200010021331200100021300121032200003102013",
      "released": "2026-01-27",
-     "index": 28.3,
+     "index": 28.0,
      "coverage": 37,
      "ranked": false,
      "scores": {
@@ -1391,7 +1421,7 @@
      "title": "Wizard Emeritus",
      "pixels": "0000000021100112101001010320023001233210002002000332233032200223",
      "released": "2026-04-20",
-     "index": 30.1,
+     "index": 29.7,
      "coverage": 68,
      "ranked": false,
      "scores": {
@@ -1409,7 +1439,7 @@
      "title": "Moonshot's Open-Handed Elder",
      "pixels": "2011110201233210100110011013310110133101100110010123321020111102",
      "released": "2026-07-16",
-     "index": 43.7,
+     "index": 43.1,
      "coverage": 100,
      "ranked": false,
      "scores": {
@@ -1418,8 +1448,20 @@
       "arc-agi-2": 60.417,
       "aa-terminal-bench": 12.626,
       "webdev-arena": 1674.26,
-      "design-arena-website": 1395.0
+      "design-arena-website": 1396.0
      }
+    },
+    {
+     "model": "kimi-k3-together",
+     "name": "kimi-k3-together_max",
+     "org": "moonshot",
+     "title": "Wizard Emeritus of the Codebase",
+     "pixels": "1210022001200101002001002000100220010002001002001010021002200121",
+     "released": "2026-07-16",
+     "index": 44.4,
+     "coverage": 26,
+     "ranked": false,
+     "scores": {}
     },
     {
      "model": "kimi-k3-1-pro",
@@ -1428,14 +1470,14 @@
      "title": "Moon-Bound Master of the Shell",
      "pixels": "0000000000000000010110100013310020011002300220033100001310000001",
      "released": "2026-10-23",
-     "index": 52.3,
+     "index": 51.7,
      "coverage": 100,
      "ranked": true,
      "scores": {
       "aa-hle": 52.456,
       "aa-scicode": 60.764,
       "aa-terminal-bench": 67.172,
-      "design-arena-website": 1377.0
+      "design-arena-website": 1378.0
      }
     },
     {
@@ -1445,7 +1487,7 @@
      "title": "Apprentice of Solid Forms",
      "pixels": "1011110101011010100000011201102110100101000000000101101011022011",
      "released": "2026-10-23",
-     "index": 44.3,
+     "index": 41.3,
      "coverage": 56,
      "ranked": true,
      "scores": {}
@@ -1463,7 +1505,7 @@
      "title": "Wizard Emeritus of Solid Forms",
      "pixels": "2100120211001000012200020201100000011020200022100001001120210012",
      "released": "2025-07-28",
-     "index": 18.2,
+     "index": 18.1,
      "coverage": 37,
      "ranked": false,
      "scores": {
@@ -1494,7 +1536,7 @@
      "title": "Wizard Emeritus of Solid Forms",
      "pixels": "2001100200000000312002131200002112000021312002130000000020011002",
      "released": "2025-12-22",
-     "index": 20.6,
+     "index": 20.5,
      "coverage": 37,
      "ranked": false,
      "scores": {
@@ -1510,7 +1552,7 @@
      "title": "Wizard Emeritus of Solid Forms",
      "pixels": "0123220211100313002102001120002332000211002012003130011120223210",
      "released": "2026-02-11",
-     "index": 21.9,
+     "index": 21.5,
      "coverage": 37,
      "ranked": false,
      "scores": {
@@ -1527,7 +1569,7 @@
      "title": "Wizard Emeritus",
      "pixels": "1003021102120201330103000000011001100000003010331020212011203001",
      "released": "2026-04-07",
-     "index": 21.2,
+     "index": 21.0,
      "coverage": 49,
      "ranked": false,
      "scores": {
@@ -1544,7 +1586,7 @@
      "title": "Wizard Emeritus of Fair Design",
      "pixels": "0111111000000000002112001030030101011010010000100100001000011000",
      "released": "2026-06-13",
-     "index": 28.4,
+     "index": 28.1,
      "coverage": 100,
      "ranked": false,
      "scores": {
@@ -1563,7 +1605,7 @@
      "title": "Smith Who Never Second-Guesses",
      "pixels": "0001100021000012300000030032230001222210320220231000000101022010",
      "released": "2026-08-14",
-     "index": 48.2,
+     "index": 47.1,
      "coverage": 92,
      "ranked": false,
      "scores": {
@@ -1577,14 +1619,14 @@
      "model": "glm-5-4",
      "name": "GLM-5.4",
      "org": "z.ai (zhipu ai)",
-     "title": "Acolyte of Invention",
+     "title": "Hedge Wizard of Invention",
      "pixels": "1010010100100100100000011012210110122101100000010010010010100101",
      "released": "2026-11-23",
-     "index": 40.5,
+     "index": 39.4,
      "coverage": 84,
      "ranked": true,
      "scores": {
-      "design-arena-website": 1317.0
+      "design-arena-website": 1305.0
      }
     }
    ]
@@ -1617,7 +1659,7 @@
      "title": "Humble Subagent of the Glade",
      "pixels": "2001210201000000000130021001000000001001200310000000001020121002",
      "released": "2026-08-05",
-     "index": 32.8,
+     "index": 32.4,
      "coverage": 84,
      "ranked": false,
      "scores": {
@@ -1635,7 +1677,7 @@
      "title": "The Spark Who Claimed the Sun",
      "pixels": "0022220021100112100000011010010110100101100000012110011200222200",
      "released": "2026-09-02",
-     "index": 46.1,
+     "index": 45.5,
      "coverage": 100,
      "ranked": true,
      "scores": {

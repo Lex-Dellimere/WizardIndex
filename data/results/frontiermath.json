@@ -1,12 +1,38 @@
 {
   "benchmark": "frontiermath",
-  "fetched_at": "2026-12-21T15:37:57+00:00",
+  "fetched_at": "2026-12-28T16:51:26+00:00",
   "meta": {
     "url": "https://epoch.ai/frontiermath",
     "via": "https://epoch.ai/benchmarks",
     "credit": "Epoch AI, 'Capabilities & benchmarking', https://epoch.ai/benchmarks (CC BY 4.0)"
   },
   "results": [
+    {
+      "benchmark": "frontiermath",
+      "model": "gemini-helium",
+      "model_raw": "gemini-helium_xhigh",
+      "score": 88.772,
+      "ci": 3.67,
+      "effort": "xhigh",
+      "org": "Google DeepMind",
+      "release_date": "2026-12-18",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "frontiermath",
+      "model": "5-0-nano",
+      "model_raw": "mistral-5-0-nano_max",
+      "score": 77.544,
+      "ci": 4.85,
+      "effort": "max",
+      "org": "Mistral AI,Nvidia",
+      "release_date": "2026-12-17",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
     {
       "benchmark": "frontiermath",
       "model": "muse-glimmer-1-5-30b-gguf",
@@ -159,6 +185,19 @@
       "effort": "xhigh",
       "org": "Thinking Machines",
       "release_date": "2026-11-20",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "frontiermath",
+      "model": "gpt-ada",
+      "model_raw": "gpt-ada_max",
+      "score": 94.386,
+      "ci": 2.68,
+      "effort": "max",
+      "org": "OpenAI",
+      "release_date": "2026-12-21",
       "notes": [
         "via Epoch AI; source: Epoch AI evaluation"
       ]

@@ -1,6 +1,6 @@
 {
   "benchmark": "ale-bench",
-  "fetched_at": "2026-12-21T15:38:00+00:00",
+  "fetched_at": "2026-12-28T16:51:28+00:00",
   "meta": {
     "url": "https://sakanaai.github.io/ALE-Bench-Leaderboard/",
     "via": "https://epoch.ai/benchmarks",
@@ -81,6 +81,19 @@
       "effort": "max",
       "org": "OpenAI",
       "release_date": "2026-10-26",
+      "notes": [
+        "via Epoch AI; source: Epoch AI evaluation"
+      ]
+    },
+    {
+      "benchmark": "ale-bench",
+      "model": "sonnet-5-6",
+      "model_raw": "claude-sonnet-5.6-xhigh",
+      "score": 2598.9,
+      "ci": null,
+      "effort": "xhigh",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
       "notes": [
         "via Epoch AI; source: Epoch AI evaluation"
       ]

@@ -1,6 +1,6 @@
 {
   "benchmark": "arc-agi-2",
-  "fetched_at": "2026-12-21T15:37:57+00:00",
+  "fetched_at": "2026-12-28T16:51:26+00:00",
   "meta": {
     "url": "https://arcprize.org/leaderboard",
     "dataset": "v2_Semi_Private"
@@ -4004,6 +4004,136 @@
       "release_date": "2026-12-14",
       "notes": [
         "Evaluation conducted with 'none' reasoning effort using the standard harness."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-2",
+      "model": "opus-5-6",
+      "model_raw": "Claude Opus 5.6 (Max)",
+      "score": 95.417,
+      "ci": null,
+      "effort": "max",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "Evaluation conducted with 'max' reasoning effort using the standard harness."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-2",
+      "model": "opus-5-6",
+      "model_raw": "Claude Opus 5.6 (XHigh)",
+      "score": 93.75,
+      "ci": null,
+      "effort": "xhigh",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "Evaluation conducted with 'xhigh' reasoning effort using the standard harness. Partial dataset coverage: scores use full catalog denominators; costs include recorded usage only, excluding unrecorded attempts. Some v3 scores were recorded without verified action-budget completion evidence."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-2",
+      "model": "opus-5-6",
+      "model_raw": "Claude Opus 5.6 (High)",
+      "score": 93.333,
+      "ci": null,
+      "effort": "high",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "Evaluation conducted with 'high' reasoning effort using the standard harness. Partial dataset coverage: scores use full catalog denominators; costs include recorded usage only, excluding unrecorded attempts. Some v3 scores were recorded without verified action-budget completion evidence."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-2",
+      "model": "opus-5-6",
+      "model_raw": "Claude Opus 5.6 (Medium)",
+      "score": 92.5,
+      "ci": null,
+      "effort": "medium",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "Evaluation conducted with 'medium' reasoning effort using the standard harness. Partial dataset coverage: scores use full catalog denominators; costs include recorded usage only, excluding unrecorded attempts. Some v3 scores were recorded without verified action-budget completion evidence."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-2",
+      "model": "opus-5-6",
+      "model_raw": "Claude Opus 5.6 (Low)",
+      "score": 95.0,
+      "ci": null,
+      "effort": "low",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "Evaluation conducted with 'low' reasoning effort using the standard harness. Partial dataset coverage: scores use full catalog denominators; costs include recorded usage only, excluding unrecorded attempts. Some v3 scores were recorded without verified action-budget completion evidence."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-2",
+      "model": "sonnet-5-6",
+      "model_raw": "Claude Sonnet 5.6 (Max)",
+      "score": 91.25,
+      "ci": null,
+      "effort": "max",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "Evaluation conducted with 'max' reasoning effort using the standard harness. Partial dataset coverage: scores use full catalog denominators; costs include recorded usage only, excluding unrecorded attempts. Some v3 scores were recorded without verified action-budget completion evidence."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-2",
+      "model": "sonnet-5-6",
+      "model_raw": "Claude Sonnet 5.6 (XHigh)",
+      "score": 89.167,
+      "ci": null,
+      "effort": "xhigh",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "Evaluation conducted with 'xhigh' reasoning effort using the standard harness. Partial dataset coverage: scores use full catalog denominators; costs include recorded usage only, excluding unrecorded attempts. Some v3 scores were recorded without verified action-budget completion evidence."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-2",
+      "model": "sonnet-5-6",
+      "model_raw": "Claude Sonnet 5.6 (High)",
+      "score": 92.083,
+      "ci": null,
+      "effort": "high",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "Evaluation conducted with 'high' reasoning effort using the standard harness. Partial dataset coverage: scores use full catalog denominators; costs include recorded usage only, excluding unrecorded attempts. Some v3 scores were recorded without verified action-budget completion evidence."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-2",
+      "model": "sonnet-5-6",
+      "model_raw": "Claude Sonnet 5.6 (Medium)",
+      "score": 84.583,
+      "ci": null,
+      "effort": "medium",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "Evaluation conducted with 'medium' reasoning effort using the standard harness. Partial dataset coverage: scores use full catalog denominators; costs include recorded usage only, excluding unrecorded attempts. Some v3 scores were recorded without verified action-budget completion evidence."
+      ]
+    },
+    {
+      "benchmark": "arc-agi-2",
+      "model": "sonnet-5-6",
+      "model_raw": "Claude Sonnet 5.6 (Low)",
+      "score": 79.583,
+      "ci": null,
+      "effort": "low",
+      "org": "Anthropic",
+      "release_date": "2026-12-21",
+      "notes": [
+        "Evaluation conducted with 'low' reasoning effort using the standard harness. Partial dataset coverage: scores use full catalog denominators; costs include recorded usage only, excluding unrecorded attempts. Some v3 scores were recorded without verified action-budget completion evidence."
       ]
     }
   ]
